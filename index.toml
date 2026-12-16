@@ -360,6 +360,10 @@ file = "kubejs/data/minecraft/worldgen/structure_set/trial_chambers.json"
 hash = "77888adea206aaacbfd4ae25c0a1e73f8e17b2430d66b16aed1d05eddc36f724"
 
 [[files]]
+file = "kubejs/server_scripts/minecolonies_crops_anywhere.js"
+hash = "055a49a290c291224dcb33f11565c255e0b8b9bf633f2a794b31cfad38d38df7"
+
+[[files]]
 file = "kubejs/server_scripts/recipe_conflicts.js"
 hash = "83ed579af344c5920e2a02cdaffe1878b77e673fd89bf374fd9119047bfc528b"
 
