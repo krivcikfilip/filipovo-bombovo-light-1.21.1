@@ -1933,3 +1933,33 @@ hash = "c4f5ef0201b12e413851fd020d4254ab72e80934e44d19531f3babe47b94785c"
 file = "shaderpacks/complementary-unbound.pw.toml"
 hash = "71ef38dd4b5a0a9b3dda3770150e94b849ba3160010d0d023511e6941aa79e3e"
 metafile = true
+
+[[files]]
+file = "mods/ad-astra-giselle-addon.pw.toml"
+hash = "76b0b436c7a47689c9a9eaf1b064dfb27b3a79347323839e4be0d78a3296d705"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-ad-astra-ores.pw.toml"
+hash = "94591555025e0b9077f7b400081db629db02c0e3d256396d8799bd4ff0174862"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra-more-structures.pw.toml"
+hash = "2f128f899a60f56f732a41b33792f78cff3f32d16f901ec9217ea373c4e74853"
+metafile = true
+
+[[files]]
+file = "mods/create-integrated-farming.pw.toml"
+hash = "c9506b73dff84761324a0248757ebe255164a8c92f759360a4191e53e6228466"
+metafile = true
+
+[[files]]
+file = "mods/createfluidlogistic.pw.toml"
+hash = "f28b9eab124bcd1557942ffaf22a0ef23aafa697a5245c529f283af39d543aa3"
+metafile = true
+
+[[files]]
+file = "mods/create-stock-bridge.pw.toml"
+hash = "e04ae91b53c33f6a4dea9ebc82be4255a56460a9e095a3a1fd748434e5dfb3bb"
+metafile = true
