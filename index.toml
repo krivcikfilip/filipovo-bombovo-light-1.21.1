@@ -341,7 +341,7 @@ preserve = true
 
 [[files]]
 file = "kubejs/data/README.txt"
-hash = "7cd949813c0ec7f69d448f15b7a3bc402776189c1f796cac7f3a332c9981af85"
+hash = "3eddf546f779af7d9882bd682669ae61e82821cf29b2eacead502c2ce1cde65a"
 
 [[files]]
 file = "kubejs/data/bombovo/recipe/drilling/platinum.json"
@@ -350,6 +350,50 @@ hash = "21dde55fbc1bf8c2abff03b896e2de3d970958858711500fee07c48c16758665"
 [[files]]
 file = "kubejs/data/bombovo/recipe/ore_vein_type/platinum.json"
 hash = "2bd7d9599c00cd65d7943ee3cae6752b49dbce6885161b5704bf6a9a943d95da"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/allium.json"
+hash = "3512d0e5360729c237f609d6ba06011bfb8e54f47a52a84c08f6623f5cb540c5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/blue_orchid.json"
+hash = "772caf18ecea9cb20e94b994a775e49f02ea634c5469fcc79910eeb9b4207d6f"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/cornflower.json"
+hash = "a4d4075abcdbdcaef89a69362edb864e6614d0e99db984fd894fd1083c0ae0f9"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/dandelion.json"
+hash = "9674c13a1362822c9747c493401b3c6727b6a2fa4a04fe7c7c7f776396bc5382"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/lily_of_the_valley.json"
+hash = "6e9bb73e73672a4c72d1029846296ab485ad006d60548e758931650d11f2e7e3"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/orange_tulip.json"
+hash = "515cff74ea2d65d87cf482cff425af175619782339c5052e41832cc24dde41c5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/oxeye_daisy.json"
+hash = "a2eb5645794e934f095d0ce93f3089b7f82a31789c254de146fe54a09b271cbd"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/pink_tulip.json"
+hash = "2bbf3b64de7c9e48029eb1c1eeefd590ef0e0c14ce1475999ec973f5aa65fd78"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/poppy.json"
+hash = "5b32156a802d0906ae7bd14cd689d2671a9b1764413dfeff10b67125388f6d1b"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/red_tulip.json"
+hash = "dc3ffe100f11ea53db3ae5c67730e36486e54492b198ee20967123e9ef15eb75"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/blocks/white_tulip.json"
+hash = "a9121333e8579811248a7649b66c543293460473260a95ee06eb301d7e83839e"
 
 [[files]]
 file = "kubejs/data/minecraft/worldgen/structure/trial_chambers.json"

@@ -99,6 +99,7 @@ entity/bloku je v packu **Neruina** (přidána 21.11.; chybnou věc pozastaví a
 - **Create Aeronautics: Compatibility** (22.11.): opravuje na lodích Alex's Mobs/Caves (pathfinding → OOM pád klienta),
   Storage Drawers (pád), Etched, Another Furniture, Immersive Paintings, Bits 'n' Bobs. **Carry On + Aeronautics Compat
   nepřidávat** – oprava je v Carry On od 2.2.6 a mod by s ním padal.
+- **Květiny a nůžky (22.12.):** [Let's Do] HerbalBrews přepisuje loot 11 vanilla květin (nůžky = jen Tea Blossom). Přepsáno v `kubejs/data/minecraft/loot_table/blocks/`: květina padne vždy, s nůžkami navíc Tea Blossom (jediný zdroj Tea Blossom; kvůli květináři z MineColonies).
 
 ## Configy packu (rozhodnutí)
 - Quark: Totem of Holding vypnutý (po smrti jen tělo z Corpse). Automatic Tool Restock a Variant Selector vypnuté.
