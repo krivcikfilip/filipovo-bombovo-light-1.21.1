@@ -2007,3 +2007,41 @@ metafile = true
 file = "mods/create-stock-bridge.pw.toml"
 hash = "e04ae91b53c33f6a4dea9ebc82be4255a56460a9e095a3a1fd748434e5dfb3bb"
 metafile = true
+
+[[files]]
+file = "mods/easy-npc-core.pw.toml"
+hash = "b1632bea5b3945fe9e32549e2f69adf5145bb6564ec0a918965bebcbb2665f2c"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-config-ui.pw.toml"
+hash = "b4a0470ab41d7c32977e000d83cfa5df5319a1b7afd2094188e92586e7c6e144"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/item/dukat.png"
+hash = "785734893a07ad53f588bf998f47cedddbdbdfc33a9ae766f4f2c1c304786f97"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/item/gros.png"
+hash = "ece7a2d9758e99ff4fe4ea76ae69a222ad5f067745ecbbdce9529bc2f9943b54"
+
+[[files]]
+file = "kubejs/data/bombovo/loot_modifiers/gros_v_truhlach.json"
+hash = "9f3d5ffd64aee1951d4d2d01df792c0bc4c92c548fc3b3c45cb04170ff25efeb"
+
+[[files]]
+file = "kubejs/data/bombovo/loot_table/gros.json"
+hash = "69a212ead0f1bbad7067189d3f9a15ccefc1f2074f29e6fc0df89f39416b7d96"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "1bf86cc07f4bb01a16db68d0e71a5360e755649d6da42445ea91f09b553b1828"
+
+[[files]]
+file = "kubejs/server_scripts/bombovo_mesto.js"
+hash = "143293f0bed83059bbfe9928172112d8b6f7d06df88a8236bb2fc44cfdfef4c3"
+
+[[files]]
+file = "kubejs/startup_scripts/bombovo_mena.js"
+hash = "698f2a725d6d49b42422ff9e776dee452989cfb555b05beb677f0c813ea5b4fa"
