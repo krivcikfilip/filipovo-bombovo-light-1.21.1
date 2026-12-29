@@ -1,6 +1,12 @@
 {
  "replace": false,
  "entries": [
-  "bombovo:gros_v_truhlach"
+  "bombovo:gros_v_truhlach",
+  "bombovo:nalez_ruiny",
+  "bombovo:nalez_nether",
+  "bombovo:nalez_end",
+  "bombovo:nalez_twilight",
+  "bombovo:nalez_aether",
+  "bombovo:nalez_vesmir"
  ]
 }
