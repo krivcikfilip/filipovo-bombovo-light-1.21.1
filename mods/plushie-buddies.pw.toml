@@ -1,0 +1,13 @@
+name = "Plushie Buddies"
+filename = "plushie_buddies-1.0.3-neofroge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5hoSWfrw/versions/ka2HEI77/plushie_buddies-1.0.3-neofroge-1.21.1.jar"
+hash-format = "sha512"
+hash = "39d983c9bcf559b14bf57237e1578f6c4ba89025ec0070d4a065f5730b3478c5b67a82e0d20e77d2f472a499ed09d9bd06b5259cbe0c42dabce57763122b80fe"
+
+[update]
+[update.modrinth]
+mod-id = "5hoSWfrw"
+version = "ka2HEI77"
