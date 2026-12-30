@@ -74,6 +74,7 @@ const VECI = [["plys_drak","plys/drak","Dračí medvěd","Odměna za poraženéh
   ["figurka_robot","figurka/robot","Zapomenutý robot","Sbírka: Vesmír","uncommon"],
   ["figurka_kosmonaut","figurka/kosmonaut","Malý kosmonaut","Sbírka: Vesmír","uncommon"],
   ["figurka_cerv","figurka/cerv","Měsíční červ","Sbírka: Vesmír","uncommon"]]
+global.bbVeci = VECI   // bombovo_doplnky.js z nich dělá věci na nošení
 const NALEZY = [["ruiny","Prastarý nález","Ruiny"],
   ["nether","Žhavý nález","Nether"],
   ["end","Hvězdný nález","End"],

@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "entities": [
+  "minecraft:player"
+ ],
+ "slots": [
+  "bombovo_zada",
+  "bombovo_rameno",
+  "bombovo_aura"
+ ]
+}

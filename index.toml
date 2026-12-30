@@ -2040,7 +2040,7 @@ hash = "4bba37778a66b030bb8d405ff41cd8946059244e844c0e5c70716d298f87d589"
 
 [[files]]
 file = "kubejs/server_scripts/bombovo_mesto.js"
-hash = "30286a22fc6af15cc9d3a3d660a6e083da88028060b04264f692e88ddc53d576"
+hash = "2c6e5a598be14c70b1e476d9616cea565844f0b4e3178401f5f117f25295c24e"
 
 [[files]]
 file = "kubejs/startup_scripts/bombovo_mena.js"
@@ -2382,7 +2382,7 @@ hash = "1cdc7543192783203f9992bd8bb083d34d3a554e3da74f22f810c966a37ccdfd"
 
 [[files]]
 file = "kubejs/data/bombovo/function/postavy2.mcfunction"
-hash = "0c6479105e3c7bb79a3e6fe96e68688e6969e56044c872ae36022655a07b081f"
+hash = "a9ba948baf1d1fd6e3e9806fde3aa30af3882b1954e5f1a99b38dc43cd133b58"
 
 [[files]]
 file = "kubejs/data/bombovo/loot_modifiers/nalez_aether.json"
@@ -2434,7 +2434,7 @@ hash = "29980f9947f48d423e577a05c18240684bc15b4eb579d53432984852bcb8a363"
 
 [[files]]
 file = "kubejs/startup_scripts/bombovo_sbirka.js"
-hash = "6746f5b3df5fc0956471d868ab6b8969b9fc1cbea71c509491820029f89944f2"
+hash = "fbd6a90fd7c959368dc2bb6b3f5ded2d7a5810905dfcb0cd67e03b145d00cfd5"
 
 [[files]]
 file = "config/cosmeticarmorreworked-common.json"
@@ -3035,3 +3035,327 @@ hash = "7a194165c6530b11b4d23656413684288e7e968c00232f80ce61a250462502bc"
 [[files]]
 file = "kubejs/client_scripts/bombovo_okna.js"
 hash = "84d84f654877dc5c3ec6d90d8525fa44ac6afccc76c1e3ebc618e60e38956692"
+
+[[files]]
+file = "mods/better-banners-mod.pw.toml"
+hash = "cbcc07bd35c320c5466699bba04b0a68d358dd2eae8a588aca4194bb6892d8c9"
+metafile = true
+
+[[files]]
+file = "mods/plushiefriends.pw.toml"
+hash = "3eef5af6d4314cdda13ca3e03fa824fc5dbf10d97183a93ff31f10816bf0c37a"
+metafile = true
+
+[[files]]
+file = "mods/syrup-library.pw.toml"
+hash = "e7db402a424a929de27a8caee3e8fff22d303253c90af3e7ada8514703965b00"
+metafile = true
+
+[[files]]
+file = "mods/bossesrise.pw.toml"
+hash = "d20e603af6e9156021a1b8db31edd187a089b2b21cd7f70fa7eb7507bf81dbf9"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/bombovo/lang/cs_cz.json"
+hash = "cd61a23df842345cb86f4fbbec8d9a51bfb48516283d86207410879287e4c00c"
+
+[[files]]
+file = "kubejs/assets/bombovo/lang/en_us.json"
+hash = "cd61a23df842345cb86f4fbbec8d9a51bfb48516283d86207410879287e4c00c"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/figurka_z_kure.json"
+hash = "014dcf279ef1ad790bba43f5f9f4b88e47c68527eab3db1f931c58b96c7e71db"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/figurka_z_papousek.json"
+hash = "0692215376cff4551f06c225ade1561287a7f3cc62383d1df4705fbb9d5119d2"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_a_arachna.json"
+hash = "a01664785b350bf86107c9c65b73f14a9a7370423ec524aaf2606b968f46bfc0"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_a_helvar.json"
+hash = "3b4b25a402d0532babe32d330acc52fd264a4e79fe475a4f15278ca94c84b4d5"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_a_ignar.json"
+hash = "6854da341a351cef67695123eb068d830d9c9b09e85d7cdbeb0f164724392e6c"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_a_morvan.json"
+hash = "03784cfb0e8593b0e1c3c05c32a33a60172807263d511c2afead76d15d37ccaa"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_a_skor.json"
+hash = "a278654ad269bbfe4f7c9508308fecff972586b764aed4d334c4cbab57f84592"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_z_hnedy.json"
+hash = "45f06d5c9c7e90276931fb3be561e3ea511ef1d88c49c79cfec5e35bff56a4b3"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_z_ledni.json"
+hash = "d93989759e006636da3a561db87f6d1056c24c2d9d3763101e1926a26a7fb89e"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_z_panda.json"
+hash = "a4bf0ed9957a866124d0dc6afee82adc23a4564fc63559d66dbc3bbae812c37c"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys_z_ruzovy.json"
+hash = "144da2d448de58ec110d0db811bfcc8c3a1f246a9db7b84d83e10e8e3035d8c2"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/figurka/z_kure.json"
+hash = "edbd1cddd40bb31ce9e1945efe9ae4893a6686d15decf7cb52e709ab60ddd8d4"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/figurka/z_papousek.json"
+hash = "730f04b6b28c5827f385d7c6018fae85978ec5472fbc6494db1fe9c77c6eeb24"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/a_arachna.json"
+hash = "b0278a85e0e8ee92813eb3f0501a85e8d46a358b0cdd06697d97a68515702202"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/a_helvar.json"
+hash = "262a9bd66ecc65b134b7a19d4d7cb64052f6d1d3e54afebe5b69324bb0e0602c"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/a_ignar.json"
+hash = "7cca31f17b92e4bd629faed36337d947aebeaf37b73adb32b0b1ff41cdb1a571"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/a_morvan.json"
+hash = "0d2a79b832239e484f355e7264a289be1582b1f10fe3856edb4ee866936b85f5"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/a_skor.json"
+hash = "ae8fb5fc6e58c137505d7fea2994e271707a9d7b7f6d5cb1e2dfc5a32c433146"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/z_hnedy.json"
+hash = "d302fcc1e919143a9f3b9d0d336dff7bd650be00a760d986c53e1b4fef073e51"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/z_ledni.json"
+hash = "155885b1aaf498d052e36b740c47cf090963d2be96cda540223b3918bfd3dbed"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/z_panda.json"
+hash = "25fb6d20ef02bde263b5410d2c33d5e672eb118b18b9d929d113be631c3019e0"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/block/plys/z_ruzovy.json"
+hash = "511b2c47c316485a48d79c69e105d63336079f19b66f4d5df7391fcc8be8b78b"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/figurka_z_kure.json"
+hash = "014dcf279ef1ad790bba43f5f9f4b88e47c68527eab3db1f931c58b96c7e71db"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/figurka_z_papousek.json"
+hash = "0692215376cff4551f06c225ade1561287a7f3cc62383d1df4705fbb9d5119d2"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_a_arachna.json"
+hash = "a01664785b350bf86107c9c65b73f14a9a7370423ec524aaf2606b968f46bfc0"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_a_helvar.json"
+hash = "3b4b25a402d0532babe32d330acc52fd264a4e79fe475a4f15278ca94c84b4d5"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_a_ignar.json"
+hash = "6854da341a351cef67695123eb068d830d9c9b09e85d7cdbeb0f164724392e6c"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_a_morvan.json"
+hash = "03784cfb0e8593b0e1c3c05c32a33a60172807263d511c2afead76d15d37ccaa"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_a_skor.json"
+hash = "a278654ad269bbfe4f7c9508308fecff972586b764aed4d334c4cbab57f84592"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_z_hnedy.json"
+hash = "45f06d5c9c7e90276931fb3be561e3ea511ef1d88c49c79cfec5e35bff56a4b3"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_z_ledni.json"
+hash = "d93989759e006636da3a561db87f6d1056c24c2d9d3763101e1926a26a7fb89e"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_z_panda.json"
+hash = "a4bf0ed9957a866124d0dc6afee82adc23a4564fc63559d66dbc3bbae812c37c"
+
+[[files]]
+file = "kubejs/assets/bombovo/models/item/plys_z_ruzovy.json"
+hash = "144da2d448de58ec110d0db811bfcc8c3a1f246a9db7b84d83e10e8e3035d8c2"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/block/barvy2.png"
+hash = "926a096a5d369d65c1bb835bf9629eae3139c14df951ccf9b175e9cfccba568e"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/gui/slot/bombovo_aura.png"
+hash = "3c4b3a3846d5edea3aad6f020c1afcb62fb426c4171523ddd7a86d6f481a1429"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/gui/slot/bombovo_rameno.png"
+hash = "9f16501020ff274dd29bd3452656afb62c08521101c7f17646273911defa0ae1"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/gui/slot/bombovo_zada.png"
+hash = "83fefed193c11207e2d6d6fdff695f4dd90d246e06976815dc114889b88a41ae"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/item/aura_hvezdy.png"
+hash = "3887238b10b046a334a3bd408128515e07ab75b2888c645947581c6a18cfd655"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/item/aura_noty.png"
+hash = "97c64cacd9f376eeced7b4be43b039b667e6b04bda36a246b236472fd539e7a3"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/item/aura_srdce.png"
+hash = "605fa14c851a81e8b3496af1c92ed9cbd3415997c7c5180a062549556d93c48d"
+
+[[files]]
+file = "kubejs/assets/bombovo/textures/item/aura_vlocky.png"
+hash = "a556d90e7abf97ca5da3c67b165ba0486dcf59d0497fcda67d7dcf8ea7cfa58a"
+
+[[files]]
+file = "kubejs/data/accessories/tags/item/bombovo_aura.json"
+hash = "f0eadb9ea7b0cb70578c0422852bc16350b1a58e92a64467ee99f8309f60beea"
+
+[[files]]
+file = "kubejs/data/accessories/tags/item/bombovo_rameno.json"
+hash = "104a02bbb4b01c8f2f5355fa0b7a3fedfb9f296802c13fe9a3b0428451ea153b"
+
+[[files]]
+file = "kubejs/data/accessories/tags/item/bombovo_zada.json"
+hash = "eba748b7676d73e3624b60bef803e80d4fa99ff605753b9cc4780f3212aa4608"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/crossbow_pirate.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/dragon_guard_sword.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/flaming_skeleton_guard_fireball.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/flaming_skeleton_guard_sword.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/infernal_dragon.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/kraken.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/pirate_captain.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/pirate_rook.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/sandworm.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/soul_knight_wither_skeleton.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/soul_skeleton.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/underworld_knight.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/loot_table/entities/yeti.json"
+hash = "f5b28a73d5574be08d4794e40078a50c25bb138c30587454ee6ddb81eefb63b5"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/dragon_tower.json"
+hash = "e73b9f83aa668b43089769fab06794056a74b98958a9419ddc1a6bcfd78fde2d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/kraken_ship.json"
+hash = "e73b9f83aa668b43089769fab06794056a74b98958a9419ddc1a6bcfd78fde2d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/sandworm_nest.json"
+hash = "e73b9f83aa668b43089769fab06794056a74b98958a9419ddc1a6bcfd78fde2d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/underworld_arena.json"
+hash = "e73b9f83aa668b43089769fab06794056a74b98958a9419ddc1a6bcfd78fde2d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/yeti_hideout.json"
+hash = "e73b9f83aa668b43089769fab06794056a74b98958a9419ddc1a6bcfd78fde2d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/dragon_tower.json"
+hash = "89078b5e87db8ffd61de42e2126dfbcdb678fabdd9a68950df40d9d858d4f20d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/kraken_ship.json"
+hash = "af783dd5043713c85951ba94a961f61ac2d6f822c9cd39fcc4bf5ad8733113fc"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/sandworm_nest.json"
+hash = "7dbd4157219c78669fe6f92fad42afe7ad2411a9074aaeae35ca1bd0b8ff35e9"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/underworld_arena.json"
+hash = "b4c91d148289909e525f9524f60ea8a0ce8c7d4fbb151a8b97b9774faaba3b1d"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/worldgen/structure_set/yeti_hideout.json"
+hash = "979e279b88f6bc01815c8d4fab0c2c5634951454f80e19f91f50a345c5bc811e"
+
+[[files]]
+file = "kubejs/data/bombovo/accessories/entity/hrac.json"
+hash = "460bf31794f9b5f3e8f531c0a1fb91a6fb2d21f087a91b63f4dae4f879734285"
+
+[[files]]
+file = "kubejs/data/bombovo/accessories/slot/bombovo_aura.json"
+hash = "433fd741c6ed1d041a8190c0a3aa3b3a0b1dae1aa1725f4bafdaf6f62f990024"
+
+[[files]]
+file = "kubejs/data/bombovo/accessories/slot/bombovo_rameno.json"
+hash = "51db870f3f8207fcac2221419acd66195d386ca8c48322248daca97b5bd606d5"
+
+[[files]]
+file = "kubejs/data/bombovo/accessories/slot/bombovo_zada.json"
+hash = "cc7dc7ad752837f49b0f1ca9608181ac67937600acb684f9b8c372485625ff35"
+
+[[files]]
+file = "kubejs/data/bombovo/function/stavba2.mcfunction"
+hash = "a86aa4d79475227a9fdf1697e8e4ff25cbcecb215c1ac91627aa925fd5f5767e"
+
+[[files]]
+file = "kubejs/startup_scripts/bombovo_doplnky.js"
+hash = "2c81aeddde428e438f8a89e475f0d4bf1f36f0555e8b582d8ba74b837eccc2db"
+
+[[files]]
+file = "config/block_factorys_bosses-server.toml"
+hash = "38d8b232f39cafe536469d6160ad37118df7ad6adc8117a6b6ff15a82024527b"

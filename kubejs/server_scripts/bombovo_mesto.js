@@ -14,9 +14,10 @@ const NbtIo = Java.loadClass('net.minecraft.nbt.NbtIo')
 const MemoryModuleType = Java.loadClass('net.minecraft.world.entity.ai.memory.MemoryModuleType')
 const LevelResource = Java.loadClass('net.minecraft.world.level.storage.LevelResource')
 const TAG_MOB = 'bb_arena_mob'   // příšery v aréně (správce arény má tag bb_arena, proto jiný název)
-const TYDEN = 7 * 24 * 3600 * 1000
-const ODMENA_ZAKAZKA = 12        // grošů každému hráči
-const FOND_TYDNE = 15            // kolik grošů týdně přibude každému do fondu arény
+const DEN = 24 * 3600 * 1000   // město žije po dnech, nový den začíná v 5 ráno
+const ODMENA_ZAKAZKA = 6        // grošů každému hráči
+const FOND_DNE = 5               // kolik grošů denně přibude každému do fondu arény
+const ZAKAZEK_CEKA = 3           // kolik nesplněných zakázek nejvýš počká
 const CENA_HLAVY = 5
 
 const ZAKAZKY = [
@@ -145,10 +146,11 @@ const OBTIZNOST = {
     [ [['luminous_beasts:horseless_headsman', 1], ['minecraft:wither_skeleton', 3, SEK]],
       [['luminous_beasts:horseless_headsman', 1], ['minecraft:piglin_brute', 2, BRUTE]],
       [['luminous_beasts:horseless_headsman', 1], ['minecraft:pillager', 4, KUS]] ]] },
-  nekonecna: { jmeno: 'Nekonečná', odmena: 0, neko: true, vlny: [] }
+  nekonecna: { jmeno: 'Nekonečná', odmena: 0, neko: true, vlny: [] },
+  boss: { jmeno: 'Boss dne', odmena: 0, vlny: [] }
 }
 const HLAVNI = ['panos', 'rytir', 'sampion']
-const MILNIKY = { 4: 2, 8: 4, 12: 6 }     // nekonečná: groše za dosaženou vlnu (z týdenního fondu)
+const MILNIKY = { 4: 2, 8: 4, 12: 6 }     // nekonečná: groše za dosaženou vlnu (z fondu)
 // Vylepšení v nekonečné aréně. Atributy se nasazují dočasně (neukládají se), takže po pádu ani odpojení nezůstanou.
 const VYLEPSENI = {
   srdce: { jm: 'Srdce', ik: 'minecraft:golden_apple', max: 3, popis: ['+2 srdíčka navíc'], attr: [['minecraft:generic.max_health', 4, 'ADD_VALUE']] },
@@ -180,7 +182,7 @@ const ZAKLAD_SKORE = { panos: 0, rytir: 2, sampion: 4 }
 const TITULY = [[3, 'Odvážlivec', 'green'], [7, 'Šampion písku', 'aqua'], [11, 'Nepřemožitelný', 'gold']]
 const titulZa = sk => { let t = null; TITULY.forEach((x, i) => { if ((sk || 0) >= x[0]) t = i }); return t }
 const nahoda = seed => { let x = Math.abs(Math.floor(seed)) % 2147483646 + 1; let f = () => (x = x * 48271 % 2147483647) / 2147483647; f(); f(); f(); return f }
-// Pravidlo týdne: střídají se samy každé pondělí. pocet/zivot násobí obyčejné nepřátele (ne bosse), velikost, rychli = nepřátelé.
+// Pravidlo dne: střídají se samy každý den. pocet/zivot násobí obyčejné nepřátele (ne bosse), velikost, rychli = nepřátelé.
 const PRAVIDLA = [
   { jmeno: 'Čistý boj', popis: ['Bez zvláštních pravidel.'] },
   { jmeno: 'Splašení', popis: ['Nepřátelé jsou rychlejší.'], rychli: 1 },
@@ -211,6 +213,7 @@ const nacti = server => {
   if (!D.rekordy) D.rekordy = {}
   if (!D.zak) D.zak = { hotovo: 0, dodano: {} }
   if (D.ochrana === undefined) D.ochrana = true
+  if (D.verzeAreny !== 2) { D.verzeAreny = 2; HLAVNI.forEach(k => { delete D.rekordy[k] }) }   // od úkolů a elit se časy nedají srovnat
   return D
 }
 const uloz = server => { server.persistentData.putString('bombovo_mesto', JSON.stringify(D)) }
@@ -235,11 +238,16 @@ const nazev = id => Item.of(id).hoverName
 
 const zapisHrace = player => {
   let d = nacti(player.server), u = String(player.uuid)
-  if (!d.hraci[u]) { d.hraci[u] = { jmeno: String(player.username), od: ted(), ceka: 0, vyplaceno: 0 }; uloz(player.server) }
+  if (!d.hraci[u]) { d.hraci[u] = { jmeno: String(player.username), od: ted(), ceka: 0, fz: FOND_DNE, fd: cisloDne() }; uloz(player.server) }
   return d.hraci[u]
 }
 const vyplat = (player, n) => { mince(n).forEach(i => player.give(i)) }
-const fond = h => FOND_TYDNE * (1 + Math.floor((ted() - h.od) / TYDEN)) - h.vyplaceno
+// Fond arény: co hráči zbylo (fz) k danému dni (fd), od té doby přibývá každý den. Kdo má ještě starý týdenní fond, zůstatek si přenese.
+const fond = h => {
+  if (h.fd === undefined) { h.fz = Math.max(0, 15 * (1 + Math.floor((ted() - h.od) / (7 * DEN))) - (h.vyplaceno || 0)); h.fd = cisloDne(); delete h.vyplaceno }
+  return h.fz + FOND_DNE * (cisloDne() - h.fd)
+}
+const zFondu = (h, n) => { fond(h); h.fz -= n }
 
 // Výplata: mrtvému nebo nepřipojenému hráči by groše propadly, proto počkají na něj.
 const zaplat = (h, p, n) => { if (p && p.isAlive()) { vyplat(p, n); return true } h.ceka += n; return false }
@@ -259,19 +267,40 @@ PlayerEvents.loggedIn(event => {
   let h = zapisHrace(event.player), p = event.player
   // Kdyby server spadl uprostřed hry v kasinu: výhra i rozehraná sázka se vrátí.
   if (h.vyhra || h.vsazeno) { h.ceka += (h.vyhra || 0) + (h.vsazeno || 0); h.vyhra = 0; h.vsazeno = 0; ulozHned(p.server, p) }
+  h.jmeno = String(p.username)
+  if (p.getTags().contains('bb_bar') && D.mesto && !(A && A.hraci[String(p.uuid)])) {   // server spadl uprostřed zápasu
+    p.removeTag('bb_bar'); let sa = W(AR.stred)
+    if (jeOW(p.level) && Math.abs(p.x - sa[0]) <= 36 && Math.abs(p.z - sa[2]) <= 22 && p.y < sa[1] + 3 && p.y > sa[1] - 3) p.server.scheduleInTicks(10, () => { naTribunu(p); p.tell(Text.yellow('Zápas přerušil restart serveru. O nic jsi nepřišel/nepřišla.')) })
+  }
+  if (h.nosi || h.barva) nosTitul(p, h)
+  vratLuk(p)
+  if (h.hlaska && (!HLASKA_KDY[h.jmeno] || ted() - HLASKA_KDY[h.jmeno] > 600000)) {
+    HLASKA_KDY[h.jmeno] = ted()
+    p.server.scheduleInTicks(20, () => { if (zivy()) p.server.tell(jmenoHrace(p.server, h).append(Text.gray(': ')).append(Text.of('„' + h.hlaska + '“').white().italic(true))) })
+  }
 })
 
-// Číslo týdne od pondělí do neděle. S novým týdnem začínají týdenní rekordy arény znovu.
-const cisloTydne = () => Math.floor((ted() - 4 * 86400000) / TYDEN)
-const tydenAreny = d => {
-  let t = cisloTydne() + (d.posun || 0)
-  if (d.tydenAr !== t) { d.tydenAr = t; d.rekTyd = {} }
+// Číslo dne. Mění se ve 4:00 UTC (u nás v 5 ráno, v létě v 6), aby se nic nepřeklopilo uprostřed večera.
+const cisloDne = () => Math.floor((ted() - 4 * 3600000) / DEN)
+const doRana = () => { let h = Math.ceil(((cisloDne() + 1) * DEN + 4 * 3600000 - ted()) / 3600000); return h <= 1 ? 'do hodiny' : 'za ' + h + (h < 5 ? ' hodiny' : ' hodin') }
+const denAreny = d => {
+  let t = cisloDne() + (d.posun || 0)
+  if (d.denAr !== t) { d.denAr = t; d.rekDen = {} }
   return PRAVIDLA[t % PRAVIDLA.length]
 }
 
 // ---------- ZAKÁZKY ----------
-// Každý týden přibude jedna. Nesplněné se neztrácí, čekají ve frontě.
-const vydano = d => d.zak.od ? 1 + Math.floor((ted() - d.zak.od) / TYDEN) : 0
+// Každý den přibude jedna, nesplněné čekají ve frontě (nejvýš ZAKAZEK_CEKA). d.zak.den = den první zakázky.
+const vydano = d => {
+  let z = d.zak; if (!z.od) return 0
+  if (z.den === undefined) {   // přechod ze starých týdenních: rozdělaná zůstane, ostatní přibudou po dnech
+    z.den = cisloDne() - z.hotovo; let c = ZAKAZKY[z.hotovo % ZAKAZKY.length][1]
+    for (let id in z.dodano) z.dodano[id] = Math.min(z.dodano[id], c[id] || 0)
+  }
+  let v = 1 + cisloDne() - z.den, navic = v - z.hotovo - ZAKAZEK_CEKA
+  if (navic > 0) { z.den += navic; v -= navic }
+  return v
+}
 const aktualni = d => d.zak.hotovo < vydano(d) ? ZAKAZKY[d.zak.hotovo % ZAKAZKY.length] : null
 const zbyva = (d, z) => { let r = {}; for (let id in z[1]) { let k = z[1][id] - (d.zak.dodano[id] || 0); if (k > 0) r[id] = k } return r }
 
@@ -279,8 +308,7 @@ const ukazZakazku = p => {
   let d = nacti(p.server), z = aktualni(d)
   if (!d.zak.od) { p.tell(Text.gray('Město zatím žádnou zakázku nevypsalo.')); return }
   if (!z) {
-    let dni = Math.ceil((d.zak.od + vydano(d) * TYDEN - ted()) / 86400000)
-    p.tell(zlata('Všechno je splněno! ').append(Text.gray('Další zakázka přibude za ' + (dni === 1 ? '1 den' : dni < 5 ? dni + ' dny' : dni + ' dní') + '.'))); return
+    p.tell(zlata('Všechno je splněno! ').append(Text.gray('Další zakázka přibude ' + doRana() + '.'))); return
   }
   p.tell(zlata('Zakázka města: ' + z[0]))
   for (let id in z[1]) {
@@ -304,11 +332,11 @@ const predej = p => {
     }
     if (vzato) { d.zak.dodano[id] = (d.zak.dodano[id] || 0) + vzato; dal.push([id, vzato]) }
   }
-  if (!dal.length) { p.tell(Text.red('Nemáš u sebe nic, co město potřebuje.')); ukazZakazku(p); return }
+  if (!dal.length && Object.keys(chybi).length) { p.tell(Text.red('Nemáš u sebe nic, co město potřebuje.')); ukazZakazku(p); return }
   p.sendInventoryUpdate()
   let t = Text.of(p.username).white().append(Text.gray(' přinesl/a pro město: '))
   dal.forEach((x, i) => { t.append(Text.of((i ? ', ' : '') + x[1] + '× ').yellow()).append(nazev(x[0])) })
-  p.server.tell(t)
+  if (dal.length) p.server.tell(t)
   if (Object.keys(zbyva(d, z)).length === 0) {
     d.zak.hotovo++; d.zak.dodano = {}
     p.server.tell(zlata('✦ Zakázka „' + z[0] + '“ je splněná! Každý dostává ' + grosu(ODMENA_ZAKAZKA) + '.'))
@@ -332,15 +360,15 @@ const tabule = server => {
       t.push({ translate: String(Item.of(id).descriptionId), color: m >= c ? 'green' : 'gray' }, { text: '  ' + m + '/' + c + '\n', color: m >= c ? 'green' : 'yellow' })
     }
     t.push({ text: 'Odměna: ' + grosu(ODMENA_ZAKAZKA) + ' každému', color: 'yellow' })
-  } else t.push({ text: 'Všechno splněno,\ndíky! Další zakázka\npřibude příští týden.', color: 'green' })
+  } else t.push({ text: 'Všechno splněno,\ndíky! Další zakázka\npřibude zítra.', color: 'green' })
   if (d.zak.hotovo) t.push({ text: '\nSplněno celkem: ' + d.zak.hotovo, color: 'dark_gray' })
   server.runCommandSilent('data merge entity @e[type=text_display,tag=bb_tab_zakazka,limit=1] {text:' + js(t) + '}')
-  let pr = tydenAreny(d), r = ['', { text: 'REKORDY TÝDNE\n', color: 'gold', bold: true }, { text: 'Pravidlo: ' + pr.jmeno + '\n', color: 'aqua' }]
+  let pr = denAreny(d), r = ['', { text: 'DNEŠNÍ REKORDY\n', color: 'gold', bold: true }, { text: 'Pravidlo: ' + pr.jmeno + '\nBoss dne: ' + bossDne().jm.split(',')[0] + '\n', color: 'aqua' }]
   HLAVNI.forEach(k => {
-    let q = d.rekTyd[k]
+    let a = d.rekDen[k + '1'], b = d.rekDen[k + 'T'], q = !a ? b : !b ? a : a.cas <= b.cas ? a : b
     r.push({ text: OBTIZNOST[k].jmeno + ': ', color: 'yellow' }, q ? { text: cas(q.cas) + '  ' + q.kdo + '\n', color: 'white' } : { text: 'zatím nikdo\n', color: 'gray' })
   })
-  let nk = lepsiNeko(d.rekTyd)
+  let nk = lepsiNeko(d.rekDen)
   r.push({ text: 'Nekonečná: ', color: 'yellow' }, nk ? { text: 'vlna ' + nk.vlna + '  ' + nk.kdo + '\n', color: 'white' } : { text: 'zatím nikdo\n', color: 'gray' })
   server.runCommandSilent('execute as @e[type=text_display,tag=bb_tab_rekordy] run data merge entity @s {text:' + js(r) + '}')
 }
@@ -472,27 +500,33 @@ const dostaveno = server => {
   if (!(c ? najdiMesto(server, c[0], c[2]) : najdiMesto(server))) return
   server.runCommandSilent('scoreboard players set #hotovo bb_stav 0')
   if (c) { server.runCommandSilent('setworldspawn ' + c[0] + ' ' + c[1] + ' ' + (c[2] + 18)); server.runCommandSilent('gamerule spawnRadius 3') }
-  delete D.stavi; D.postavy2 = 0; ulozHned(server)
+  delete D.stavi; D.postavy2 = 0; D.stavba2 = 0; ulozHned(server)
   postavy2(server)
   server.tell(zlata('Město je připravené. ').append(Text.gray('Obchodníci, starosta i aréna fungují. Průvodce čeká na náměstí.')))
 }
 
 // Postavy, které přibyly později. Jsou v kubejs/data (ne v datapacku světa), takže se po aktualizaci packu objeví samy.
-const POSTAVY2 = /*P2*/[["potulny", -13, 1, 21], ["svaca", 12, 1, 101], ["vycep", -11, 2, -30], ["krupier", 9, 2, 73], ["sberatelka", 50, 1, 104], ["krejci", 24, 1, 10], ["semena", 38, 1, 27], ["popisek", 30, 1, -19], ["popisek", -13, 1, 21], ["popisek", 24, 1, 10], ["popisek", 31, 1, -9], ["popisek", 40, 1, 9], ["popisek", 40, 1, 14], ["popisek", 40, 1, 19], ["popisek", -16, 1, -16], ["popisek", 30, 1, -14], ["popisek", 16, 1, 16], ["popisek", 16, 1, -16], ["popisek", 31, 1, 24], ["popisek", 38, 1, 27], ["popisek", -16, 1, 16], ["popisek", 24, 1, -6], ["popisek", 12, 1, 101], ["popisek", 4, 1, -52], ["popisek", 5, 1, 104], ["popisek", 9, 2, 73], ["popisek", 50, 1, 104], ["popisek", 63, 1, 107], ["popisek", -11, 2, -30], ["popisek", 3, 1, 15]]/*KONEC*/
-const POSTAVY2_VERZE = /*V2*/47001634/*KONEC*/
+const POSTAVY2 = /*P2*/[["potulny", -13, 1, 21], ["svaca", 12, 1, 101], ["vycep", -11, 2, -30], ["krupier", 9, 2, 73], ["sberatelka", 50, 1, 104], ["krejci", 24, 1, 10], ["semena", 38, 1, 27], ["strelec", 19, 1, 98], ["popisek", 30, 1, -19], ["popisek", -13, 1, 21], ["popisek", 24, 1, 10], ["popisek", 31, 1, -9], ["popisek", 40, 1, 9], ["popisek", 40, 1, 14], ["popisek", 40, 1, 19], ["popisek", -16, 1, -16], ["popisek", 30, 1, -14], ["popisek", 16, 1, 16], ["popisek", 16, 1, -16], ["popisek", 31, 1, 24], ["popisek", 38, 1, 27], ["popisek", 19, 1, 98], ["popisek", -16, 1, 16], ["popisek", 24, 1, -6], ["popisek", 12, 1, 101], ["popisek", 4, 1, -52], ["popisek", 5, 1, 104], ["popisek", 9, 2, 73], ["popisek", 50, 1, 104], ["popisek", 63, 1, 107], ["popisek", -11, 2, -30], ["popisek", 3, 1, 15]]/*KONEC*/
+const POSTAVY2_VERZE = /*V2*/245748293/*KONEC*/
+// Stavby, které přibyly později (střelnice). Postaví se jednou, a pak jen když se změní.
+const STAVBA2_VERZE = /*V3*/220206041/*KONEC*/
+const STAVBA2_KDE = [['', 13, 1, 89], ['', 18, 1, 96], ['', 26, 1, 92], ['', 33, 1, 92], ['', 39, 1, 89], ['', 39, 1, 95], ['', 12, 1, 12], ['', -12, 1, 12], ['', 12, 1, -12], ['', -12, 1, -12]]
 let STAVIM2 = false
 const postavy2 = server => {
   if (!D.mesto || STAVIM2 || !POSTAVY2) return
   STAVIM2 = true
   let m = D.mesto, kusy = {}
-  POSTAVY2.forEach(q => { kusy[((m[0] + q[1]) >> 4) + ',' + ((m[2] + q[3]) >> 4)] = 1 })
+  POSTAVY2.concat(STAVBA2_KDE).forEach(q => { kusy[((m[0] + q[1]) >> 4) + ',' + ((m[2] + q[3]) >> 4)] = 1 })
   let drz2 = co => { for (let k in kusy) { let a = k.split(','); server.runCommandSilent('execute in minecraft:overworld run forceload ' + co + ' ' + a[0] * 16 + ' ' + a[1] * 16) } }
   drz2('add')
   server.scheduleInTicks(160, () => {
     STAVIM2 = false; if (!zivy()) return
     //   // 8 s: ať se stihnou načíst i entity, jinak by vznikli dvojníci
     server.runCommandSilent('kill @e[tag=bb_npc2]')
+    if (D.stavba2 !== STAVBA2_VERZE) { server.runCommandSilent('execute in minecraft:overworld positioned ' + (m[0] + 0.5) + ' ' + m[1] + ' ' + (m[2] + 0.5) + ' run function bombovo:stavba2'); D.stavba2 = STAVBA2_VERZE }
     server.runCommandSilent('execute in minecraft:overworld positioned ' + (m[0] + 0.5) + ' ' + m[1] + ' ' + (m[2] + 0.5) + ' run function bombovo:postavy2')
+    for (let i = 0; i < 4; i++) { podstavec(server, i); socha(server, i) }
+    strTabule(server)
     D.postavy2 = POSTAVY2_VERZE; uloz(server)
     server.runCommandSilent('save-all')   // jinak by po pádu data tvrdila, že postavy stojí, ale ve světě by nebyly
     server.scheduleInTicks(20, () => { drz2('remove'); server.runCommandSilent('function stavby:trofeje_priprav') })
@@ -567,6 +601,7 @@ const W = r => { let m = D.mesto; return [m[0] + r[0], m[1] + r[1], m[2] + r[2]]
 const vArene = u => A && A.stav !== 'cekani' && A.hraci[u] && A.hraci[u].hraje
 const hrac = (server, u) => { let q = null; server.players.forEach(x => { if (String(x.uuid) === u) q = x }); return q }
 const ucastnici = (server, jenHrajici) => Object.keys(A.hraci).filter(u => !jenHrajici || A.hraci[u].hraje).map(u => hrac(server, u)).filter(p => p)
+const kdoBojoval = () => { let v = Object.keys(A.hraci).filter(u => !A.hraci[u].vzdal && !A.hraci[u].odpojen); return (v.length ? v : Object.keys(A.hraci)).map(u => A.hraci[u].jmeno).join(', ') }
 const vsem = (server, t) => ucastnici(server).forEach(p => p.tell(t))
 const titul = (server, a, b) => ucastnici(server).forEach(p => {
   server.runCommandSilent('title ' + p.username + ' times 5 40 10')
@@ -611,19 +646,16 @@ const vyberVyl = (p, i, sam) => {
   if (k === 'navrat') {
     let q = padli(p.server)[0]
     if (q) {
-      let zq = A.hraci[String(q.uuid)], s = W(AR.stred)
-      zq.hraje = true; zq.padl = 0; zq.venku = 0; zq.nezr = ted() + 3000
-      p.server.runCommandSilent('execute in minecraft:overworld run tp ' + q.username + ' ' + (s[0] + 0.5) + ' ' + s[1] + ' ' + (s[2] + 0.5))
-      nasad(q); q.setHealth(q.getMaxHealth() / 2)
+      let s = W(AR.stred); vratDoBoje(p.server, q, s[0] + 0.5, s[2] + 0.5, 0.5)
       vsem(p.server, Text.green(p.username + ' vrátil/a do boje: ' + q.username + '!'))
     } else p.heal(8)
   } else { nasad(p); if (k === 'srdce') p.heal(4) }
   p.tell(Text.green((sam ? 'Vybráno za tebe: ' : 'Máš vylepšení: ') + VYLEPSENI[k].jm + '. '))
   if (p.containerMenu instanceof CustomChestMenu) p.closeMenu()
 }
-// Sestava vlny v nekonečné aréně. Losuje se podle týdne, takže celý týden mají všichni stejné vlny.
+// Sestava vlny v nekonečné aréně. Losuje se podle dne, takže celý den mají všichni stejné vlny.
 const nekoVlna = v => {
-  let r = nahoda((cisloTydne() + (D.posun || 0)) * 7919 + 17), ven = null, minule = ''
+  let r = nahoda((cisloDne() + (D.posun || 0)) * 7919 + 17), ven = null, minule = ''
   for (let w = 1; w <= v; w++) {   // projede se od začátku, aby po sobě nešly dvě stejné sestavy
     let druh = w <= 3 ? 'panos' : w <= 7 || r() < 0.25 ? 'rytir' : 'sampion', vse = []
     OBTIZNOST[druh].vlny.forEach(x => x.forEach(y => { if (!y.some(m => m[0] === 'minecraft:ravager' || m[0] === 'luminous_beasts:horseless_headsman') && y[0][0] !== minule) vse.push(y) }))
@@ -639,36 +671,36 @@ const nekoVlna = v => {
 }
 // Průběžně po každé vlně, aby výkon nezmizel, když server uprostřed zápasu skončí.
 const zapisVlnu = server => {
-  let d = nacti(server), v = A.hotovo, k = A.pocet > 1 ? 'nekoT' : 'neko1', z = { vlna: v, kdo: Object.keys(A.hraci).map(u => A.hraci[u].jmeno).join(', ') }
-  tydenAreny(d)
-  if (!d.rekTyd[k] || v > d.rekTyd[k].vlna) d.rekTyd[k] = z
+  let d = nacti(server), v = A.hotovo, k = A.pocet > 1 ? 'nekoT' : 'neko1', z = { vlna: v, kdo: kdoBojoval() }
+  denAreny(d)
+  if (!d.rekDen[k] || v > d.rekDen[k].vlna) d.rekDen[k] = z
   if (!d.rekordy[k] || v > d.rekordy[k].vlna) d.rekordy[k] = z
   uloz(server)
 }
 const zapisNeko = server => {
-  let v = A.hotovo || 0, d = nacti(server), jm = Object.keys(A.hraci).map(u => A.hraci[u].jmeno).join(', '), k = A.pocet > 1 ? 'nekoT' : 'neko1'
+  let v = A.hotovo || 0, d = nacti(server), jm = kdoBojoval(), k = A.pocet > 1 ? 'nekoT' : 'neko1'
   if (!v) return
-  tydenAreny(d)
+  denAreny(d)
   let t = A.staryT, q = A.staryQ, z = { vlna: v, kdo: jm }   // porovnává se se stavem před zápasem
   server.tell(zlata('✦ Nekonečná aréna: ' + jm + ' – přežitých vln: ' + v + '!'))
   zapisVlnu(server)
   if (!q || v > q.vlna) { server.tell(zlata('Nový rekord všech dob' + (A.pocet > 1 ? ' pro skupinu' : ' pro jednotlivce') + '!')) }
-  else if (!t || v > t.vlna) server.tell(zlata('Nejlepší výkon tohoto týdne!'))
-  else if (t.vlna - v <= 2) vsem(server, Text.gray(t.vlna === v ? 'Vyrovnali jste rekord týdne!' : 'Do rekordu týdne chyběly jen ' + (t.vlna - v + 1) + ' vlny.'))
+  else if (!t || v > t.vlna) server.tell(zlata('Dnešní rekord!'))
+  else if (t.vlna - v <= 2) vsem(server, Text.gray(t.vlna === v ? 'Vyrovnali jste dnešní rekord!' : 'Do dnešního rekordu chyběly jen ' + (t.vlna - v + 1) + ' vlny.'))
 }
 const milnik = (server, v) => {
   let n0 = MILNIKY[v], d = nacti(server); if (!n0) return
   Object.keys(A.hraci).forEach(u => {
     let p = hrac(server, u), h = d.hraci[u]; if (!p || !(A.hraci[u].hraje || naTribune(p))) return
     let n = Math.max(0, Math.min(n0, fond(h))); if (!n) return
-    h.vyplaceno += n; zaplat(h, p, n); p.tell(zlata('Vlna ' + v + ' přežita: ' + grosu(n) + '. ').append(Text.gray('Ve fondu ti zbývá ' + grosu(fond(h)) + '.')))
+    zFondu(h, n); zaplat(h, p, n); p.tell(zlata('Vlna ' + v + ' přežita: ' + grosu(n) + '. ').append(Text.gray('Ve fondu ti zbývá ' + grosu(fond(h)) + '.')))
   })
   ulozHned(server)
 }
 const VYBRANE = {}   // zapnuté kletby jednotlivých hráčů
 const kletbaPlati = (k, pr) => !(k === 'rychlost' && pr.rychli || k === 'leceni' && pr.bezOddechu)
 
-const prihlas = (p, kod) => {
+const prihlas = (p, kod, bs) => {
   let d = nacti(p.server), u = String(p.uuid)
   if (!d.mesto) { p.tell(Text.red('Město ještě neožilo (správce: /mesto ozivit).')); return }
   if (A && A.stav !== 'cekani') { p.tell(Text.red('V aréně se právě bojuje. Sleduj to z tribuny a zkus to za chvíli.')); return }
@@ -676,13 +708,17 @@ const prihlas = (p, kod) => {
   if (p.isSpectator() || p.isCreative()) { p.tell(Text.red('V aréně se bojuje jen v survivalu.')); return }
   if (!A) {
     if (!OBTIZNOST[kod]) { p.tell(Text.gray('Nikdo zápas nezačal. Vyber obtížnost u správce arény.')); return }
+    if (kod === 'boss' && !bs) return
+    if (S && S.hraci[u]) { p.tell(Text.yellow('Nejdřív dostřílej na střelnici.')); return }
+    let sam = p.server.players.length < 2
     if (String(p.server.worldData.difficulty).toLowerCase() === 'peaceful') { p.tell(Text.red('Na mírumilovné obtížnosti nejsou žádní nepřátelé.')); return }
-    A = { kod: kod, o: OBTIZNOST[kod], pr: tydenAreny(d), vlny: OBTIZNOST[kod].vlny.map(v => v[Math.floor(Math.random() * v.length)]), stav: 'cekani', do: ted() + 20000, hraci: {}, mobove: {}, vlna: 0, celkem: 0, hotovo: 0, mezi: [], kl: {}, body: 0, neko: !!OBTIZNOST[kod].neko }
-    if (!A.neko) KLETBY.forEach(x => { if ((VYBRANE[u] || {})[x.k] && kletbaPlati(x.k, A.pr)) { A.kl[x.k] = true; A.body += x.b } })
+    A = { kod: kod, o: OBTIZNOST[kod], pr: denAreny(d), vlny: OBTIZNOST[kod].vlny.map(v => v[Math.floor(Math.random() * v.length)]), stav: 'cekani', do: ted() + (sam ? 5000 : 20000), boss: bs || null, efekty: [], hraci: {}, mobove: {}, vlna: 0, celkem: 0, hotovo: 0, mezi: [], kl: {}, body: 0, neko: !!OBTIZNOST[kod].neko }
+    if (bs) { A.o = { jmeno: bs.jm, odmena: 0, vlny: [1] }; A.pr = PRAVIDLA[0] }
+    if (!A.neko && !bs) KLETBY.forEach(x => { if ((VYBRANE[u] || {})[x.k] && kletbaPlati(x.k, A.pr)) { A.kl[x.k] = true; A.body += x.b } })
     p.server.runCommandSilent('bossbar add bombovo:arena "Aréna"')
     drz(p.server, 'add')
     p.server.runCommandSilent('bossbar set bombovo:arena color red')
-    p.server.tell(zlata('⚔ ' + p.username + (A.neko ? ' se pouští do Nekonečné arény! ' : ' vyzývá arénu na obtížnosti ' + A.o.jmeno + '! ')).append(Text.aqua('Pravidlo týdne: ' + A.pr.jmeno + '. ')).append(A.body ? Text.lightPurple('Kletby: ' + KLETBY.filter(x => A.kl[x.k]).map(x => x.jm).join(', ') + '. ') : Text.of('')).append(Text.yellow('[Přidat se]').clickRunCommand('/arena pridat').hover('Klikni, když stojíš u arény')).append(Text.gray(' Začíná za 20 sekund.')))
+    p.server.tell(zlata('⚔ ' + p.username + (bs ? ' vyzývá bosse: ' + bs.jm + '! ' : A.neko ? ' se pouští do Nekonečné arény! ' : ' vyzývá arénu na obtížnosti ' + A.o.jmeno + '! ')).append(bs ? Text.of('') : Text.aqua('Pravidlo dne: ' + A.pr.jmeno + '. ')).append(A.body ? Text.lightPurple('Kletby: ' + KLETBY.filter(x => A.kl[x.k]).map(x => x.jm).join(', ') + '. ') : Text.of('')).append(Text.yellow('[Přidat se]').clickRunCommand('/arena pridat').hover('Klikni, když stojíš u arény')).append(Text.gray(' Začíná za ' + (sam ? 5 : 20) + ' sekund.')))
   }
   if (A.hraci[u]) { p.tell(Text.gray('Už jsi přihlášen/a.')); return }
   zapisHrace(p)
@@ -708,9 +744,9 @@ const zacni = server => {
     server.runCommandSilent('execute in minecraft:overworld run tp ' + p.username + ' ' + w[0] + ' ' + w[1] + ' ' + w[2])
   })
   A.stav = 'pauza'; A.do = ted() + 5000; A.start = ted(); A.pocet = i
-  if (A.neko) { let d = nacti(server), k = i > 1 ? 'nekoT' : 'neko1'; tydenAreny(d); A.staryT = d.rekTyd[k]; A.staryQ = d.rekordy[k] }
-  titul(server, 'Připravit!', A.neko ? 'Kolik vln přežijete?' : A.o.jmeno + ' – ' + A.o.vlny.length + (A.o.vlny.length < 5 ? ' vlny' : ' vln'))
-  vsem(server, Text.aqua('Pravidlo týdne – ' + A.pr.jmeno + ': ').append(Text.gray(A.pr.popis.join(' '))))
+  if (A.neko) { let d = nacti(server), k = i > 1 ? 'nekoT' : 'neko1'; denAreny(d); A.staryT = d.rekDen[k]; A.staryQ = d.rekordy[k] }
+  titul(server, 'Připravit!', A.boss ? A.boss.jm : A.neko ? 'Kolik vln přežijete?' : A.o.jmeno + ' – ' + A.o.vlny.length + (A.o.vlny.length < 5 ? ' vlny' : ' vln'))
+  if (!A.boss) vsem(server, Text.aqua('Pravidlo dne – ' + A.pr.jmeno + ': ').append(Text.gray(A.pr.popis.join(' '))))
 }
 
 // Piglin brute si cíl bere z "paměti", obyčejné setTarget na něj neplatí a jen by stál.
@@ -722,12 +758,14 @@ const poslat = (e, p) => {
   else if (e.setTarget) e.setTarget(p)
 }
 const vlna = server => {
+  if (A.boss) { zacniBosse(server); return }
+  A.ukol = null; A.elity = []
   let pr = A.pr, cv = A.vlna + 1, v = A.neko ? nekoVlna(cv) : A.vlny[A.vlna], poradi = Math.floor(Math.random() * AR.kruh.length), krok = 7
   let level = server.getLevel('minecraft:overworld')
   if (A.kl.ravager && cv === A.o.vlny.length) v = v.concat([['minecraft:ravager', 1]])
   level.getEntities().forEach(e => { if (e.getTags().contains(TAG_MOB)) e.discard() })
   let silni = v.filter(m => m[1] === 1).map(m => m[0])   // bosse pravidla neoslabují ani neposilují
-  A.vlna++; A.mobove = {}; A.zivi = []; A.celkem = 0; SPAWNUJI = true
+  A.vlna++; A.mobove = {}; A.zivi = []; A.celkem = 0; A.efekty = []; SPAWNUJI = true
   let kus = m => Math.max(1, Math.round(m[1] * (m[1] === 1 ? 1 : (pr.pocet || 1) * (A.neko ? Math.min(1.6, 1 + 0.05 * (cv - 1)) : 1)) * (1 + (m[1] === 1 ? 0.3 : 0.6) * (A.pocet - 1))))
   let vsech = 0; v.forEach(m => { vsech += kus(m) })
   v.forEach(m => {
@@ -738,10 +776,11 @@ const vlna = server => {
         ' {Tags:["bb_arena_mob","bb_novy"],PersistenceRequired:1b,CanPickUpLoot:0b,DeathLootTable:"minecraft:empty",ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f],active_effects:[{id:"minecraft:fire_resistance",duration:-1,show_particles:0b}' + (pr.rychli || A.kl.rychlost ? ',{id:"minecraft:speed",duration:-1,show_particles:0b}' : '') + ']' + (pr.velikost ? ',attributes:[{id:"minecraft:generic.scale",base:' + pr.velikost + 'd}]' : '') + (m[2] ? ',' + m[2] : '') + '}')
     }
   })
+  let navic = vsech > 34 ? vsech / 34 : 1   // co se nevejde do počtu, přidá se na životech
   level.getEntities().forEach(e => {
     if (!e.getTags().contains('bb_novy')) return
     e.removeTag('bb_novy')
-    let zv = (silni.indexOf(String(e.type)) < 0 ? pr.zivot || 1 : 1) * (A.kl.zivot ? 1.25 : 1) * (A.neko ? 1 + (silni.indexOf(String(e.type)) < 0 ? 0.08 : 0.04) * (cv - 1) : 1)
+    let zv = (silni.indexOf(String(e.type)) < 0 ? (pr.zivot || 1) * navic : 1) * (A.kl.zivot ? 1.25 : 1) * (A.neko ? 1 + (silni.indexOf(String(e.type)) < 0 ? 0.08 : 0.04) * (cv - 1) : 1)
     if (zv !== 1) { e.setMaxHealth(Math.max(4, e.getMaxHealth() * zv)); e.setHealth(e.getMaxHealth()) }
     e.skipDropExperience(); A.mobove[String(e.uuid)] = true; A.zivi.push(e); A.celkem++
   })
@@ -759,9 +798,19 @@ const vlna = server => {
   if (h.length) A.zivi.forEach(e => poslat(e, h[Math.floor(Math.random() * h.length)]))
   titul(server, 'Vlna ' + A.vlna + (A.neko ? '' : ' / ' + A.o.vlny.length), A.celkem + (A.celkem === 1 ? ' nepřítel' : A.celkem < 5 ? ' nepřátelé' : ' nepřátel'))
   zvukVsem(server, 'minecraft:event.raid.horn')
+  if (maUkol(A.vlna)) { zadejUkol(server, silni); A.sestava = v }
+  if (A.vlna >= 2 && !A.kl.klasika) elity(server, silni)
 }
 
+const posila = server => {
+  SPAWNUJI = true; let pr = A.pr, n = 0, max = 4 + 2 * A.pocet
+  A.sestava.forEach(m => { if (m[1] === 1) return; for (let i = 0; i < Math.ceil(m[1] / 2) && n < max; i++, n++) { let r = AR.kruh[Math.floor(Math.random() * AR.kruh.length)], w = W([r[0] + 0.5, 0, r[1] + 0.5]); server.runCommandSilent(summonB(m[0], w[0], w[2], (pr.velikost ? 'attributes:[{id:"minecraft:generic.scale",base:' + pr.velikost + 'd}],' : '') + (m[2] || 'Silent:0b'))) } })
+  let v = seber(server), h = ucastnici(server, true); SPAWNUJI = false; A.celkem = Math.max(A.celkem, v.length); A.predtim = v.length
+  v.forEach(e => { if (pr.zivot && pr.zivot !== 1) zesil(e, pr.zivot); if (h.length) poslat(e, h[Math.floor(Math.random() * h.length)]) })
+  zvukVsem(server, 'minecraft:event.raid.horn'); return v.length
+}
 const uklid = server => {
+  if (D && D.mesto) uklidBosse(server)
   server.runCommandSilent('bossbar remove bombovo:arena')
   server.players.forEach(p => { sundej(p); if (A && naTribune(p)) p.clearFire() })
   server.getLevel('minecraft:overworld').getEntities().forEach(e => { if (e.getTags().contains(TAG_MOB)) e.discard() })
@@ -771,16 +820,17 @@ const uklid = server => {
 }
 
 const vyhra = server => {
-  let d = nacti(server), s = Math.round((ted() - A.start) / 1000), jm = Object.keys(A.hraci).map(u => A.hraci[u].jmeno).join(', ')
+  let d = nacti(server), s = Math.round((ted() - A.start) / 1000), jm = kdoBojoval()
   titul(server, 'Vítězství!', cas(s)); zvukVsem(server, 'minecraft:ui.toast.challenge_complete')
-  for (let i = 0; i < 6; i++) { let w = W([-20 + i * 8, 7, i % 2 ? 130 : 148]); server.runCommandSilent('execute in minecraft:overworld positioned ' + w.join(' ') + ' run summon minecraft:firework_rocket ~ ~ ~ {LifeTime:' + (20 + i * 4) + ',FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{flight_duration:1b,explosions:[{shape:"large_ball",colors:[I;15790080,16711680],has_trail:1b}]}}}}') }
+  ohnostroj(server)
   server.tell(zlata('✦ Aréna: ' + jm + ' – ' + A.o.jmeno + ' zdolán za ' + cas(s) + '!'))
-  tydenAreny(d)
-  let q = d.rekordy[A.kod], t = d.rekTyd[A.kod]
-  if (!t || s < t.cas) d.rekTyd[A.kod] = { cas: s, kdo: jm, mezi: A.mezi }
-  if (!q || s < q.cas) { d.rekordy[A.kod] = { cas: s, kdo: jm, mezi: A.mezi }; server.tell(zlata('Nový rekord arény všech dob!')) }
-  else if (!t || s < t.cas) server.tell(zlata('Nejlepší čas tohoto týdne!'))
+  denAreny(d)
+  let kl = A.kod + (A.pocet > 1 ? 'T' : '1'), q = d.rekordy[kl], t = d.rekDen[kl]
+  if (!t || s < t.cas) d.rekDen[kl] = { cas: s, kdo: jm, mezi: A.mezi }
+  if (!q || s < q.cas) { d.rekordy[kl] = { cas: s, kdo: jm, mezi: A.mezi }; server.tell(zlata('Nový rekord všech dob' + (A.pocet > 1 ? ' pro skupinu' : ' pro jednotlivce') + '!')) }
+  else if (!t || s < t.cas) server.tell(zlata('Nejlepší dnešní čas!'))
   if (A.body) for (let u in A.hraci) {
+    if (A.hraci[u].vzdal || A.hraci[u].odpojen) continue
     let h = d.hraci[u], sk = A.body + ZAKLAD_SKORE[A.kod], pred = titulZa(h.skore)
     if (sk <= (h.skore || 0)) continue
     h.skore = sk
@@ -789,11 +839,12 @@ const vyhra = server => {
     if (t !== null && t !== pred) { server.tell(zlata('✦ ' + A.hraci[u].jmeno + ' získává titul ' + TITULY[t][1] + '!')); if (p) { if (h.nosi) nosTitul(p, h); else p.tell(Text.gray('Nosit ho můžeš z okna u správce arény.')) } }
   }
   for (let u in A.hraci) {
+    if (A.hraci[u].vzdal || A.hraci[u].odpojen) continue
     let h = d.hraci[u], n = Math.max(0, Math.min(A.o.odmena, fond(h))), p = hrac(server, u)
-    h.vyplaceno += n
+    zFondu(h, n)
     if (p) {
-      if (n) { zaplat(h, p, n); p.tell(zlata('Odměna: ' + grosu(n) + '. ').append(Text.gray('Ve fondu ti zbývá ' + grosu(fond(h)) + ', každý týden přibude ' + FOND_TYDNE + '.'))) }
-      else p.tell(Text.gray('Fond máš tento týden vybraný, tenhle zápas byl pro slávu. Každý týden přibude ' + FOND_TYDNE + ' grošů.'))
+      if (n) { zaplat(h, p, n); p.tell(zlata('Odměna: ' + grosu(n) + '. ').append(Text.gray('Ve fondu ti zbývá ' + grosu(fond(h)) + ', každý den přibude ' + FOND_DNE + '.'))) }
+      else p.tell(Text.gray('Fond máš teď vybraný, tenhle zápas byl pro slávu. Každý den přibude ' + FOND_DNE + ' grošů.'))
       if (A.hraci[u].hraje && p.isAlive()) { p.setHealth(p.getMaxHealth()); naTribunu(p) }
     } else h.ceka += n
   }
@@ -802,24 +853,29 @@ const vyhra = server => {
 const prohra = (server, duvod) => { console.info('bombovo_mesto: zápas skončil: ' + duvod); titul(server, 'Konec', A.neko && A.hotovo ? 'Přežité vlny: ' + A.hotovo : duvod); if (A.neko && A.hotovo) zapisNeko(server); else vsem(server, Text.red('Aréna tentokrát vyhrála. ').append(Text.gray('O nic jste nepřišli, zkuste to znovu.'))); ucastnici(server, true).forEach(naTribunu); let nk = A.neko; uklid(server); if (nk) { ulozHned(server); tabule(server) } }
 
 const SKODI = ['poison', 'wither', 'slowness', 'weakness', 'hunger', 'darkness', 'blindness', 'nausea', 'mining_fatigue', 'levitation']
+// Titul z arény a barva jména. Hráč může být jen v jednom týmu, proto má každý svůj vlastní (bbj_...) a v něm obojí.
 const nosTitul = (p, h) => {
-  let s = p.server, t = titulZa(h.skore), muj = p.team ? String(p.team.name) : ''
-  if (muj && !muj.startsWith('bb_t')) { p.tell(Text.red('Jsi v jiném týmu, titul teď nosit nejde.')); h.nosi = false; return }
-  if (!h.nosi || t === null) { if (muj) s.runCommandSilent('team leave ' + p.username); return }
-  s.runCommandSilent('team add bb_t' + t); s.runCommandSilent('team modify bb_t' + t + ' prefix ' + JSON.stringify({ text: '[' + TITULY[t][1] + '] ', color: TITULY[t][2] }))
-  s.runCommandSilent('team join bb_t' + t + ' ' + p.username)
+  let s = p.server, t = h.nosi ? titulZa(h.skore) : null, muj = p.team ? String(p.team.name) : '', nas = 'bbj_' + String(p.uuid).replace(/-/g, '').slice(0, 11)
+  if (muj && !muj.startsWith('bb_t') && !muj.startsWith('bbj_')) { p.tell(Text.red('Jsi v jiném týmu, titul ani barva jména teď nejdou.')); h.nosi = false; return false }
+  if (t === null && !h.barva) { if (muj) s.runCommandSilent('team leave ' + p.username); s.runCommandSilent('team remove ' + nas); return true }
+  s.runCommandSilent('team add ' + nas)
+  s.runCommandSilent('team modify ' + nas + ' prefix ' + JSON.stringify(t === null ? '' : { text: '[' + TITULY[t][1] + '] ', color: TITULY[t][2] }))
+  s.runCommandSilent('team modify ' + nas + ' color ' + (h.barva || 'reset'))
+  if (muj !== nas) s.runCommandSilent('team join ' + nas + ' ' + p.username)
+  return true
 }
 const vyrad = (p, vzdal) => {
   let u = String(p.uuid)
   if (!vArene(u)) return
   A.hraci[u].hraje = false; A.hraci[u].padl = ted(); A.hraci[u].vzdal = !!vzdal; A.hraci[u].nabidka = null; sundej(p)
+  let ceka = !vzdal && A.stav !== 'pauza' && polozPadleho(p, p.x, p.z)
   p.server.scheduleInTicks(1, () => {
     if (!vzdal) p.setHealth(p.getMaxHealth())
     p.clearFire(); p.setAirSupply(p.getMaxAirSupply()); p.fallDistance = 0
     SKODI.forEach(x => p.server.runCommandSilent('effect clear ' + p.username + ' minecraft:' + x))
     naTribunu(p)
     if (vzdal) { p.tell(Text.gray('Vzdal/a ses. Věci máš všechny.')); return }
-    p.tell(Text.red('Padl/a jsi! ').append(Text.gray('O nic nepřicházíš. Když ostatní vyhrají, odměnu dostaneš taky.')))
+    p.tell(Text.red('Padl/a jsi! ').append(Text.gray((ceka ? 'Vydrž, ostatní tě můžou zachránit. ' : 'O nic nepřicházíš. ') + 'Když ostatní vyhrají, odměnu dostaneš taky.')))
   })
 }
 
@@ -859,34 +915,18 @@ EntityEvents.death(event => {
 })
 EntityEvents.drops(event => { if (event.entity.getTags().contains(TAG_MOB)) event.cancel() })
 PlayerEvents.loggedOut(event => {
+  vratLuk(event.player); if (S) delete S.hraci[String(event.player.uuid)]
   let u = String(event.player.uuid), srv = event.player.server
   srv.scheduleInTicks(1, () => { if (zivy()) zapis(srv, u) })
   if (OKO[u]) { delete OKO[u]; let h = zapisHrace(event.player); h.vsazeno = 0; ulozHned(event.server || event.player.server) }   // odejít od rozehraných karet = prohra
   delete TOCI[u]
   if (!A || !A.hraci[u]) return
   if (A.stav === 'cekani') { delete A.hraci[u]; return }
-  if (A.hraci[u].hraje || prave(u)) { let p = event.player; A.hraci[u].hraje = false; A.hraci[u].nabidka = null; sundej(p); sundej(p); p.setHealth(p.getMaxHealth()); p.clearFire(); naTribunu(p) }
+  if (A.hraci[u].hraje || prave(u)) { let p = event.player; if (A.hraci[u].hraje) A.hraci[u].odpojen = true; A.hraci[u].hraje = false; A.hraci[u].nabidka = null; sundej(p); sundej(p); p.setHealth(p.getMaxHealth()); p.clearFire(); naTribunu(p) }
 })
 
-ServerEvents.tick(event => {
-  let server = event.server
-  if (!D) {
-    nacti(server)
-    if (D.mesto) {
-      let s = W(AR.stred), zbyli = []
-      server.players.forEach(p => { if (p.getTags().contains('bb_bar') && jeOW(p.level) && Math.abs(p.x - s[0]) <= 34 && Math.abs(p.z - s[2]) <= 17 && p.y < s[1] + 2.5) zbyli.push(p) })
-      uklid(server)
-      zbyli.forEach(p => { p.setHealth(p.getMaxHealth()); p.clearFire(); naTribunu(p); p.tell(Text.yellow('Zápas přerušila údržba serveru. O nic jsi nepřišel/nepřišla.')) })
-    }
-  }   // po /reload: hned zapnout ochranu a uklidit rozehraný zápas
-  if (!zivy()) {
-    global.bbPrikazy.gen = GEN
-    server.players.forEach(p => { let h = D.hraci[String(p.uuid)]; if (h && (h.vyhra || h.vsazeno)) { h.ceka += (h.vyhra || 0) + (h.vsazeno || 0); h.vyhra = 0; h.vsazeno = 0 } })
-  }
-  if (server.tickCount % 60 === 0) doplat(server)
-  if (server.tickCount % 200 === 100 && D.mesto && D.postavy2 !== POSTAVY2_VERZE && !D.stavi) postavy2(server)
-  if (server.tickCount % 1200 === 0 && nacti(server).mesto) tabule(server)
-  if (server.tickCount % 40 === 0 && cislo(server, 'bb_stav', '#hotovo') === 1) dostaveno(server)
+const arenaTik = server => {
+  if (A && A.stav === 'boj' && A.efekty.length && server.tickCount % 2 === 0) efektyTik(server)
   if (!A || server.tickCount % 10 !== 0) return
   let zbyvaS = Math.max(0, Math.ceil((A.do - ted()) / 1000))
   let jm = ucastnici(server).map(p => p.username)
@@ -899,13 +939,16 @@ ServerEvents.tick(event => {
     if (zbyvaS === 0) zacni(server)
     return
   }
-  if (!ucastnici(server, true).length) { prohra(server, 'Všichni padli'); return }
+  if (!ucastnici(server, true).length && !A.padlKdy) { prohra(server, 'Všichni padli'); return }
   // kdo z písku uteče, končí (když ho jen něco odhodí a hned se vrátí, nevadí)
   let s = W(AR.stred)
   ucastnici(server, true).forEach(p => {
     let z = A.hraci[String(p.uuid)], dx = Math.abs(p.x - s[0]), dz = Math.abs(p.z - s[2]), daleko = !jeOW(p.level) || dx > AR.hala + 20 || dz > 38
     if (!daleko && dx <= AR.hala + 6 && dz <= 22 && !(dz > 14.5 && p.y > s[1] + 2.5)) { z.venku = 0; return }
     z.venku = (z.venku || 0) + 1
+    if (A.boss && !daleko && z.venku === 3) {   // bossové umí hráče odhodit až na tribunu, za to nikdo nevypadne
+      let m = naPisek(p.x, p.z); server.runCommandSilent('execute in minecraft:overworld run tp ' + p.username + ' ' + m[0] + ' ' + s[1] + ' ' + m[1]); p.fallDistance = 0; z.venku = 0; return
+    }
     if (daleko || z.venku > 6) { z.hraje = false; z.vzdal = true; z.nabidka = null; sundej(p); p.tell(Text.gray('Opustil/a jsi arénu, zápas pro tebe končí.')) }
     else if (z.venku === 1) p.tell(Text.yellow('Vrať se na písek, jinak pro tebe zápas skončí!'))
   })
@@ -922,8 +965,14 @@ ServerEvents.tick(event => {
     if (zbyvaS === 0) vlna(server)
     return
   }
+  zachranaTik(server)
   let bojuji = ucastnici(server, true)
   server.players.forEach(p => { if (!vArene(String(p.uuid)) && naTribune(p)) p.clearFire() })
+  if (A.boss) {
+    if (bossTik(server)) vyhraBoss(server); else if (zbyvaS === 0 && !A.padlKdy) prohra(server, 'Došel čas')
+    return
+  }
+  let uk = ukolTik(server); elityTik(server)
   let zije = 0
   A.zivi.forEach(e => {
     if (!e.isAlive()) return
@@ -934,12 +983,15 @@ ServerEvents.tick(event => {
   })
   if (A.pr.krev && zije < A.predtim) bojuji.forEach(p => p.heal(A.pr.krev * (A.predtim - zije)))
   A.predtim = zije
-  lista(server, A.o.jmeno + ' – vlna ' + A.vlna + (A.neko ? '' : ' / ' + A.o.vlny.length) + ' – zbývá ' + zije, zije, A.celkem)
+  if (zije === 0 && uk && A.ukol && A.ukol.t === 'prezij') zije = posila(server)
+  if (zije > 0 && zije <= 2 && !A.sviti) { A.sviti = true; A.zivi.forEach(e => { if (e.isAlive()) e.setGlowing(true) }) } else if (zije > 2) A.sviti = false
+  lista(server, uk ? uk + ' – zbývá ' + zije : A.o.jmeno + ' – vlna ' + A.vlna + (A.neko ? '' : ' / ' + A.o.vlny.length) + ' – zbývá ' + zije, zije, A.celkem)
   if (zije === 0) {
+    A.ukol = null; A.lezi = A.lezi || []
     A.hotovo = A.vlna; A.mezi.push(Math.round((ted() - A.start) / 1000))
     if (!A.neko && A.vlna >= A.o.vlny.length) vyhra(server)
     else {
-      let bez = A.pr.bezOddechu || A.kl.leceni, rk = !A.neko && (nacti(server).rekTyd[A.kod] || nacti(server).rekordy[A.kod]), ref = rk && rk.mezi && rk.mezi[A.vlna - 1]
+      let bez = A.pr.bezOddechu || A.kl.leceni, kl = A.kod + (A.pocet > 1 ? 'T' : '1'), rk = !A.neko && (nacti(server).rekDen[kl] || nacti(server).rekordy[kl]), ref = rk && rk.mezi && rk.mezi[A.vlna - 1]
       A.stav = 'pauza'; A.do = ted() + (A.pr.bezOddechu ? 2000 : 7000)
       ucastnici(server, true).forEach(p => {
         let leci = bez ? 0 : 8 + 4 * maVyl(String(p.uuid), 'dech')
@@ -951,13 +1003,310 @@ ServerEvents.tick(event => {
         milnik(server, A.vlna)
         zapisVlnu(server)
         let t = A.staryT
-        if (t && t.vlna > A.vlna && t.vlna - A.vlna <= 3) vsem(server, Text.aqua('  Do rekordu týdne zbývá vln: ' + (t.vlna - A.vlna + 1)))
+        if (t && t.vlna > A.vlna && t.vlna - A.vlna <= 3) vsem(server, Text.aqua('  Do dnešního rekordu zbývá vln: ' + (t.vlna - A.vlna + 1)))
         if (A.vlna % 2 === 0) { A.stav = 'volba'; A.do = ted() + 15000; nabidni(server) }
       }
       zvukVsem(server, 'minecraft:entity.player.levelup')
     }
   } else if (zbyvaS === 0) prohra(server, 'Došel čas')
+}
+ServerEvents.tick(event => {
+  let server = event.server
+  if (!D) {
+    nacti(server)
+    if (D.mesto) {
+      let s = W(AR.stred), zbyli = []
+      server.players.forEach(p => { if (p.getTags().contains('bb_bar') && jeOW(p.level) && Math.abs(p.x - s[0]) <= 34 && Math.abs(p.z - s[2]) <= 17 && p.y < s[1] + 2.5) zbyli.push(p) })
+      uklid(server)
+      zbyli.forEach(p => { p.setHealth(p.getMaxHealth()); p.clearFire(); naTribunu(p); p.tell(Text.yellow('Zápas přerušila údržba serveru. O nic jsi nepřišel/nepřišla.')) })
+    }
+  }   // po /reload: hned zapnout ochranu a uklidit rozehraný zápas
+  if (!zivy()) {
+    global.bbPrikazy.gen = GEN
+    if (D.mesto) { uklidStrelnici(server); strTabule(server); if (!A) { uklid(server) } if (D.griefPo && ted() - D.griefPo[1] < 900000) server.runCommandSilent('gamerule mobGriefing ' + D.griefPo[0]) }
+    server.players.forEach(p => { let h = D.hraci[String(p.uuid)]; if (h && (h.vyhra || h.vsazeno)) { h.ceka += (h.vyhra || 0) + (h.vsazeno || 0); h.vyhra = 0; h.vsazeno = 0 } })
+  }
+  if (S) try { strelniceTik(server) } catch (e) { console.error('bombovo_mesto: střelnice: ' + e); strelciZde(server).forEach(vratLuk); S = null; uklidStrelnici(server) }
+  if (server.tickCount % 60 === 0) { doplat(server); server.players.forEach(p => { if (!S || !S.hraci[String(p.uuid)]) vratLuk(p) }) }
+  if (server.tickCount % 200 === 100 && D.mesto && D.postavy2 !== POSTAVY2_VERZE && !D.stavi) postavy2(server)
+  if (server.tickCount % 1200 === 0 && nacti(server).mesto) { tabule(server); strTabule(server) }
+  if (server.tickCount % 40 === 0 && cislo(server, 'bb_stav', '#hotovo') === 1) dostaveno(server)
+  if (A) try { arenaTik(server) } catch (e) {   // chyba by se jinak opakovala každý tik
+    console.error('bombovo_mesto: aréna: ' + e); SPAWNUJI = false
+    if (A) { vsem(server, Text.yellow('Zápas se kvůli chybě ukončil. O nic jste nepřišli.')); ucastnici(server, true).forEach(naTribunu); uklid(server) }
+  }
 })
+
+// ---------- ARÉNA: ELITY, ÚKOLY, ZÁCHRANA, BOSSOVÉ ----------
+const Prach = Java.loadClass('net.minecraft.core.particles.DustParticleOptions')
+const Vek = Java.loadClass('org.joml.Vector3f')
+const Castice = Java.loadClass('net.minecraft.core.particles.ParticleTypes')
+const BARVA_P = { cervena: new Prach(new Vek(1, 0.15, 0.1), 1.6), zelena: new Prach(new Vek(0.3, 1, 0.3), 1.6), zlata: new Prach(new Vek(1, 0.8, 0.2), 1.6), modra: new Prach(new Vek(0.3, 0.6, 1), 1.6), fialova: new Prach(new Vek(0.7, 0.3, 1), 1.6), oranz: new Prach(new Vek(1, 0.5, 0.1), 1.6) }
+const svet = server => server.getLevel('minecraft:overworld')
+const kruhC = (server, op, x, z, r, n) => { let l = svet(server), y = W(AR.stred)[1] + 0.15; n = n || Math.max(10, Math.round(r * 5)); for (let i = 0; i < n; i++) { let a = i / n * 6.2832; l.spawnParticles(op, true, x + Math.cos(a) * r, y, z + Math.sin(a) * r, 0, 0, 0, 1, 0) } }
+const naPisek = (x, z) => { let s = W(AR.stred), dx = (x - s[0]) / 21, dz = (z - s[2]) / 10.5, d = Math.sqrt(dx * dx + dz * dz); return d <= 1 ? [x, z] : [s[0] + (x - s[0]) / d, s[2] + (z - s[2]) / d] }   // bod vždycky uvnitř oválu
+const vKruhu = (p, x, z, r) => { let y = W(AR.stred)[1]; return (p.x - x) * (p.x - x) + (p.z - z) * (p.z - z) <= r * r && p.y < y + 2.5 && p.y > y - 1.5 }
+
+// Elitní nepřítel: jeden (od tří hráčů dva) z vlny je silnější a něco umí. Pozná se podle záře a jména.
+const ELITY = {
+  stit: ['Štítonoš', 'aqua', 'Kdo stojí u něj, dostává jen poloviční rány. Zabij ho první nebo ho odlákej.', 'modra', 6],
+  buben: ['Bubeník', 'gold', 'Pohání ostatní kolem sebe, jsou rychlejší.', 'oranz', 8],
+  lecitel: ['Léčitel', 'green', 'Každé 4 vteřiny léčí všechny okolo.', 'zelena', 8],
+  mstitel: ['Mstitel', 'red', 'Dvě vteřiny po smrti bouchne. Uteč od něj!', 'cervena', 4]
+}
+const pojmenuj = (e, jm, barva) => { e.setCustomName(Text.of(jm).color(barva)); e.setCustomNameVisible(true); e.setGlowing(true) }
+const zesil = (e, n) => { e.setMaxHealth(e.getMaxHealth() * n); e.setHealth(e.getMaxHealth()) }
+const elity = (server, silni) => {
+  let mozni = A.zivi.filter(e => silni.indexOf(String(e.type)) < 0 && String(e.uuid) !== (A.ukol && A.ukol.kapitan)), n = A.pocet >= 3 ? 2 : 1, typy = Object.keys(ELITY)
+  A.elity = []
+  for (let i = 0; i < n && mozni.length > 2; i++) {
+    let e = mozni.splice(Math.floor(Math.random() * mozni.length), 1)[0], t = typy.splice(Math.floor(Math.random() * typy.length), 1)[0], x = ELITY[t]
+    zesil(e, 1.5); pojmenuj(e, x[0], x[1]); A.elity.push({ e: e, t: t, uuid: String(e.uuid) })
+    ucastnici(server).forEach(p => { let h = zapisHrace(p); if (!h.elity) h.elity = {}; p.tell(st('⚑ ' + x[0], x[1]).append(st(h.elity[t] ? '' : ' – ' + x[2], 'gray'))); h.elity[t] = 1 })
+  }
+}
+const elityTik = server => {
+  A.elity = (A.elity || []).filter(q => {
+    let x = ELITY[q.t], e = q.e
+    if (!e.isAlive()) {
+      if (q.t === 'mstitel') A.efekty.push({ typ: 'kruh', x: q.x || e.x, z: q.z || e.z, r: 4, kdy: ted() + 2000, dmg: 8, barva: 'cervena' })
+      return false
+    }
+    q.x = e.x; q.z = e.z; kruhC(server, BARVA_P[x[3]], e.x, e.z, x[4], 18)
+    if (q.t === 'buben') A.zivi.forEach(o => { if (o.isAlive() && blizko(o, e, 8)) o.potionEffects.add('minecraft:speed', 30, 0, false, false) })
+    if (q.t === 'lecitel' && ted() > (q.leci || 0)) {
+      if (q.leci) A.zivi.forEach(o => { if (o.isAlive() && o.health < o.maxHealth && blizko(o, e, 8)) { o.heal(o.maxHealth * 0.1); svet(server).spawnParticles(Castice.HEART, true, o.x, o.y + 1.5, o.z, 0.3, 0.3, 0.3, 2, 0) } })
+      q.leci = ted() + 4000
+    }
+    return true
+  })
+}
+const blizko = (a, b, r) => (a.x - b.x) * (a.x - b.x) + (a.z - b.z) * (a.z - b.z) <= r * r
+
+// Vlna s úkolem. Když se nestihne, nic se neděje, vlna se dohraje normálně.
+const UKOLY = { kruh: ['Udržte kruh!', 'Někdo z vás musí být celkem 25 s v zeleném kruhu.'], kapitan: ['Zabijte kapitána!', 'Máte 45 s. Když padne, ostatní utečou.'], prezij: ['Přežijte 45 vteřin!', 'Nepřátelé budou pořád přicházet.'] }
+const maUkol = v => A.boss ? false : A.neko ? v % 3 === 0 && v % 5 !== 0 : A.kod === 'panos' ? v === 2 : v === 2 || v === (A.kod === 'rytir' ? 3 : 4)
+const novyKruh = () => { let s = W(AR.stred), a = Math.random() * 6.2832, d = 0.35 + Math.random() * 0.5, m = naPisek(s[0] + Math.cos(a) * 19 * d, s[2] + Math.sin(a) * 9 * d); return m }
+const zadejUkol = (server, silni) => {
+  let typy = Object.keys(UKOLY).filter(k => k !== A.minuly), t = typy[Math.floor(Math.random() * typy.length)]
+  let k = A.zivi.filter(e => silni.indexOf(String(e.type)) < 0); if (t === 'kapitan' && k.length < 2) t = 'kruh'
+  A.minuly = t; A.ukol = { t: t, od: ted(), ma: 0 }
+  if (t === 'kruh') { A.ukol.misto = novyKruh(); A.ukol.zmena = ted() + 12000 }
+  if (t === 'kapitan') { let e = k[Math.floor(Math.random() * k.length)]; zesil(e, 1.6); pojmenuj(e, 'Kapitán', 'red'); A.ukol.kapitan = String(e.uuid); A.ukol.e = e }
+  titul(server, UKOLY[t][0], 'Vlna ' + A.vlna + (A.neko ? '' : ' / ' + A.o.vlny.length)); vsem(server, st('⚑ ' + UKOLY[t][0] + ' ', 'gold').append(st(UKOLY[t][1], 'gray')))
+}
+// Vrací text do lišty; po splnění zbylé nepřátele odvolá, a tím vlna skončí.
+const ukolTik = server => {
+  let q = A.ukol; if (!q) return null
+  let ub = (ted() - q.od) / 1000, hotovo = false, text = null
+  if (q.t === 'kruh') {
+    if (ted() > q.zmena) { q.misto = novyKruh(); q.zmena = ted() + 12000; zvukVsem(server, 'minecraft:block.note_block.chime') }
+    let uvnitr = ucastnici(server, true).some(p => vKruhu(p, q.misto[0], q.misto[1], 4)); if (uvnitr) q.ma += 0.5
+    kruhC(server, BARVA_P[uvnitr ? 'zelena' : 'zlata'], q.misto[0], q.misto[1], 4, 30)
+    svet(server).spawnParticles(Castice.END_ROD, true, q.misto[0], W(AR.stred)[1] + 2, q.misto[1], 0.05, 1.5, 0.05, 6, 0)
+    text = 'Udržte kruh – ' + Math.floor(q.ma) + ' / 25 s'; hotovo = q.ma >= 25
+  } else if (q.t === 'kapitan') {
+    hotovo = !q.e.isAlive(); let z = Math.ceil(45 - ub)
+    if (!hotovo && z <= 0) { A.ukol = null; vsem(server, st('Kapitán se udržel. Dobojujte vlnu.', 'yellow')); return null }
+    text = 'Kapitán – ' + z + ' s'
+  } else { let z = Math.ceil(45 - ub); hotovo = z <= 0; text = 'Přežijte ještě ' + z + ' s' }
+  if (!hotovo) return text
+  A.ukol = null; A.elity = []
+  A.zivi.forEach(e => { if (e.isAlive()) { svet(server).spawnParticles(Castice.POOF, true, e.x, e.y + 1, e.z, 0.3, 0.6, 0.3, 12, 0.02); e.discard() } })
+  ucastnici(server, true).forEach(p => p.heal(8)); vsem(server, Text.green('Úkol splněn! ').append(Text.gray('Zbytek utekl a vy máte 4 srdíčka navíc.'))); zvukVsem(server, 'minecraft:ui.toast.challenge_complete')
+  return ''
+}
+
+// Záchrana: na místě pádu svítí kruh, kdo v něm vydrží 4 s, vrátí padlého do boje. Jednou za zápas.
+const vratDoBoje = (server, q, x, z, podil) => {
+  let zq = A.hraci[String(q.uuid)]
+  zq.hraje = true; zq.padl = 0; zq.venku = 0; zq.nezr = ted() + 3000
+  server.runCommandSilent('execute in minecraft:overworld run tp ' + q.username + ' ' + x + ' ' + W(AR.stred)[1] + ' ' + z)
+  nasad(q); q.setHealth(q.getMaxHealth() * podil)
+}
+const zachranaTik = server => {
+  A.lezi = (A.lezi || []).filter(q => {
+    let p = hrac(server, q.u), z = A.hraci[q.u]
+    if (!p || !z || z.hraje || z.vzdal) return false
+    let kdo = ucastnici(server, true).filter(x => vKruhu(x, q.x, q.z, 2.2))[0]
+    q.ma = kdo ? q.ma + 0.5 : 0
+    kruhC(server, BARVA_P[kdo ? 'zelena' : 'modra'], q.x, q.z, 2, 14); svet(server).spawnParticles(Castice.SOUL_FIRE_FLAME, true, q.x, W(AR.stred)[1] + 1.2, q.z, 0.05, 0.8, 0.05, 3, 0)
+    if (kdo) kdo.setStatusMessage(st('Zachraňuješ hráče ' + p.username + '  ' + '█'.repeat(Math.round(q.ma * 2)) + '░'.repeat(Math.max(0, 8 - Math.round(q.ma * 2))), 'green'))
+    if (q.ma < 4) return true
+    if (!p.isAlive() || !naTribune(p) || p.isCreative() || p.isSpectator()) { q.ma = 3.5; return true }
+    z.zachranen = true; vratDoBoje(server, p, q.x, q.z, 0.4); zvukVsem(server, 'minecraft:item.totem.use')
+    vsem(server, Text.green(kdo.username + ' vrátil/a do boje: ' + p.username + '!')); return false
+  })
+}
+const polozPadleho = (p, x, z) => {
+  let u = String(p.uuid); if (A.hraci[u].zachranen || !ucastnici(p.server, true).length) return false
+  let m = naPisek(x, z); A.lezi = (A.lezi || []).filter(q => q.u !== u); A.lezi.push({ u: u, x: m[0], z: m[1], ma: 0 })
+  ucastnici(p.server, true).forEach(q => q.tell(st('☠ ' + p.username + ' padl/a! ', 'red').append(st('Stoupni si do modrého kruhu a za 4 s ho vrátíš.', 'aqua'))))
+  return true
+}
+
+// Naplánované útoky bossů a Mstitele: nejdřív je vidět, kam to přijde, teprve pak to zraní.
+const zran = (server, p, dmg, ef) => {
+  let b = A.bossE && A.bossE.isAlive() ? ' by ' + A.bossE.uuid : ''
+  server.runCommandSilent('damage ' + p.username + ' ' + dmg + ' minecraft:mob_attack' + b)
+  if (ef && vArene(String(p.uuid))) server.runCommandSilent('effect give ' + p.username + ' ' + ef)
+}
+const efektyTik = server => {
+  let l = svet(server), y = W(AR.stred)[1], t = ted(), zbyde = []
+  A.efekty.forEach(q => {
+    if (q.typ === 'kruh') {
+      if (t < q.kdy) { if (server.tickCount % 4 === 0) { kruhC(server, BARVA_P[q.barva], q.x, q.z, q.r); kruhC(server, BARVA_P[q.barva], q.x, q.z, q.r * (1 - Math.max(0, q.kdy - t) / (q.trva || 2000))) } zbyde.push(q); return }
+      l.spawnParticles(Castice[q.vybuch || 'EXPLOSION'], true, q.x, y + 0.5, q.z, q.r / 3, 0.3, q.r / 3, q.vybuch ? 40 : 4, 0.05)
+      if (!A.zvukT || t - A.zvukT > 150) { A.zvukT = t; server.runCommandSilent('execute in minecraft:overworld run playsound minecraft:' + (q.zvuk || 'entity.generic.explode') + ' hostile @a[distance=..60] ' + q.x + ' ' + y + ' ' + q.z + ' 0.8 1.1') }
+      ucastnici(server, true).forEach(p => { if (vKruhu(p, q.x, q.z, q.r + 0.3)) zran(server, p, q.dmg, q.ef) })
+    } else if (q.typ === 'vlna') {
+      if (t < q.kdy) { if (server.tickCount % 4 === 0) kruhC(server, BARVA_P[q.barva], q.x, q.z, 2.5, 20); zbyde.push(q); return }
+      q.r += 0.8; kruhC(server, BARVA_P[q.barva], q.x, q.z, q.r, Math.min(60, Math.round(q.r * 5)))
+      ucastnici(server, true).forEach(p => { let u = String(p.uuid), d = Math.sqrt((p.x - q.x) * (p.x - q.x) + (p.z - q.z) * (p.z - q.z)); if (!q.dostal[u] && Math.abs(d - q.r) < 0.9 && p.y < y + 0.6) { q.dostal[u] = 1; zran(server, p, q.dmg, q.ef) } })
+      if (q.r < 24) zbyde.push(q)
+    } else {   // výpad v pruhu
+      let dx = q.x1 - q.x, dz = q.z1 - q.z, d = Math.max(0.1, Math.sqrt(dx * dx + dz * dz)), nx = -dz / d, nz = dx / d
+      if (t < q.kdy) { if (server.tickCount % 4 === 0) for (let i = 0; i <= d; i += 1) [-1.4, 1.4].forEach(o => l.spawnParticles(BARVA_P[q.barva], true, q.x + dx * i / d + nx * o, y + 0.15, q.z + dz * i / d + nz * o, 0, 0, 0, 1, 0)); zbyde.push(q); return }
+      for (let i = 0; i <= d; i += 1.5) l.spawnParticles(Castice.CLOUD, true, q.x + dx * i / d, y + 0.8, q.z + dz * i / d, 0.4, 0.3, 0.4, 5, 0.02)
+      if (A.bossE && A.bossE.isAlive()) { A.bossE.teleportTo(q.x1, y, q.z1); server.runCommandSilent('execute in minecraft:overworld run playsound minecraft:entity.ravager.attack hostile @a[distance=..60] ' + q.x1 + ' ' + y + ' ' + q.z1 + ' 1 0.7') }
+      ucastnici(server, true).forEach(p => { let a = ((p.x - q.x) * dx + (p.z - q.z) * dz) / d, o = Math.abs((p.x - q.x) * nx + (p.z - q.z) * nz); if (a > -1 && a < d + 1.5 && o < 1.8 && p.y < y + 2.5) zran(server, p, q.dmg, q.ef) })
+    }
+  })
+  A.efekty = zbyde
+}
+
+// Bossové jen pro arénu. mod = z Bosses'Rise (umí všechno sám), ostatní jsou z příšer z packu a útoky jim řídí tenhle skript.
+const HP_HRAC = 0.7   // o kolik víc životů za každého dalšího hráče
+const BOSS_DNE = [
+  { k: 'skor', jm: 'Skor, sněžný obr', plys: 'Sněžný medvěd Skor', barva: 'aqua', ik: 'minecraft:packed_ice', mod: 'block_factorys_bosses:yeti', hp: 230, popis: ['Skáče a mrazí celé okolí.', 'Pod půlkou životů se rozzuří.'] },
+  { k: 'ignar', jm: 'Ignár, ohnivý kat', plys: 'Medvěd kat Ignár', barva: 'gold', ik: 'minecraft:netherite_axe', hp: 260, popis: ['Rázovou vlnu přeskoč.', 'Z vyznačeného pruhu uteč.'],
+    co: 'minecraft:wither_skeleton', nbt: 'HandItems:[{id:"minecraft:netherite_axe",count:1},{}],ArmorItems:[{},{},{},{id:"minecraft:golden_helmet",count:1}],attributes:[{id:"minecraft:generic.scale",base:2.2d},{id:"minecraft:generic.attack_damage",base:7d},{id:"minecraft:generic.movement_speed",base:0.27d},{id:"minecraft:generic.knockback_resistance",base:1d},{id:"minecraft:generic.follow_range",base:60d},{id:"minecraft:generic.step_height",base:1.5d}]',
+    utoky: ['vlna', 'rada', 'ohen', 'vlna', 'rada', 'rada'] },
+  { k: 'helvar', jm: 'Helvar, rytíř podsvětí', plys: 'Medvěd rytíř Helvar', barva: 'light_purple', ik: 'minecraft:netherite_sword', mod: 'block_factorys_bosses:underworld_knight', hp: 140, popis: ['Kryje ho štít. Když se mu po těžké', 'ráně zasekne meč, praštěním mu ho', 'sebereš a pak teprve jde zranit.', 'A první smrtí to nekončí.'] },
+  { k: 'arachna', jm: 'Arachna, matka pavouků', plys: 'Osminohá medvědice', barva: 'green', ik: 'minecraft:spider_eye', hp: 230, popis: ['Plive jed tam, kde stojíš.', 'Volá pavoučata.'],
+    co: 'minecraft:spider', nbt: 'attributes:[{id:"minecraft:generic.scale",base:3d},{id:"minecraft:generic.attack_damage",base:10d},{id:"minecraft:generic.movement_speed",base:0.36d},{id:"minecraft:generic.knockback_resistance",base:1d},{id:"minecraft:generic.follow_range",base:60d}]',
+    utoky: ['jed', 'mladata', 'rada', 'jed', 'jed', 'rada'] },
+  { k: 'morvan', jm: 'Morvan, pán bouří', plys: 'Bouřný mág Morvan', barva: 'blue', ik: 'minecraft:lightning_rod', hp: 210, popis: ['Hází blesky a přemisťuje se.', 'Když má štít, zabijte jeho sluhy.'],
+    co: 'minecraft:stray', nbt: 'HandItems:[{id:"minecraft:bow",count:1},{}],ArmorItems:[{},{id:"minecraft:leather_leggings",count:1,components:{"minecraft:dyed_color":{rgb:2371195}}},{id:"minecraft:leather_chestplate",count:1,components:{"minecraft:dyed_color":{rgb:2371195}}},{id:"minecraft:leather_helmet",count:1,components:{"minecraft:dyed_color":{rgb:2371195},"minecraft:enchantment_glint_override":true}}],attributes:[{id:"minecraft:generic.scale",base:2d},{id:"minecraft:generic.knockback_resistance",base:1d},{id:"minecraft:generic.follow_range",base:60d}]',
+    utoky: ['blesk', 'skok', 'blesk', 'sluhove', 'blesk', 'vlna'] }
+]
+const bossDne = () => BOSS_DNE[(cisloDne() + (D.posun || 0)) % BOSS_DNE.length]
+const POZUSTATKY = ['ice_spike', 'ice_spike_cluster', 'ice_spike_pr', 'glacial_shove', 'knight_mark', 'rift', 'rift_projectile', 'big_rift_projectile', 'soul_shockwave', 'sword_wave', 'soul_skeleton', 'soul_knight_wither_skeleton', 'yeti', 'underworld_knight'].map(x => 'block_factorys_bosses:' + x)
+const uklidBosse = server => {
+  let s = W(AR.stred)
+  svet(server).getEntities().forEach(e => { if (POZUSTATKY.indexOf(String(e.type)) >= 0 && Math.abs(e.x - s[0]) < 60 && Math.abs(e.z - s[2]) < 45) e.discard() })
+  if (D.grief !== undefined) { server.runCommandSilent('gamerule mobGriefing ' + D.grief); D.griefPo = [D.grief, ted()]; delete D.grief; uloz(server) }
+}
+const summonB = (co, x, z, nbt) => 'execute in minecraft:overworld run summon ' + co + ' ' + x + ' ' + W(AR.stred)[1] + ' ' + z + ' {Tags:["bb_arena_mob","bb_novy"],PersistenceRequired:1b,CanPickUpLoot:0b,DeathLootTable:"minecraft:empty",ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f],active_effects:[{id:"minecraft:fire_resistance",duration:-1,show_particles:0b}]' + (nbt ? ',' + nbt : '') + '}'
+const seber = server => { let v = []; svet(server).getEntities().forEach(e => { if (!e.getTags().contains('bb_novy')) return; e.removeTag('bb_novy'); e.skipDropExperience(); A.mobove[String(e.uuid)] = true; A.zivi.push(e); v.push(e) }); return v }
+const zacniBosse = server => {
+  let b = A.boss, s = W(AR.stred), hp = Math.round(b.hp * (1 + HP_HRAC * (A.pocet - 1)))
+  A.vlna = 1; A.mobove = {}; A.zivi = []; SPAWNUJI = true
+  if (b.mod) {
+    if (D.grief === undefined) { D.grief = String(server.gameRules.getBoolean(Java.loadClass('net.minecraft.world.level.GameRules').RULE_MOBGRIEFING)); uloz(server) }
+    server.runCommandSilent('bossbar set bombovo:arena visible false')   // tihle bossové mají vlastní lištu
+    server.runCommandSilent('gamerule mobGriefing false')   // jinak by si prosekal cestu tribunou; po zápase se vrátí
+    server.runCommandSilent('execute in minecraft:overworld positioned ' + (s[0] + 14.5) + ' ' + s[1] + ' ' + (s[2] + 0.5) + ' summon ' + b.mod + ' run data merge entity @s {Tags:["bb_arena_mob","bb_novy"],PersistenceRequired:1b,Rotation:[90f,0f]' + (b.k === 'helvar' ? ',HomeFacing:"west"' : '') + '}')
+  } else server.runCommandSilent(summonB(b.co, s[0] + 12.5, s[2] + 0.5, b.nbt + ',CustomName:' + js({ text: b.jm, color: b.barva })))
+  let e = seber(server)[0]; SPAWNUJI = false
+  if (!e) { prohra(server, 'Boss nedorazil'); return }
+  e.setMaxHealth(hp); e.setHealth(hp); A.bossE = e; A.bossU = String(e.uuid); A.bossHp = hp; A.celkem = 1
+  A.stav = 'boj'; A.do = ted() + 10 * 60000; A.sila = 1; A.utok = 0; A.dalsi = ted() + 4000
+  let h = ucastnici(server, true); if (h.length) poslat(e, h[0])
+  titul(server, b.jm.split(',')[0], b.jm.split(', ')[1]); zvukVsem(server, 'minecraft:entity.ender_dragon.growl')
+  vsem(server, st('⚔ ' + b.jm + '. ', b.barva).append(st(b.popis.join(' '), 'gray')))
+}
+const bossUtok = (server, druh, zur) => {
+  let e = A.bossE, h = ucastnici(server, true), t = ted(), s = W(AR.stred); if (!h.length) return
+  let kruhy = (r, za, dmg, ef, barva, vybuch, zv) => h.forEach(p => { let m = naPisek(p.x, p.z); A.efekty.push({ typ: 'kruh', x: m[0], z: m[1], r: r, kdy: t + za, trva: za, dmg: dmg, ef: ef, barva: barva, vybuch: vybuch, zvuk: zv }) })
+  if (druh === 'jed') kruhy(3, 1400, 9, 'minecraft:poison 5 1', 'zelena', 'ITEM_SLIME', 'entity.llama.spit')
+  else if (druh === 'ohen') { kruhy(2.6, 1300, 11, null, 'oranz', 'LAVA', 'entity.blaze.shoot'); if (zur) server.scheduleInTicks(14, () => { if (zivy() && A && A.bossE === e) { h = ucastnici(server, true); t = ted(); kruhy(2.6, 1300, 11, null, 'oranz', 'LAVA', 'entity.blaze.shoot') } }) }
+  else if (druh === 'blesk') for (let i = 0; i < (zur ? 3 : 2); i++) server.scheduleInTicks(i * 13 + 1, () => { if (zivy() && A && A.bossE === e) { h = ucastnici(server, true); t = ted(); kruhy(2.4, 1200, 10, null, 'modra', 'ELECTRIC_SPARK', 'entity.lightning_bolt.impact') } })
+  else if (druh === 'vlna') A.efekty.push({ typ: 'vlna', x: e.x, z: e.z, r: 1.5, kdy: t + 1000, dmg: 12, barva: A.boss.k === 'morvan' ? 'modra' : 'cervena', dostal: {} })
+  else if (druh === 'rada') {
+    let p = h[Math.floor(Math.random() * h.length)], dx = p.x - e.x, dz = p.z - e.z, d = Math.max(1, Math.sqrt(dx * dx + dz * dz)), m = naPisek(e.x + dx / d * (d + 4), e.z + dz / d * (d + 4))
+    A.efekty.push({ typ: 'rada', x: e.x, z: e.z, x1: m[0], z1: m[1], kdy: t + (zur ? 1000 : 1300), dmg: 15, barva: A.boss.k === 'arachna' ? 'zelena' : 'cervena' })
+  } else if (druh === 'skok') {
+    let m = novyKruh(), y = s[1]; svet(server).spawnParticles(Castice.REVERSE_PORTAL, true, e.x, e.y + 2, e.z, 0.6, 1.4, 0.6, 80, 0.1); e.teleportTo(m[0], y, m[1])
+    server.runCommandSilent('execute in minecraft:overworld run playsound minecraft:entity.enderman.teleport hostile @a[distance=..60] ' + m[0] + ' ' + y + ' ' + m[1] + ' 1 0.6')
+    A.efekty.push({ typ: 'vlna', x: m[0], z: m[1], r: 1.5, kdy: t + 900, dmg: 10, barva: 'modra', dostal: {} })
+  } else if (druh === 'mladata' || druh === 'sluhove') {
+    let maj = A.zivi.filter(x => x !== e && x.isAlive()).length, n = Math.min(8 - maj, (druh === 'mladata' ? 2 : 1) + A.pocet); if (n <= 0) return
+    SPAWNUJI = true
+    for (let i = 0; i < n; i++) { let a = i / n * 6.2832, m = naPisek(e.x + Math.cos(a) * 4, e.z + Math.sin(a) * 4); server.runCommandSilent(druh === 'mladata' ? summonB('minecraft:cave_spider', m[0], m[1], 'Health:10f') : summonB('minecraft:zombie', m[0], m[1], 'Health:16f,CustomName:\'{"text":"Sluha bouře","color":"blue"}\',CustomNameVisible:1b,Glowing:1b,ArmorItems:[{},{},{},{id:"minecraft:chainmail_helmet",count:1}]')) }
+    let v = seber(server); SPAWNUJI = false; v.forEach(x => poslat(x, h[Math.floor(Math.random() * h.length)]))
+    if (druh === 'sluhove') { A.stit = v; vsem(server, st('Morvan má štít! Zabijte jeho sluhy.', 'aqua')) }
+  }
+}
+// Každých 10 tiků místo obyčejné vlny. Vrací true, když boss padl.
+const bossTik = server => {
+  let e = A.bossE, b = A.boss, s = W(AR.stred), hp = Math.max(0, e.health)
+  // Skor neumírá obyčejně (zůstane mu 0,1 života a zkamení v led), Helvar jednou jen předstírá smrt a vstane.
+  let zije = !A.bossMrtvy && !e.isRemoved() && (b.k === 'helvar' || (b.k === 'skor' ? hp > 0.2 : e.isAlive()))
+  if (!zije) {
+    if (!A.padlKdy) { A.padlKdy = ted(); A.efekty = []; A.zivi.forEach(x => { if (x !== e && x.isAlive()) x.discard() }) }
+    lista(server, 'Poraženo: ' + b.jm, 0, A.bossHp)
+    return ted() - A.padlKdy > (b.mod ? 8000 : 1000)   // bossové z modu mají závěrečnou scénu, ať se nepřeruší
+  }
+  if (b.k === 'helvar' && hp <= 0.2) {   // předstírá smrt a vstane, až když je někdo do 20 bloků
+    if (!A.lehl) { A.lehl = ted(); vsem(server, st('Helvar leží, ale není mrtvý. Vstane, jakmile se k němu přiblížíte!', 'light_purple')) }
+    let h0 = ucastnici(server, true)[0]
+    if (h0 && ted() - A.lehl > 12000 && !A.priveden && !ucastnici(server, true).some(p => blizko(p, e, 18))) { A.priveden = true; let m = naPisek(h0.x + 8, h0.z); e.teleportTo(m[0], s[1], m[1]) }
+  }
+  let zur = hp < A.bossHp / 2
+  if (!b.mod) {
+    if (A.stit) { A.stit = A.stit.filter(x => x.isAlive()); kruhC(server, BARVA_P.modra, e.x, e.z, 1.8, 14); if (!A.stit.length) { A.stit = null; vsem(server, Text.green('Štít je pryč, do něj!')) } }
+    if (zur && !A.zuri) { A.zuri = true; vsem(server, st(b.jm.split(',')[0] + ' zuří!', 'red')); zvukVsem(server, 'minecraft:entity.ravager.roar') }
+    if (ted() > A.dalsi) { bossUtok(server, b.utoky[A.utok++ % b.utoky.length], zur); A.dalsi = ted() + (zur ? 3600 : 5000) }
+    if (Math.abs(e.x - s[0]) > AR.hala + 1 || Math.abs(e.z - s[2]) > 15 || e.y < s[1] - 3 || e.y > s[1] + 6) e.teleportTo(s[0] + 5, s[1], s[2])
+  } else if (Math.abs(e.x - s[0]) > AR.hala + 8 || Math.abs(e.z - s[2]) > 22 || e.y < s[1] - 6 || e.y > s[1] + 25) e.teleportTo(s[0] + 5, s[1], s[2])
+  A.zivi.forEach(x => { if (x !== e && x.isAlive() && (Math.abs(x.x - s[0]) > AR.hala + 2 || Math.abs(x.z - s[2]) > 16 || x.y < s[1] - 3)) x.teleportTo(s[0] + 5, s[1], s[2]) })
+  let h = ucastnici(server, true); A.zivi.forEach(x => { if (!x.isAlive() || b.mod) return; let c = x.getTarget ? x.getTarget() : null; if (h.length && (!c || !vArene(String(c.uuid)))) poslat(x, h[Math.floor(Math.random() * h.length)]) })
+  lista(server, b.jm + (A.stit ? ' – štít!' : ''), Math.ceil(hp), A.bossHp)
+  return false
+}
+const ODMENA_BOSS = 6
+const vyhraBoss = server => {
+  let d = nacti(server), b = A.boss, sek = Math.round((ted() - A.start) / 1000), k = b.k + (A.pocet > 1 ? 'T' : '1'), jm = kdoBojoval(), dnes = b.k === bossDne().k
+  if (!d.bossR) d.bossR = {}
+  titul(server, 'Vítězství!', b.jm.split(',')[0] + ', čas ' + cas(sek)); zvukVsem(server, 'minecraft:ui.toast.challenge_complete'); ohnostroj(server)
+  server.tell(zlata('✦ Boss poražen: ' + b.jm + '. ').append(Text.white(jm + ', čas ' + cas(sek))))
+  let q = d.bossR[k]; if (!q || sek < q.cas) { d.bossR[k] = { cas: sek, kdo: jm }; server.tell(zlata('Nový rekord' + (A.pocet > 1 ? ' skupiny' : ' jednotlivce') + ' v tomhle souboji!')) }
+  for (let u in A.hraci) {
+    let z = A.hraci[u], h = d.hraci[u], p = hrac(server, u); if (z.vzdal || z.odpojen || !h) continue
+    if (!h.bossi) h.bossi = {}; if (!h.plys) h.plys = {}
+    let n = dnes ? Math.max(0, Math.min(ODMENA_BOSS, fond(h))) : 0
+    if (n) { zFondu(h, n); if (zaplat(h, p, n)) p.tell(zlata('Odměna: ' + grosu(n) + '. ').append(Text.gray('Ve fondu ti zbývá ' + grosu(fond(h)) + '.'))) }
+    h.bossi[b.k] = (h.bossi[b.k] || 0) + 1
+    if (!h.plys['a_' + b.k]) { h.plys['a_' + b.k] = 1; dejVeci(h, p, 'bombovo:plys_a_' + b.k, zlata('Do sbírky: ' + b.plys + '! ').append(Text.gray('Krejčí ti ho ušije i na záda.'))) }
+    if (p && z.hraje && p.isAlive()) { p.setHealth(p.getMaxHealth()); naTribunu(p) }
+  }
+  ulozHned(server); uklid(server); tabule(server)
+}
+const ohnostroj = server => { for (let i = 0; i < 6; i++) { let w = W([-20 + i * 8, 7, i % 2 ? 130 : 148]); server.runCommandSilent('execute in minecraft:overworld positioned ' + w.join(' ') + ' run summon minecraft:firework_rocket ~ ~ ~ {LifeTime:' + (20 + i * 4) + ',FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{flight_duration:1b,explosions:[{shape:"large_ball",colors:[I;15790080,16711680],has_trail:1b}]}}}}') } }
+const oknoBoss = p => {
+  let d = nacti(p.server), h = zapisHrace(p), dnes = bossDne(), od = BOSS_DNE.indexOf(dnes); if (!h.bossi) h.bossi = {}; if (!d.bossR) d.bossR = {}
+  otevri(p, Text.of('Boss dne'), 3, g => {
+    ram(g, 3)
+    BOSS_DNE.forEach((x, i) => {
+      let b = BOSS_DNE[(od + i) % BOSS_DNE.length], je = i === 0, smi_ = je || h.bossi[b.k], r1 = d.bossR[b.k + '1'], rT = d.bossR[b.k + 'T']
+      let pop = b.popis.slice(); if (r1) pop.push(st('Rekord sám: ' + cas(r1.cas) + ' – ' + r1.kdo, 'dark_aqua')); if (rT) pop.push(st('Rekord spolu: ' + cas(rT.cas) + ' – ' + rT.kdo, 'dark_aqua'))
+      pop.push(st(je ? 'Dnes za ' + grosu(ODMENA_BOSS) + ' z fondu' : smi_ ? 'Znovu jen pro slávu' : i === 1 ? 'Přijde zítra' : 'Přijde za ' + i + ' dny', je ? 'yellow' : 'gray')); if (!(h.plys || {})['a_' + b.k]) pop.push(st('Poprvé za něj dostaneš plyšáka', 'light_purple'))
+      if (smi_) pop.push(st('Klikni a začni!', 'green'))
+      tlac(g, i * 2, 1, vec(smi_ ? b.ik : 'minecraft:gray_dye', b.jm, je ? b.barva : 'gray', pop), () => { if (!smi_) return; p.closeMenu(); prihlas(p, 'boss', b) })
+    })
+    tlac(g, 4, 0, vec('minecraft:clock', 'Každý den jiný boss', 'aqua', ['Koho jednou porazíš,', 'toho si můžeš dát kdykoliv znovu.']))
+    tlac(g, 4, 2, vec('minecraft:arrow', 'Zpět', 'gray'), () => oknoArena(p)); zavri(g, 8, 2, p)
+  })
+}
+// Štítonoš kryje okolí, Morvanův štít kryje jeho.
+EntityEvents.beforeHurt(event => {
+  if (!A || A.stav !== 'boj' || event.entity.isPlayer() || !event.entity.getTags().contains(TAG_MOB)) return
+  let e = event.entity
+  if (A.stit && A.bossU === String(e.uuid)) { event.damage = 0; return }
+  if ((A.elity || []).some(q => q.t === 'stit' && q.e.isAlive() && q.uuid !== String(e.uuid) && blizko(e, q.e, 6))) event.damage = event.damage * 0.5
+})
+EntityEvents.death(event => { if (A && A.bossU && !event.entity.isPlayer() && String(event.entity.uuid) === A.bossU) A.bossMrtvy = true })
 
 // ---------- OKNA (klik na postavu) ----------
 // Schválně ne player.openChestGUI: to hráči na dobu otevření vezme inventář do paměti a při pádu serveru by o něj přišel.
@@ -985,8 +1334,7 @@ const oknoStarosta = p => {
   otevri(p, Text.of('Zakázka města'), 4, g => {
     ram(g, 4)
     if (!z) {
-      let dni = d.zak.od ? Math.max(1, Math.ceil((d.zak.od + vydano(d) * TYDEN - ted()) / 86400000)) : 7
-      tlac(g, 4, 1, vec('minecraft:clock', 'Všechno je splněno!', 'green', ['Další zakázka přibude za ' + (dni === 1 ? '1 den' : dni < 5 ? dni + ' dny' : dni + ' dní') + '.']))
+      tlac(g, 4, 1, vec('minecraft:clock', 'Všechno je splněno!', 'green', ['Další zakázka přibude ' + doRana() + '.']))
     } else {
       let ids = Object.keys(z[1]), x0 = 4 - ids.length + 1
       tlac(g, 4, 0, vec('minecraft:writable_book', z[0], 'gold', ['Plní se společně, nikdo nic nemusí.', st('Odměna: ' + grosu(ODMENA_ZAKAZKA) + ' každému hráči', 'yellow'), 'i když zrovna není online.']))
@@ -998,7 +1346,7 @@ const oknoStarosta = p => {
       })
       tlac(g, 4, 3, vec('minecraft:barrel', 'Předat, co mám u sebe', 'green', ['Vezmou se jen věci, které město', 'potřebuje, a nikdy ne navíc.']), () => { predej(p); zvuk(p, 'minecraft:entity.villager.yes'); oknoStarosta(p) })
     }
-    tlac(g, 0, 3, vec('minecraft:paper', 'Splněných zakázek: ' + d.zak.hotovo, 'gold', ['Každý týden přibude jedna nová.', 'Nesplněné počkají, nic nevyprší.']))
+    tlac(g, 0, 3, vec('minecraft:paper', 'Splněných zakázek: ' + d.zak.hotovo, 'gold', ['Každý den přibude jedna nová.', 'Až ' + ZAKAZEK_CEKA + ' nesplněné počkají.']))
     zavri(g, 8, 3, p)
   })
 }
@@ -1013,47 +1361,49 @@ const oknoVolba = p => {
 
 const oknoArena = p => {
   let d = nacti(p.server), h = zapisHrace(p), ik = { panos: 'minecraft:iron_sword', rytir: 'minecraft:diamond_sword', sampion: 'minecraft:netherite_sword' }, moje = VYBRANE[String(p.uuid)] || (VYBRANE[String(p.uuid)] = {})
-  let pr = tydenAreny(d)
+  let pr = denAreny(d)
   otevri(p, Text.of('Aréna'), 4, g => {
     ram(g, 4)
-    tlac(g, 4, 0, vec('minecraft:clock', 'Pravidlo týdne: ' + pr.jmeno, 'aqua', pr.popis.concat(['Mění se každé pondělí a s ním', 'začínají znovu i týdenní rekordy.'])))
+    tlac(g, 4, 0, vec('minecraft:clock', 'Pravidlo dne: ' + pr.jmeno, 'aqua', pr.popis.concat(['Mění se každý den a s ním', 'začínají znovu i dnešní rekordy.'])))
     HLAVNI.forEach((k, i) => {
-      let o = OBTIZNOST[k], q = d.rekTyd[k], w = d.rekordy[k], druhy = [], pop = [st('Odměna: ' + grosu(o.odmena) + ' každému', 'yellow'), o.vlny.length + (o.vlny.length < 5 ? ' vlny' : ' vln') + ', pokaždé jiná sestava:']
+      let o = OBTIZNOST[k], lep = r => { let a = r[k + '1'], b = r[k + 'T']; return !a ? b : !b ? a : a.cas <= b.cas ? a : b }, q = lep(d.rekDen), w = lep(d.rekordy), druhy = [], pop = [st('Odměna: až ' + grosu(o.odmena) + ' z tvého fondu', 'yellow'), o.vlny.length + (o.vlny.length < 5 ? ' vlny' : ' vln') + ', pokaždé jiná sestava:']
       o.vlny.forEach(v => v.forEach(x => x.forEach(m => { if (druhy.indexOf(m[0]) < 0) druhy.push(m[0]) })))
       for (let a = 0; a < druhy.length; a += 3) {
         let t = st(' ', 'gray')
         druhy.slice(a, a + 3).forEach((m, b) => { t = t.append(st(b ? ', ' : '', 'gray')).append(Text.translate('entity.' + m.replace(':', '.')).color('white').italic(false)) })
         pop.push(t)
       }
-      pop.push(st(q ? 'Tento týden: ' + cas(q.cas) + ' – ' + q.kdo : 'Tento týden zatím nikdo', 'aqua'))
+      pop.push(st(q ? 'Dnes: ' + cas(q.cas) + ' – ' + q.kdo : 'Dnes zatím nikdo', 'aqua'))
       if (w) pop.push(st('Všech dob: ' + cas(w.cas) + ' – ' + w.kdo, 'dark_aqua'))
       pop.push(st('Klikni a začni!', 'green'))
-      tlac(g, 1 + i * 2, 1, vec(ik[k], o.jmeno, 'gold', pop), () => { p.closeMenu(); prihlas(p, k) })
+      tlac(g, i * 2, 1, vec(ik[k], o.jmeno, 'gold', pop), () => { p.closeMenu(); prihlas(p, k) })
     })
     let radek = (r, k, jm) => r[k] ? jm + ': vlna ' + r[k].vlna + ' – ' + r[k].kdo : null, np = ['Vlny pořád sílí. Kolik jich přežiješ?', 'Po každé druhé si vybereš', 'jedno ze tří vylepšení.', st('Groše: 2 za vlnu 4, 4 za vlnu 8, 6 za vlnu 12', 'yellow')]
-    let rad = [radek(d.rekTyd, 'neko1', 'Týden sám'), radek(d.rekTyd, 'nekoT', 'Týden spolu')].filter(x => x), rv = [radek(d.rekordy, 'neko1', 'Všech dob sám'), radek(d.rekordy, 'nekoT', 'Všech dob spolu')].filter(x => x)
-    np = np.concat(rad.length ? rad.map(x => st(x, 'aqua')) : [st('Tento týden zatím nikdo', 'aqua')], rv.map(x => st(x, 'dark_aqua')), [st('Klikni a začni!', 'green')])
-    tlac(g, 7, 1, vec('minecraft:nether_star', 'Nekonečná', 'light_purple', np), () => { p.closeMenu(); prihlas(p, 'nekonecna') })
+    let rad = [radek(d.rekDen, 'neko1', 'Dnes sám'), radek(d.rekDen, 'nekoT', 'Dnes spolu')].filter(x => x), rv = [radek(d.rekordy, 'neko1', 'Všech dob sám'), radek(d.rekordy, 'nekoT', 'Všech dob spolu')].filter(x => x)
+    np = np.concat(rad.length ? rad.map(x => st(x, 'aqua')) : [st('Dnes zatím nikdo', 'aqua')], rv.map(x => st(x, 'dark_aqua')), [st('Klikni a začni!', 'green')])
+    let bd = bossDne(); tlac(g, 8, 1, vec(bd.ik, 'Boss dne: ' + bd.jm.split(',')[0], bd.barva, bd.popis.concat([st('Odměna: až ' + grosu(ODMENA_BOSS) + ' z fondu a plyšák', 'yellow'), st('Klikni a ukážu ti ho', 'green')])), () => oknoBoss(p))
+    tlac(g, 6, 1, vec('minecraft:nether_star', 'Nekonečná', 'light_purple', np), () => { p.closeMenu(); prihlas(p, 'nekonecna') })
     let body = 0; KLETBY.forEach(x => { if (moje[x.k] && kletbaPlati(x.k, pr)) body += x.b })
     KLETBY.forEach((x, i) => {
       let plati = kletbaPlati(x.k, pr), on = moje[x.k] && plati
-      tlac(g, 1 + i + (i > 2 ? 1 : 0), 2, vec(on ? x.ik : 'minecraft:light_gray_dye', 'Kletba: ' + x.jm, on ? 'light_purple' : 'gray', [x.popis, st('Bodů: ' + x.b, 'yellow'), st(!plati ? 'Tento týden platí pro všechny' : on ? 'Zapnutá, kliknutím ji vypneš' : 'Kliknutím ji zapneš', on ? 'green' : 'dark_gray')]), () => { if (plati) { moje[x.k] = !moje[x.k]; oknoArena(p) } })
+      tlac(g, 1 + i + (i > 2 ? 1 : 0), 2, vec(on ? x.ik : 'minecraft:light_gray_dye', 'Kletba: ' + x.jm, on ? 'light_purple' : 'gray', [x.popis, st('Bodů: ' + x.b, 'yellow'), st(!plati ? 'Dnes platí pro všechny' : on ? 'Zapnutá, kliknutím ji vypneš' : 'Kliknutím ji zapneš', on ? 'green' : 'dark_gray')]), () => { if (plati) { moje[x.k] = !moje[x.k]; oknoArena(p) } })
     })
     let ti = titulZa(h.skore), dal = TITULY.filter(x => x[0] > (h.skore || 0))[0]
     tlac(g, 4, 2, vec('minecraft:wither_rose', 'Kletby: ' + body + (body === 1 ? ' bod' : body > 1 && body < 5 ? ' body' : ' bodů'), 'light_purple', ['Dobrovolně si ztížíš Panoše, Rytíře', 'nebo Šampiona. Groše navíc nejsou,', 'jde o skóre a titul.', st('Rytíř přidá ke skóre 2, Šampion 4', 'yellow'), st('Tvoje nejlepší skóre: ' + (h.skore || 0), 'aqua')].concat(dal ? [st('Další titul od ' + dal[0] + ': ' + dal[1], 'gray')] : [])))
     tlac(g, 7, 3, vec('minecraft:name_tag', ti === null ? 'Zatím nemáš titul' : 'Titul: ' + TITULY[ti][1], ti === null ? 'gray' : TITULY[ti][2], ti === null ? ['Získáš ho za výhru s kletbami.'] : [h.nosi ? 'Nosíš ho u jména. Klikni a sundej.' : 'Klikni a ukáže se u tvého jména.']), () => { if (ti === null) return; h.nosi = !h.nosi; nosTitul(p, h); uloz(p.server); oknoArena(p) })
     let ceka = A && A.stav === 'cekani'
-    tlac(g, 1, 3, vec(ceka ? 'minecraft:lime_dye' : 'minecraft:gray_dye', 'Přidat se k zápasu', ceka ? 'green' : 'gray', [ceka ? 'Obtížnost: ' + A.o.jmeno + ', přihlášeno: ' + Object.keys(A.hraci).length : A ? 'V aréně se právě bojuje.' : 'Teď žádný zápas nečeká.']), () => { p.closeMenu(); prihlas(p, null) })
-    tlac(g, 3, 3, vec('bombovo:gros', 'Tvůj fond: ' + grosu(Math.max(0, fond(h))), 'gold', ['Tolik si z arény teď můžeš vybojovat.', 'Každý týden přibude ' + FOND_TYDNE + ', nic nepropadá.', 'S prázdným fondem se dá bojovat pro slávu.'], Math.max(1, fond(h))))
-    tlac(g, 5, 3, vec('minecraft:totem_of_undying', 'Co když prohraju?', 'gold', ['Nic se nestane. Vyléčíš se a objevíš', 'na tribuně se všemi věcmi.', 'Když ostatní vyhrají, odměnu máš taky.', 'Více hráčů = více nepřátel.']))
+    if (ceka && A.hraci[String(p.uuid)]) tlac(g, 1, 3, vec('minecraft:lime_dye', 'Začít hned', 'green', ['Na nikoho dalšího se nečeká.', 'Přihlášeno: ' + Object.keys(A.hraci).length]), () => { p.closeMenu(); if (A && A.stav === 'cekani' && A.hraci[String(p.uuid)]) A.do = ted() })
+    else tlac(g, 1, 3, vec(ceka ? 'minecraft:lime_dye' : 'minecraft:gray_dye', 'Přidat se k zápasu', ceka ? 'green' : 'gray', [ceka ? 'Obtížnost: ' + A.o.jmeno + ', přihlášeno: ' + Object.keys(A.hraci).length : A ? 'V aréně se právě bojuje.' : 'Teď žádný zápas nečeká.']), () => { p.closeMenu(); prihlas(p, null) })
+    tlac(g, 3, 3, vec('bombovo:gros', 'Tvůj fond: ' + grosu(Math.max(0, fond(h))), 'gold', ['Tolik si z arény teď můžeš vybojovat.', 'Každý den přibude ' + FOND_DNE + ', nic nepropadá.', 'S prázdným fondem se dá bojovat pro slávu.'], Math.max(1, fond(h))))
+    tlac(g, 5, 3, vec('minecraft:totem_of_undying', 'Co když prohraju?', 'gold', ['Nic se nestane. Vyléčíš se a objevíš', 'na tribuně se všemi věcmi.', 'Kamarád tě může jednou zachránit:', 'stačí 4 s stát v modrém kruhu.', 'Když ostatní vyhrají, odměnu máš taky.']))
     zavri(g, 8, 3, p)
   })
 }
 
 // Rozcestník. Záložky: místa, obchody, zábava. [tag, jméno, ikona, co dělá, [x, y, z, natočení] kam hráče postavit]
 const KDE = [["Kde nakoupit", "minecraft:emerald", [["smenarnik", "Směnárník", "bombovo:dukat", "Mění groše za dukáty a zpátky.", [30, 1, -17, 180]],
-  ["potulny", "Potulný obchodník", "minecraft:nether_star", "Každý týden jiné zboží a unikáty.", [-13, 1, 19, 0]],
-  ["krejci", "Krejčí Evžen", "minecraft:leather_chestplate", "Kostýmy, křídla a klobouky.", [24, 1, 7, 0]],
+  ["potulny", "Potulný obchodník", "minecraft:nether_star", "Každý den jiné zboží a unikáty.", [-13, 1, 19, 0]],
+  ["krejci", "Krejčí Evžen", "minecraft:leather_chestplate", "Kostýmy, doplňky, barva jména, rytiny.", [24, 1, 7, 0]],
   ["kloboucnik", "Kloboučník", "minecraft:carved_pumpkin", "Hlavy a pokrývky hlavy.", [31, 1, -6, 180]],
   ["hrackar", "Hračkář", "naturalist:plush_bear", "Hračky, glóbusy a plyšáci.", [40, 1, 6, 0]],
   ["bard", "Bard", "minecraft:music_disc_cat", "Hudební desky.", [40, 1, 16, 180]],
@@ -1063,12 +1413,13 @@ const KDE = [["Kde nakoupit", "minecraft:emerald", [["smenarnik", "Směnárník"
   ["vlajkar", "Vlajkař", "minecraft:red_banner", "Vlajky a vzory na ně.", [16, 1, 13, 0]],
   ["ohnostrujce", "Ohňostrůjce", "minecraft:firework_rocket", "Ohňostroje.", [16, 1, -13, 180]],
   ["kvetinarka", "Květinářka", "minecraft:peony", "Květiny.", [31, 1, 21, 0]],
-  ["semena", "Semenářka Lída", "minecraft:wheat_seeds", "Semínka, každý týden jiná.", [36, 1, 27, -90]],
+  ["semena", "Semenářka Lída", "minecraft:wheat_seeds", "Semínka, každý den jiná.", [36, 1, 27, -90]],
   ["lovec", "Lovec trofejí", "minecraft:skeleton_skull", "Trofeje na zeď.", [-16, 1, 13, 0]],
   ["portretista", "Portrétista", "minecraft:painting", "Tvoje vlastní hlava.", [24, 1, -8, 0]],
   ["svaca", "Stánkařka Jiřka", "extradelight:popcorn", "Svačiny u arény.", [12, 1, 98, 0]]]],
-  ["Zábava a odměny", "minecraft:gold_ingot", [["starosta", "Starosta", "minecraft:writable_book", "Týdenní zakázka, 12 grošů každému.", [3, 1, -50, -153]],
-  ["arena", "Správce arény", "minecraft:iron_sword", "Zápasy, nekonečná aréna a tituly.", [5, 1, 101, 0]],
+  ["Zábava a odměny", "minecraft:gold_ingot", [["starosta", "Starosta", "minecraft:writable_book", "Denní zakázka, 6 grošů každému.", [3, 1, -50, -153]],
+  ["arena", "Správce arény", "minecraft:iron_sword", "Zápasy, nekonečná aréna, boss dne a tituly.", [5, 1, 101, 0]],
+  ["strelec", "Lučištnice Anežka", "minecraft:bow", "Střelnice, minuta střelby na terče.", [19, 1, 101, 180]],
   ["krupier", "Krupiér", "minecraft:bell", "Kasino s jackpotem a bedny.", [9, 2, 75, 180]],
   ["sberatelka", "Sběratelka Vlasta", "bombovo:nalez_end", "Otevírá nálezy a doplňuje sbírku.", [50, 1, 101, 0]],
   ["kronikar", "Kronikář", "minecraft:book", "Poražení bossové, plyšáci a rekordy.", [61, 1, 108, -117]],
@@ -1088,7 +1439,7 @@ const oknoPruvodce = (p, e, zal) => {
     zalozky.forEach((z, i) => tlac(g, 2 + i * 2, 0, vec(z[1], z[0], i === zal ? 'green' : 'gray', [i === zal ? 'Tady právě jsi' : 'Klikni a ukážu ti to']), () => oknoPruvodce(p, null, i)))
     if (zal === 0) MISTA.forEach((m, i) => tlac(g, i % 8 + (i % 8 > 3 ? 1 : 0), 1 + Math.floor(i / 8), vec(m[1], m[0], 'gold', ['Klikni a zavedu tě tam.']), () => zavedMe(p, [m[2], m[3], m[4]], m[0])))
     else KDE[zal - 1][2].forEach((k, i) => tlac(g, i % 8 + (i % 8 > 3 ? 1 : 0), 1 + Math.floor(i / 8), vec(k[2], k[1], 'gold', [k[3], st('Klikni a zavedu tě k němu.', 'green')]), () => zavedMe(p, k[4], k[1])))
-    tlac(g, 4, 4, vec('bombovo:gros', 'Jak získat groše?', 'gold', ['• truhly ve strukturách na výpravách', '• týdenní zakázky u starosty', '• zápasy v aréně', 'Zapečetěné nálezy z truhel nos sběratelce.']))
+    tlac(g, 4, 4, vec('bombovo:gros', 'Jak získat groše?', 'gold', ['• truhly ve strukturách na výpravách', '• denní zakázky u starosty', '• zápasy v aréně', 'Zapečetěné nálezy z truhel nos sběratelce.']))
     tlac(g, 1, 4, vec('minecraft:oak_sign', 'Rozcestník máš i po ruce', 'aqua', ['Kdekoliv ve městě napiš', st('/rozcestnik', 'yellow')]))
     zavri(g, 8, 4, p)
   })
@@ -1138,12 +1489,12 @@ const POTULNY = {
     ['fossil:figurine_piglin_pristine', 25, ['Figurka jako nová.']], ['twilightforest:skeleton_skull_candle', 15, ['Dá se postavit i nosit na hlavě.']], ['ad_astra:glacio_globe', 15, ['Glóbus do sbírky.']], ['alexsmobs:novelty_hat', 30, ['Klobouk.']], ['luminous_butterflies:crimson_monarch_jar', 15, ['Motýl ve sklenici.']], ['fossil:figurine_steve_pristine', 25, ['Figurka jako nová.']], ['supplementaries:confetti_popper', 5, ['Na oslavy.'], 8], ['fossil:figurine_zombie_pristine', 25, ['Figurka jako nová.']]]
 }
 const SVACINY = [['extradelight:popcorn', 1], ['extradelight:ice_cream', 1], ['farmersdelight:hot_cocoa', 1], ['bakery:waffle', 1], ['extradelight:caramel_popcorn', 1], ['farmersdelight:melon_popsicle', 1], ['extradelight:candy_apple', 1], ['bakery:strawberry_cupcake', 1]]
-const SVACIN_TYDNE = 4
+const SVACIN_DNE = 2
 const SEMENA = [['corn_delight:corn_seeds', 2, null, 4], ['vinery:red_grape_seeds', 2, null, 4], ['culturaldelights:eggplant_seeds', 2, null, 4], ['farm_and_charm:strawberry_seeds', 2, null, 4], ['expandeddelight:chili_pepper_seeds', 2, null, 4], ['minecraft:torchflower_seeds', 5, null, 1]]
 const CENA_RUNDY = 4
-// Vybere n věcí pro tento týden. Celý seznam se protočí dokola, takže se každá věc zase vrátí.
-const tydenniVyber = (seznam, n, sul) => {
-  let kol = Math.ceil(seznam.length / n), t = cisloTydne(), rnd = nahoda(Math.floor(t / kol) * 131 + sul), m = seznam.map((x, i) => i)
+// Vybere n věcí pro dnešek. Celý seznam se protočí dokola, takže se každá věc zase vrátí.
+const denniVyber = (seznam, n, sul) => {
+  let kol = Math.ceil(seznam.length / n), t = cisloDne(), rnd = nahoda(Math.floor(t / kol) * 131 + sul), m = seznam.map((x, i) => i)
   for (let i = m.length - 1; i > 0; i--) { let k = Math.floor(rnd() * (i + 1)), q = m[i]; m[i] = m[k]; m[k] = q }
   let v = []; for (let i = 0; i < n; i++) v.push(seznam[m[(t % kol * n + i) % m.length]])
   return v
@@ -1164,46 +1515,46 @@ const penezenka = (p, g, x, y) => tlac(g, x, y, vec('bombovo:gros', 'Máš u seb
 
 const UNIKATY = ["u_diamant", "u_duha", "u_kral", "u_duch", "u_neon", "u_mramor", "u_rytir", "u_kostka"]
 const CENA_UNIKATU = 120
-// Vždy se prodává jen jeden. Po prodeji přijde další až následující pondělí.
-const unikat = d => { if (!d.unik) d.unik = {}; if (d.unikOd !== undefined && cisloTydne() < d.unikOd) return null; let v = UNIKATY.filter(k => !d.unik[k]); return v.length ? v[0] : null }
+// Vždy se prodává jen jeden. Po prodeji přijde další až druhý den.
+const unikat = d => { if (!d.unik) d.unik = {}; if (d.unikOd !== undefined && cisloDne() < d.unikOd) return null; let v = UNIKATY.filter(k => !d.unik[k]); return v.length ? v[0] : null }
 const oknoPotulny = p => {
   let d = nacti(p.server), uq = unikat(d), prodane = UNIKATY.filter(k => d.unik[k]).map(k => st(JMENA_PLYS[k] + ': ' + d.unik[k], 'aqua'))
-  let v = tydenniVyber(POTULNY.vzacne, 1, 11).concat(tydenniVyber(POTULNY.obrazy, 1, 23), tydenniVyber(POTULNY.desky, 1, 37), tydenniVyber(POTULNY.drobnosti, 2, 51))
+  let v = denniVyber(POTULNY.vzacne, 1, 11).concat(denniVyber(POTULNY.obrazy, 1, 23), denniVyber(POTULNY.desky, 1, 37), denniVyber(POTULNY.drobnosti, 2, 51))
   otevri(p, Text.of('Potulný obchodník'), 4, g => {
     ram(g, 4)
     let popU = ['Na celém serveru je jen jeden kus.', 'Kdo dřív přijde, ten ho má.']
-    tlac(g, 4, 2, uq ? vec('bombovo:plys_' + uq, 'UNIKÁT: ' + JMENA_PLYS[uq], 'light_purple', popU.concat([st('Cena: ' + grosu(CENA_UNIKATU), 'yellow'), st('Klikni a kup', 'green')], prodane.length ? [st('Už mají majitele:', 'gray')].concat(prodane) : [])) : vec('minecraft:gray_dye', Object.keys(d.unik).length >= UNIKATY.length ? 'Unikáty jsou rozebrané' : 'Další unikát přivezu v pondělí', 'gray', prodane), () => {
+    tlac(g, 4, 2, uq ? vec('bombovo:plys_' + uq, 'UNIKÁT: ' + JMENA_PLYS[uq], 'light_purple', popU.concat([st('Cena: ' + grosu(CENA_UNIKATU), 'yellow'), st('Klikni a kup', 'green')], prodane.length ? [st('Už mají majitele:', 'gray')].concat(prodane) : [])) : vec('minecraft:gray_dye', Object.keys(d.unik).length >= UNIKATY.length ? 'Unikáty jsou rozebrané' : 'Další unikát přivezu zítra', 'gray', prodane), () => {
       let uz = unikat(nacti(p.server)); if (!uq || uz !== uq) { oknoPotulny(p); return }
       if (!zaplatil(p, CENA_UNIKATU)) { oknoPotulny(p); return }
-      D.unik[uq] = String(p.username); D.unikOd = cisloTydne() + 1
+      D.unik[uq] = String(p.username); D.unikOd = cisloDne() + 1
       p.give(Item.of('bombovo:plys_' + uq)); ulozHned(p.server, p); slavit(p.server)
       p.server.tell(Text.of('💎 ' + p.username + ' má unikát: ').color('light_purple').append(Text.gold(JMENA_PLYS[uq])).append(Text.gray('. Druhý na serveru není.')))
       oknoPotulny(p)
     })
     v.forEach((z, i) => vitrina(p, g, 2 + i, 1, z, null, () => { kup(p, z); oknoPotulny(p) }))
-    tlac(g, 4, 0, vec('minecraft:clock', 'Nabídka tohoto týdne', 'aqua', ['V pondělí přivezu něco jiného.', 'Co ti uteče, to se zase vrátí.']))
+    tlac(g, 4, 0, vec('minecraft:clock', 'Dnešní nabídka', 'aqua', ['Zítra přivezu něco jiného.', 'Co ti uteče, to se zase vrátí.']))
     penezenka(p, g, 0, 3); zavri(g, 8, 3, p)
   })
 }
 const oknoSvaca = p => {
-  let h = zapisHrace(p), t = cisloTydne(); if (h.svacT !== t) { h.svacT = t; h.svacN = 0 }
-  let v = tydenniVyber(SVACINY, 4, 67), zb = SVACIN_TYDNE - h.svacN
+  let h = zapisHrace(p), t = cisloDne(); if (h.svacT !== t) { h.svacT = t; h.svacN = 0 }
+  let v = denniVyber(SVACINY, 4, 67), zb = SVACIN_DNE - h.svacN
   otevri(p, Text.of('Stánek u arény'), 3, g => {
     ram(g, 3)
     v.forEach((z, i) => vitrina(p, g, 1 + i * 2, 1, z, null, () => {
-      if (h.svacN >= SVACIN_TYDNE) { p.tell(Text.yellow('Tenhle týden už jsi svoje snědl/a. V pondělí zase něco bude.')); return }
+      if (h.svacN >= SVACIN_DNE) { p.tell(Text.yellow('Dnes už jsi svoje snědl/a. Zítra zase něco bude.')); return }
       if (kup(p, z)) { h.svacN++; ulozHned(p.server, p) } oknoSvaca(p)
     }))
-    tlac(g, 4, 0, vec('minecraft:paper', 'Tento týden ještě ' + zb + (zb === 1 ? ' kus' : zb > 1 ? ' kusy' : ' kusů'), zb ? 'green' : 'red', ['Jen na ochutnání. Pořádné jídlo', 'si uvař, za pestrou stravu', 'máš srdíčka navíc.']))
+    tlac(g, 4, 0, vec('minecraft:paper', 'Dnes ještě ' + zb + (zb === 1 ? ' kus' : zb > 1 ? ' kusy' : ' kusů'), zb ? 'green' : 'red', ['Jen na ochutnání. Pořádné jídlo', 'si uvař, za pestrou stravu', 'máš srdíčka navíc.']))
     penezenka(p, g, 0, 2); zavri(g, 8, 2, p)
   })
 }
 const oknoSemena = p => {
-  let v = tydenniVyber(SEMENA, 3, 83)
+  let v = denniVyber(SEMENA, 3, 83)
   otevri(p, Text.of('Semenářka'), 3, g => {
     ram(g, 3)
     v.forEach((z, i) => vitrina(p, g, 2 + i * 2, 1, z, [st('Kusů: ' + (z[3] || 1), 'gray')], () => { kup(p, z); oknoSemena(p) }))
-    tlac(g, 4, 0, vec('minecraft:wheat', 'Čerstvá semínka', 'green', ['Každý týden jiné druhy.']))
+    tlac(g, 4, 0, vec('minecraft:wheat', 'Čerstvá semínka', 'green', ['Každý den jiné druhy.']))
     penezenka(p, g, 0, 2); zavri(g, 8, 2, p)
   })
 }
@@ -1257,15 +1608,18 @@ const krojItem = (z, b) => {
   return ['weavers_cosmetics:' + id + '[minecraft:attribute_modifiers={modifiers:[{type:"minecraft:generic.armor",slot:"' + cast + '",id:"bombovo:nic",amount:0.0d,operation:"add_value"}],show_in_tooltip:false},minecraft:unbreakable={show_in_tooltip:false},minecraft:item_name=\'{"text":"' + jm + '"}\']', z[1], ['Jen na ozdobu, žádné brnění.'], 1, jm]
 }
 const oknoKrejci = (p, e, kat) => {
+  if (kat === 'doplnky') { oknoDoplnky(p); return }
   if (!KROJE[kat]) kat = 'hlavy'
   otevri(p, Text.of('Krejčí'), 6, g => {
     for (let x = 0; x < 9; x++) tlac(g, x, 0, vec('minecraft:brown_stained_glass_pane', ' '))
-    Object.keys(KROJE).forEach((k, i) => tlac(g, 1 + i * 2, 0, vec(KROJE[k][1], KROJE[k][0], k === kat ? 'green' : 'gray', [k === kat ? 'Tady právě jsi' : 'Klikni a ukážu ti to']), () => oknoKrejci(p, null, k)))
-    tlac(g, 7, 0, vec('minecraft:book', 'Jak to nosit přes brnění?', 'aqua', ['V inventáři je u tvé postavy malé tlačítko.', 'Otevře druhou sadu míst na oblečení.', 'Co dáš tam, to je vidět, a chrání tě', 'dál tvoje opravdové brnění.']))
+    zalozkyKrejci(p, g, kat)
+    tlac(g, 4, 5, vec('minecraft:book', 'Jak to nosit přes brnění?', 'aqua', ['V inventáři je u tvé postavy malé tlačítko.', 'Otevře druhou sadu míst na oblečení.', 'Co dáš tam, to je vidět, a chrání tě', 'dál tvoje opravdové brnění.']))
     KROJE[kat][2].forEach((z, i) => vitrina(p, g, i % 9, 1 + Math.floor(i / 9), krojItem(z, z[3] && z[3][0]).map((q, j) => j === 4 ? z[0] : q), z[3] ? [st('Barev: ' + z[3].length, 'aqua')] : null, () => { if (z[3]) oknoBarvy(p, z, kat); else { kup(p, krojItem(z)); oknoKrejci(p, null, kat) } }, z[3] ? 'Klikni a vyber barvu' : null))
     penezenka(p, g, 0, 5); zavri(g, 8, 5, p)
   })
 }
+const zalozkyKrejci = (p, g, kat) => Object.keys(KROJE).map(k => [k, KROJE[k][1], KROJE[k][0]]).concat([['doplnky', 'bombovo:nos_plys_z_hnedy', 'Doplňky a jméno']])
+  .forEach((k, i) => tlac(g, 1 + i * 2, 0, vec(k[1], k[2], k[0] === kat ? 'green' : 'gray', [k[0] === kat ? 'Tady právě jsi' : 'Klikni a ukážu ti to']), () => oknoKrejci(p, null, k[0])))
 const oknoBarvy = (p, z, kat) => otevri(p, Text.of('Vyber barvu'), 3, g => {
   ram(g, 3)
   z[3].forEach((b, i) => vitrina(p, g, (z[3].length > 7 ? 0 : 1) + i, 1, krojItem(z, b), null, () => { if (kup(p, krojItem(z, b))) oknoKrejci(p, null, kat); else oknoBarvy(p, z, kat) }))
@@ -1273,11 +1627,344 @@ const oknoBarvy = (p, z, kat) => otevri(p, Text.of('Vyber barvu'), 3, g => {
   penezenka(p, g, 0, 2); zavri(g, 8, 2, p)
 })
 
+// ---------- DOPLŇKY, JMÉNO, RYTINA ----------
+// Věci na nošení registruje startup_scripts/bombovo_doplnky.js. Nosí se ve vlastních místech obrazovky doplňků (mod Accessories).
+const CENA = { zada: 35, rameno: 50, aura: 60, barva: 40, hlaska: 25, rytina: 10, plysak: 40, poza: 15, podstavec: 20 }
+const ZAKL_ZADA = [['z_hnedy', 'Hnědý medvěd'], ['z_ledni', 'Lední medvěd'], ['z_panda', 'Panda'], ['z_ruzovy', 'Růžová medvědice']]
+const ZAKL_RAMENO = [['z_papousek', 'Papoušek'], ['z_kure', 'Kuřátko']]
+const AURY = [['srdce', 'Aura srdíček'], ['noty', 'Aura hudby'], ['vlocky', 'Aura zimy'], ['hvezdy', 'Aura hvězd']]
+const BARVY_JM = [['red', 'Červené'], ['gold', 'Oranžové'], ['yellow', 'Žluté'], ['green', 'Zelené'], ['dark_green', 'Tmavě zelené'], ['aqua', 'Tyrkysové'], ['blue', 'Modré'], ['light_purple', 'Růžové'], ['dark_purple', 'Fialové']]
+const BARVIVO = { red: 'red', gold: 'orange', yellow: 'yellow', green: 'lime', dark_green: 'green', aqua: 'light_blue', blue: 'blue', light_purple: 'pink', dark_purple: 'purple' }
+const HLASKA_KDY = {}
+const DELKA_TEXTU = 40
+const PlysHlava = () => Java.loadClass('net.syrupstudios.plushiefriends.util.PlushieNbtHelper')
+// Text od hráče: žádné formátovací znaky ani řádky, jen obyčejná věta.
+const cistyText = t => String(t).replace(/[\u0000-\u001f\u007f§]/g, '').replace(/\s+/g, ' ').trim()
+const jmenoHrace = (server, h) => Text.of(h.jmeno).color(h.barva || 'white')
+const potvrd = (p, titul, item, cena, popis, f, zpet) => otevri(p, Text.of(titul), 3, g => {
+  ram(g, 3); tlac(g, 4, 1, item)
+  tlac(g, 2, 1, vec('minecraft:lime_dye', 'Ano, koupit za ' + grosu(cena), 'green', popis), f)
+  tlac(g, 6, 1, vec('minecraft:arrow', 'Zpět', 'gray'), zpet)
+  penezenka(p, g, 0, 2); zavri(g, 8, 2, p)
+})
+const napis = (p, prikaz, co) => { p.closeMenu(); p.tell(st('✎ Klikni sem a napiš ' + co + ' (nejvýš ' + DELKA_TEXTU + ' znaků).', 'aqua').clickSuggestCommand('/' + prikaz + ' ')) }
+const veMeste = p => { if (nacti(p.server).mesto && jeOW(p.level) && vMeste(p.x, p.y, p.z)) return true; p.tell(Text.yellow('Tohle umí krejčí Evžen, přijď do města.')); return false }
+const zkontrolujText = (p, t) => {
+  t = cistyText(t)
+  if (!t) { p.tell(Text.red('Napiš nějaký text.')); return null }
+  if (t.length > DELKA_TEXTU) { p.tell(Text.red('Je to moc dlouhé: ' + t.length + ' znaků, vejde se ' + DELKA_TEXTU + '.')); return null }
+  return t
+}
+const hlaska = (p, t) => {
+  if (!veMeste(p) || (t = zkontrolujText(p, t)) === null) return
+  let h = zapisHrace(p)
+  potvrd(p, 'Hláška při připojení', vec('minecraft:goat_horn', '„' + t + '“', 'white', ['Takhle to uvidí všichni,', 'když se připojíš.']), CENA.hlaska, null, () => {
+    if (!zaplatil(p, CENA.hlaska)) return
+    h.hlaska = t; ulozHned(p.server, p); zvuk(p, 'minecraft:entity.villager.yes'); p.closeMenu(); p.tell(Text.green('Hotovo. Při dalším připojení: ').append(Text.white('„' + t + '“')))
+  }, () => oknoDoplnky(p))
+}
+const jeNase = s => { let c = String(s.get('minecraft:custom_data') || ''); return c.indexOf('bb_okno') >= 0 || c.indexOf('bb_strelnice') >= 0 }
+const RADEK_RYTINY = '✎ '
+const rytina = (p, t) => {
+  if (!veMeste(p) || (t = zkontrolujText(p, t)) === null) return
+  let s = p.mainHandItem.copy()
+  if (s.isEmpty() || s.count !== 1 || jeNase(s) || String(s.id) === 'bombovo:gros' || String(s.id) === 'bombovo:dukat') { p.tell(Text.red('Vezmi do ruky jednu věc, na kterou to mám vyrýt.')); return }
+  let lore = s.get('minecraft:lore'), radky = []
+  if (lore) lore.lines().forEach(r => radky.push(r))
+  if (radky.filter(r => r.getString().indexOf(RADEK_RYTINY) === 0).length >= 2) { p.tell(Text.red('Víc než dvě rytiny se na věc nevejdou.')); return }
+  radky.push(st(RADEK_RYTINY + t, 'gold').italic(true))
+  let nova = s.copy().withLore(radky)
+  potvrd(p, 'Rytina', nova.copy(), CENA.rytina, ['Rytina už nejde smazat.'], () => {
+    let ted_ = p.mainHandItem
+    if (ted_.count !== 1 || !Java.loadClass('net.minecraft.world.item.ItemStack').isSameItemSameComponents(ted_, s)) { p.closeMenu(); p.tell(Text.red('V ruce už máš něco jiného, zkus to znovu.')); return }
+    if (!zaplatil(p, CENA.rytina)) return
+    p.mainHandItem = nova; p.sendInventoryUpdate(); ulozHned(p.server, p); zvuk(p, 'minecraft:block.grindstone.use'); p.closeMenu(); p.tell(Text.green('Vyryto: ').append(Text.gold(t)))
+  }, () => oknoDoplnky(p))
+}
+// Plyšák s podobou hráče (mod Plushie Friends): skin si nese v sobě, takže zůstane i po změně skinu.
+const plysakHrace = p => {
+  let i = Item.of('plushie_friends:plushie').withCustomName(st('Plyšový/á ' + p.username, 'gold')), tag = NBT.compoundTag()
+  try { PlysHlava().writeOwnerToBlockEntityTag(tag, p.gameProfile) } catch (e) { tag.putString('PlushieOwner', String(p.username)) }
+  i.set('minecraft:custom_data', tag)
+  return i
+}
+// Vybírat jde ze základních kousků a ze všeho, co má hráč ve své sbírce.
+const oknoNosit = (p, druh, strana) => {
+  let h = zapisHrace(p), zada = druh === 'zada', pred = zada ? 'plys_' : 'figurka_', jm = zada ? JMENA_PLYS : JMENA_FIG, ma = (zada ? h.plys : h.fig) || {}
+  let v = (zada ? ZAKL_ZADA : ZAKL_RAMENO).concat(Object.keys(jm).filter(k => ma[k] || kolikMa(p, 'bombovo:' + pred + k) || zada && nacti(p.server).unik && D.unik[k] === String(p.username)).map(k => [k, jm[k]]))
+  let stran = Math.ceil(v.length / 27); strana = Math.max(0, Math.min(stran - 1, strana || 0))
+  otevri(p, Text.of(zada ? 'Medvěd na záda' : 'Figurka na rameno'), 5, g => {
+    ram(g, 5)
+    v.slice(strana * 27, strana * 27 + 27).forEach((q, i) => vitrina(p, g, i % 9, 1 + Math.floor(i / 9), ['bombovo:nos_' + pred + q[0], CENA[druh], [zada ? 'Ponese se ti na zádech.' : 'Sedne si ti na rameno.'], 1, q[1]], null, () => { koupitNosici(p, 'bombovo:nos_' + pred + q[0], CENA[druh], q[1]); oknoNosit(p, druh, strana) }))
+    tlac(g, 4, 0, vec('minecraft:book', 'Chceš jiného?', 'aqua', zada ? ['Každého medvěda, kterého získáš', 'do sbírky, ti ušiju i na záda.'] : ['Každou figurku ze své sbírky', 'můžeš mít i na rameni.']))
+    if (strana > 0) tlac(g, 2, 4, vec('minecraft:arrow', 'Předchozí', 'gray'), () => oknoNosit(p, druh, strana - 1))
+    if (strana < stran - 1) tlac(g, 6, 4, vec('minecraft:arrow', 'Další', 'gray'), () => oknoNosit(p, druh, strana + 1))
+    tlac(g, 4, 4, vec('minecraft:arrow', 'Zpět', 'gray'), () => oknoDoplnky(p))
+    penezenka(p, g, 0, 4); zavri(g, 8, 4, p)
+  })
+}
+// Koupené se rovnou nasadí, když je na to volné místo; jinak přijde do inventáře.
+const koupitNosici = (p, id, cena, jm) => {
+  if (!zaplatil(p, cena)) return
+  let i = Item.of(id), kam = null
+  try { kam = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability').get(p).attemptToEquipAccessory(i.copy()) } catch (e) { console.error('bombovo_mesto: nasazení: ' + e) }
+  let plno = !kam && p.inventory.getFreeSlot() < 0
+  if (!kam) p.give(i)
+  ulozHned(p.server, p); zvuk(p, 'minecraft:entity.villager.yes')
+  p.tell(Text.green('Koupeno: ').append(Text.white(jm)).append(Text.gray(kam ? '. Už to máš na sobě.' : '. ' + (plno ? 'Inventář máš plný, leží u tebe na zemi.' : 'Máš to v inventáři, nasadíš pravým klikem.'))))
+}
+const sundatDoplnky = p => {
+  let n = 0, volno = 0; for (let i = 0; i < 36; i++) if (p.inventory.getStackInSlot(i).isEmpty()) volno++
+  try {
+    let mista = Java.loadClass('io.wispforest.accessories.api.AccessoriesCapability').get(p).getContainers()
+    ;['bombovo_zada', 'bombovo_rameno', 'bombovo_aura'].forEach(k => { let m = mista.get(k); if (!m) return; let a = m.getAccessories(), i = a.getItem(0); if (i.isEmpty()) return; let kus = i.copy(); a.setItem(0, Item.of('minecraft:air')); p.give(kus); n++ })
+  } catch (e) { console.error('bombovo_mesto: sundání: ' + e) }
+  p.tell(Text.gray(n > volno ? 'Hotovo. Co se nevešlo do inventáře, leží u tebe.' : n ? 'Máš je v inventáři.' : 'Žádné doplňky ode mě na sobě nemáš.'))
+}
+const oknoAury = p => otevri(p, Text.of('Aury'), 3, g => {
+  ram(g, 3)
+  AURY.forEach((a, i) => vitrina(p, g, 1 + i * 2, 1, ['bombovo:aura_' + a[0], CENA.aura, ['Vidí ji všichni okolo.', 'Kdykoliv ji můžeš sundat.'], 1, a[1]], null, () => { koupitNosici(p, 'bombovo:aura_' + a[0], CENA.aura, a[1]); oknoAury(p) }))
+  tlac(g, 4, 2, vec('minecraft:arrow', 'Zpět', 'gray'), () => oknoDoplnky(p)); penezenka(p, g, 0, 2); zavri(g, 8, 2, p)
+})
+const oknoBarvaJmena = p => {
+  let h = zapisHrace(p); if (!h.barvy) h.barvy = {}
+  otevri(p, Text.of('Barva jména'), 3, g => {
+    ram(g, 3)
+    BARVY_JM.forEach((b, i) => {
+      let mam = h.barvy[b[0]], on = h.barva === b[0]
+      tlac(g, i, 1, vec('minecraft:' + BARVIVO[b[0]] + '_dye', b[1] + ' jméno', b[0], [st('Takhle: ', 'gray').append(st(p.username, b[0])), st(on ? 'Tuhle barvu teď máš' : mam ? 'Už ji máš koupenou' : 'Cena: ' + grosu(CENA.barva), on || mam ? 'aqua' : 'yellow'), st(on ? 'Klikni a jméno bude zase bílé' : mam ? 'Klikni a zapni ji' : 'Klikni a kup', 'green')]), () => {
+        if (!on && !mam && !zaplatil(p, CENA.barva)) { oknoBarvaJmena(p); return }
+        let stara = h.barva; h.barvy[b[0]] = 1; if (on) delete h.barva; else h.barva = b[0]
+        if (!nosTitul(p, h)) { if (stara) h.barva = stara; else delete h.barva } else zvuk(p, 'minecraft:entity.experience_orb.pickup')
+        ulozHned(p.server, p); oknoBarvaJmena(p)
+      })
+    })
+    tlac(g, 4, 0, vec('minecraft:name_tag', 'Uvidí ji všichni', 'gold', ['V chatu, v seznamu hráčů', 'i nad hlavou.', 'Koupené barvy ti zůstanou.']))
+    tlac(g, 4, 2, vec('minecraft:arrow', 'Zpět', 'gray'), () => oknoDoplnky(p)); penezenka(p, g, 0, 2); zavri(g, 8, 2, p)
+  })
+}
+const oknoDoplnky = p => {
+  let h = zapisHrace(p)
+  otevri(p, Text.of('Krejčí'), 6, g => {
+    for (let x = 0; x < 9; x++) tlac(g, x, 0, vec('minecraft:brown_stained_glass_pane', ' '))
+    zalozkyKrejci(p, g, 'doplnky')
+    let c = n => st('Cena: ' + grosu(n), 'yellow'), k = t => st(t, 'green')
+    tlac(g, 1, 2, vec('bombovo:nos_plys_z_panda', 'Medvěd na záda', 'gold', ['Plyšák, který jezdí s tebou.', c(CENA.zada), k('Klikni a vyber si')]), () => oknoNosit(p, 'zada'))
+    tlac(g, 3, 2, vec('bombovo:nos_figurka_z_papousek', 'Figurka na rameno', 'gold', ['Sedí ti na pravém rameni.', c(CENA.rameno), k('Klikni a vyber si')]), () => oknoNosit(p, 'rameno'))
+    tlac(g, 5, 2, vec('bombovo:aura_hvezdy', 'Aura', 'gold', ['Srdíčka, noty, vločky nebo hvězdy', 'se vznášejí kolem tebe.', c(CENA.aura), k('Klikni a vyber si')]), () => oknoAury(p))
+    tlac(g, 7, 2, plysakHrace(p).withCustomName(st('Tvůj plyšák', 'gold')).withLore([st('Plyšák s tvojí podobou.', 'gray'), st('Dá se postavit nebo darovat.', 'gray'), c(CENA.plysak), k('Klikni a kup')]), () => { if (zaplatil(p, CENA.plysak)) { p.give(plysakHrace(p)); ulozHned(p.server, p); zvuk(p, 'minecraft:entity.villager.yes'); p.tell(Text.green('Koupeno: tvůj plyšák')) } oknoDoplnky(p) })
+    tlac(g, 2, 4, vec('minecraft:pink_dye', 'Barevné jméno', 'gold', ['V chatu, v seznamu hráčů', 'i nad hlavou.', c(CENA.barva), k('Klikni a vyber si')]), () => oknoBarvaJmena(p))
+    tlac(g, 4, 4, vec('minecraft:goat_horn', 'Hláška při připojení', 'gold', (h.hlaska ? [st('Teď: „' + h.hlaska + '“', 'white')] : ['Vlastní věta, kterou všichni', 'uvidí, když se připojíš.']).concat([c(CENA.hlaska), k('Klikni a napiš ji')])), () => napis(p, 'hlaska', 'svoji hlášku'))
+    tlac(g, 6, 4, vec('minecraft:feather', 'Rytina', 'gold', ['Vlastní text na tvoji věc.', 'Vezmi ji předtím do ruky.', c(CENA.rytina), k('Klikni a napiš text')]), () => napis(p, 'rytina', 'text rytiny'))
+    tlac(g, 4, 5, vec('minecraft:shears', 'Sundat doplňky', 'aqua', ['Medvěda, figurku i auru ti vrátím', 'do inventáře. Jinde je sundáš', 'v inventáři přes tlačítko doplňků.', st('Klikni a sundám je', 'green')]), () => { sundatDoplnky(p); oknoDoplnky(p) })
+    penezenka(p, g, 0, 5); zavri(g, 8, 5, p)
+  })
+}
+
+// ---------- SOCHY NA NÁMĚSTÍ ----------
+// Čtyři podstavce na rozích náměstí. První socha je zdarma, mění se za groše. Stav: D.sochy[i] = { u, jm, slim, poza, pod, pozy, pody }.
+const SOCHY_KDE = /*SO*/[[12, 12, 180], [-12, 12, 180], [12, -12, 0], [-12, -12, 0]]/*KONEC*/
+const ruce = (r, l) => 'HandItems:[' + (r ? '{id:"' + r + '",count:1}' : '{}') + ',' + (l ? '{id:"' + l + '",count:1}' : '{}') + '],HandDropChances:[0f,0f]'
+const POZY = {
+  straz: ['Stráž', 'minecraft:shield', '', 'minecraft:iron_sword'], mava: ['Zdraví město', 'minecraft:bell', 'RightArm:[-2.7f,0f,0.35f]'], mec: ['Meč k nebi', 'minecraft:golden_sword', 'RightArm:[-2.75f,0f,0.1f]', 'minecraft:golden_sword'],
+  vitez: ['Vítěz', 'minecraft:firework_rocket', 'RightArm:[-2.8f,0f,0.45f],LeftArm:[-2.8f,0f,-0.45f]'], objeti: ['Otevřená náruč', 'minecraft:poppy', 'RightArm:[-0.6f,0f,1f],LeftArm:[-0.6f,0f,-1f]'],
+  luk: ['Lukostřelec', 'minecraft:bow', 'RightArm:[-1.57f,-0.15f,0f],LeftArm:[-1.45f,0.6f,0f],Head:[0f,-0.1f,0f]', 'minecraft:bow'], pochoden: ['Nosič světla', 'minecraft:torch', 'RightArm:[-1.9f,-0.2f,0f]', 'minecraft:torch'],
+  tanec: ['Tanečník', 'minecraft:jukebox', 'RightArm:[-2.6f,0f,0.5f],LeftArm:[-0.4f,0f,-1.2f],RightLeg:[-0.5f,0f,0.2f],Head:[0f,0.3f,0.15f]'], hornik: ['Horník', 'minecraft:diamond_pickaxe', 'RightArm:[-2.2f,-0.4f,0f],LeftArm:[-1.9f,0.5f,0f]', 'minecraft:diamond_pickaxe']
+}
+const PODSTAVCE = {
+  kamen: ['Kamenný', 'minecraft:stone_bricks', 'minecraft:stone_brick_slab', 'minecraft:chiseled_stone_bricks'], mech: ['Mechový', 'minecraft:mossy_stone_bricks', 'minecraft:mossy_stone_brick_slab', 'minecraft:mossy_cobblestone'],
+  mramor: ['Mramorový', 'minecraft:quartz_bricks', 'minecraft:quartz_slab', 'minecraft:chiseled_quartz_block'], bridlice: ['Břidlicový', 'minecraft:deepslate_bricks', 'minecraft:deepslate_brick_slab', 'minecraft:chiseled_deepslate'],
+  more: ['Mořský', 'minecraft:prismarine_bricks', 'minecraft:prismarine_brick_slab', 'minecraft:sea_lantern'], temny: ['Temný', 'minecraft:polished_blackstone_bricks', 'minecraft:polished_blackstone_brick_slab', 'minecraft:gilded_blackstone'],
+  med: ['Měděný', 'minecraft:waxed_cut_copper', 'minecraft:waxed_cut_copper_slab', 'minecraft:waxed_chiseled_copper'], zlato: ['Zlatý', 'minecraft:gold_block', 'minecraft:smooth_quartz_slab', 'minecraft:gold_block']
+}
+const vMistoBloku = (x, y, z) => (D.mesto[0] + x) + ' ' + (D.mesto[1] + y - 1) + ' ' + (D.mesto[2] + z)
+const vOW = (server, c) => server.runCommandSilent('execute in minecraft:overworld run ' + c)
+const podstavec = (server, i) => {
+  let k = SOCHY_KDE[i], q = D.sochy && D.sochy[i], b = PODSTAVCE[q && q.pod || 'kamen'], x = k[0], z = k[1]
+  vOW(server, 'fill ' + vMistoBloku(x - 1, 1, z - 1) + ' ' + vMistoBloku(x + 1, 1, z + 1) + ' ' + b[2])
+  vOW(server, 'setblock ' + vMistoBloku(x, 1, z) + ' ' + b[1]); vOW(server, 'setblock ' + vMistoBloku(x, 2, z) + ' ' + b[3])
+}
+const socha = (server, i) => {
+  let k = SOCHY_KDE[i], q = D.sochy && D.sochy[i], m = D.mesto, na = y => (m[0] + k[0] + 0.5) + ' ' + (m[1] + y - 1) + ' ' + (m[2] + k[1] + 0.5)
+  vOW(server, 'kill @e[tag=bb_socha' + i + ']')
+  let tg = 'Tags:["bb_npc2","bb_socha' + i + '","bb_socha_' + i + '","bb_menu_socha"]'
+  vOW(server, 'summon minecraft:interaction ' + na(1) + ' {width:1.7f,height:2.05f,response:1b,' + tg + '}')
+  if (!q) {
+    vOW(server, 'summon minecraft:text_display ' + na(3.5) + ' {' + tg + ',billboard:"center",alignment:"center",background:1610612736,view_range:0.5f,text:' + js([{ text: 'Volný podstavec\n', color: 'gold', bold: true }, { text: 'Klikni a bude tu tvoje socha', color: 'white' }]) + ',transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[0.7f,0.7f,0.7f]}}')
+    return
+  }
+  let P = POZY[q.poza] || POZY.straz, uu = q.u.replace(/-/g, ''), c = [0, 8, 16, 24].map(o => parseInt(uu.substr(o, 8), 16) | 0)
+  vOW(server, 'summon easy_npc:humanoid' + (q.slim ? '_slim' : '') + ' ' + na(3) + ' {' + tg.replace(']', ',"bb_npc"]') + ',NoAI:1b,Silent:1b,Invulnerable:1b,NoGravity:1b,PersistenceRequired:1b,EasyNPCVersion:3,Rotation:[' + k[2] + 'f,0f],CustomName:' + js({ text: q.jm, color: 'gold' }) + ',VariantType:"' + (q.slim ? 'ALEX' : 'STEVE') + '",SkinData:{Type:"PLAYER_SKIN",Name:"' + q.jm + '",UUID:[I;' + c.join(',') + ']},attributes:[{id:"minecraft:generic.scale",base:1.35d}],' + ruce(P[3]) + (P[2] ? ',ModelData:{Pose:"CUSTOM",Rotation:{' + P[2] + '}}' : '') + '}')
+}
+const tenkeRuce = p => { try { let v = false; p.gameProfile.getProperties().get('textures').forEach(t => { if (String(new (Java.loadClass('java.lang.String'))(Java.loadClass('java.util.Base64').getDecoder().decode(t.value()))).indexOf('"slim"') > 0) v = true }); return v } catch (e) { return false } }
+const oknoSocha = (p, e) => {
+  let i = -1; for (let n = 0; n < 4; n++) if (e.getTags().contains('bb_socha_' + n)) i = n
+  if (i < 0) return
+  oknoSochaN(p, i)
+}
+const oknoSochaN = (p, i) => {
+  let d = nacti(p.server), u = String(p.uuid); if (!d.sochy) d.sochy = {}
+  let q = d.sochy[i], moje = Object.keys(d.sochy).filter(n => d.sochy[n].u === u)[0]
+  if (!q) {
+    if (moje !== undefined) { p.tell(Text.yellow('Svoji sochu už na náměstí máš.')); return }
+    otevri(p, Text.of('Volný podstavec'), 3, g => {
+      ram(g, 3)
+      tlac(g, 4, 1, vec('minecraft:player_head', 'Postavit tu moji sochu', 'gold', ['Zdarma, každý má jednu.', 'Pózu a podstavec si pak', 'můžeš vyměnit.', st('Klikni a postav ji', 'green')]), () => {
+        p.closeMenu(); if (d.sochy[i] || Object.keys(d.sochy).some(n => d.sochy[n].u === u)) return
+        d.sochy[i] = { u: u, jm: String(p.username), slim: tenkeRuce(p), poza: 'straz', pod: 'kamen', pozy: { straz: 1 }, pody: { kamen: 1 } }
+        podstavec(p.server, i); socha(p.server, i); ulozHned(p.server, p)
+        p.server.tell(zlata('Na náměstí přibyla socha: ').append(Text.white(p.username))); slavit(p.server)
+      })
+      zavri(g, 8, 2, p)
+    })
+    return
+  }
+  if (q.u !== u) { p.tell(st('Socha hráče ', 'gray').append(st(q.jm, 'gold')).append(st('. ' + (moje === undefined ? 'Volný podstavec poznáš podle nápisu.' : 'Upravovat můžeš jen svoji.'), 'gray'))); return }
+  otevri(p, Text.of('Tvoje socha'), 5, g => {
+    ram(g, 5)
+    let nab = (o, druh, mam, cena, y, ik) => Object.keys(o).forEach((k, n) => {
+      let on = q[druh] === k, koup = q[mam][k]
+      tlac(g, n % 9, y, vec(ik(o[k]), o[k][0], on ? 'green' : 'gold', [st(on ? 'Takhle teď vypadá' : koup ? 'Už to máš koupené' : 'Cena: ' + grosu(cena), on || koup ? 'aqua' : 'yellow')].concat(on ? [] : [st(koup ? 'Klikni a změň' : 'Klikni a kup', 'green')])), () => {
+        if (on || (!koup && !zaplatil(p, cena))) { oknoSochaN(p, i); return }
+        q[mam][k] = 1; q[druh] = k; q.jm = String(p.username); q.slim = tenkeRuce(p)
+        if (druh === 'pod') podstavec(p.server, i); else socha(p.server, i)
+        ulozHned(p.server, p); zvuk(p, 'minecraft:block.anvil.use'); oknoSochaN(p, i)
+      })
+    })
+    tlac(g, 4, 0, vec('minecraft:armor_stand', 'Póza', 'gold', ['Koupené ti zůstanou.']))
+    nab(POZY, 'poza', 'pozy', CENA.poza, 1, z => z[1])
+    tlac(g, 4, 2, vec('minecraft:stone_bricks', 'Podstavec', 'gold', ['Koupené ti zůstanou.']))
+    nab(PODSTAVCE, 'pod', 'pody', CENA.podstavec, 3, z => z[1])
+    tlac(g, 2, 4, vec('minecraft:painting', 'Obnovit podobu', 'aqua', ['Změnil/a sis skin?', 'Klikni a socha se přestaví.']), () => { q.slim = tenkeRuce(p); q.jm = String(p.username); socha(p.server, i); ulozHned(p.server, p); oknoSochaN(p, i) })
+    penezenka(p, g, 0, 4); zavri(g, 8, 4, p)
+  })
+}
+
+// ---------- STŘELNICE ----------
+// Hraje se minutu, klidně víc lidí naráz. Terč (minecraft:target) po zásahu sám ukáže, jak blízko středu to bylo; ten se pak přesune.
+const STR = /*STR*/{ "kde": [17, 1, 92], "box": [13, 89, 39, 96], "stena": [38, 1, 90, 5, 94], "kuly": [[25, 91], [25, 93], [30, 90], [30, 92], [30, 94]], "kolej": [35, 3, 90, 94] }/*KONEC*/
+let S = null
+const HRA_MS = 60000
+const vratLuk = p => { let n = 0; for (let i = 0; i < p.inventory.getContainerSize(); i++) { let q = p.inventory.getItem(i); if (!q.isEmpty() && String(q.get('minecraft:custom_data') || '').indexOf('bb_strelnice') >= 0) { p.inventory.setItem(i, Item.of('minecraft:air')); n++ } } if (n) p.sendInventoryUpdate(); return n }
+const naStrelnici = p => { let m = D.mesto; return jeOW(p.level) && p.x >= m[0] + 12 && p.x < m[0] + 20.5 && p.z >= m[2] + 88 && p.z < m[2] + 102.5 && Math.abs(p.y - m[1]) < 5 }
+const terc = (server, c, on) => vOW(server, 'setblock ' + vMistoBloku(c.x, c.y, c.z) + ' ' + (on ? 'minecraft:target' : c.zpet))
+const volnyTerc = () => {
+  let v = []
+  for (let y = STR.stena[1]; y <= STR.stena[3]; y++) for (let z = STR.stena[2]; z <= STR.stena[4]; z++) v.push({ x: STR.stena[0], y: y, z: z, b: 2, zpet: 'minecraft:hay_block[axis=x]' })
+  STR.kuly.forEach(k => v.push({ x: k[0], y: 2, z: k[1], b: 1, zpet: 'minecraft:air' }))
+  v = v.filter(q => !S.terce.some(t => t.x === q.x && t.y === q.y && t.z === q.z))
+  if (Math.random() < 0.45) { let blizko = v.filter(q => q.b === 1); if (blizko.length) v = blizko }
+  let t = v[Math.floor(Math.random() * v.length)]; t.do = ted() + 7000; return t
+}
+const pridejTerc = server => { let t = volnyTerc(); S.terce.push(t); terc(server, t, true) }
+const uklidStrelnici = server => {
+  let k = STR.stena, r = STR.kolej
+  vOW(server, 'fill ' + vMistoBloku(k[0], k[1], k[2]) + ' ' + vMistoBloku(k[0], k[3], k[4]) + ' minecraft:hay_block[axis=x] replace minecraft:target')
+  STR.kuly.forEach(q => vOW(server, 'fill ' + vMistoBloku(q[0], 2, q[1]) + ' ' + vMistoBloku(q[0], 2, q[1]) + ' minecraft:air replace minecraft:target'))
+  vOW(server, 'fill ' + vMistoBloku(r[0], r[1], r[2]) + ' ' + vMistoBloku(r[0], r[1], r[3]) + ' minecraft:air replace minecraft:target')
+  vOW(server, 'execute positioned ' + vMistoBloku(12, 0, 88) + ' run kill @e[type=minecraft:arrow,dx=28,dy=9,dz=9]')
+}
+const strRekord = d => { let t = cisloDne(); if (d.strDen !== t) { d.strDen = t; d.strR = {} } return d.strR }
+const strelbaPrihlas = p => {
+  let d = nacti(p.server), u = String(p.uuid)
+  p.closeMenu()
+  if (!d.mesto || !naStrelnici(p)) { p.tell(Text.yellow('Stoupni si ke střelnici.')); return }
+  if (p.isCreative() || p.isSpectator()) { p.tell(Text.yellow('Střílí se jen v survivalu.')); return }
+  if (A && A.hraci[u]) { p.tell(Text.yellow('Jsi přihlášený/á v aréně.')); return }
+  if (S && (S.stav !== 'cekani' || S.hraci[u])) { p.tell(Text.gray(S.hraci[u] ? 'Už jsi přihlášený/á.' : 'Zrovna se střílí, za chvilku bude volno.')); return }
+  let volno = 0; for (let i = 0; i < 36; i++) if (p.inventory.getStackInSlot(i).isEmpty()) volno++
+  if (volno < 2) { p.tell(Text.red('Udělej si v inventáři dvě volná místa na luk a šípy.')); return }
+  if (!S) { S = { stav: 'cekani', do: ted() + 6000, hraci: {}, terce: [] }; uklidStrelnici(p.server); p.server.tell(zlata('🏹 ' + p.username + ' jde na střelnici. ').append(Text.gray('Kdo je u ní, může se do pár vteřin přidat.'))) }
+  S.hraci[u] = { jm: String(p.username), body: 0, zas: 0, serie: 0 }
+  p.give(Item.of('minecraft:bow[minecraft:custom_data={bb_strelnice:1b},minecraft:unbreakable={show_in_tooltip:false},minecraft:enchantments={levels:{"minecraft:infinity":1},show_in_tooltip:false},minecraft:enchantment_glint_override=false,minecraft:item_name=\'{"text":"Půjčený luk"}\']'))
+  p.give(Item.of('minecraft:arrow[minecraft:custom_data={bb_strelnice:1b},minecraft:item_name=\'{"text":"Půjčený šíp"}\']'))
+  p.tell(Text.gray('Luk je v inventáři. Blíž ke středu je víc bodů, dál a na pohyblivý terč dvojnásob.'))
+}
+const strelciZde = server => { let v = []; server.players.forEach(p => { if (S.hraci[String(p.uuid)]) v.push(p) }); return v }
+const zasah = (server, t, sila) => {
+  // Komu to patří: šíp zabodnutý u terče, vystřelený z půjčeného luku.
+  let m = D.mesto, sip = null, nej = 4, l = server.getLevel('minecraft:overworld')
+  l.getEntitiesWithin(AABB.of(m[0] + t.x - 1.2, m[1] + t.y - 2.2, m[2] + t.z - 1.2, m[0] + t.x + 2.2, m[1] + t.y + 1.2, m[2] + t.z + 2.2)).forEach(e => {
+    if (String(e.type) !== 'minecraft:arrow' || !e.owner) return
+    let q = (e.x - m[0] - t.x - 0.5) * (e.x - m[0] - t.x - 0.5) + (e.y - m[1] - t.y + 0.5) * (e.y - m[1] - t.y + 0.5) + (e.z - m[2] - t.z - 0.5) * (e.z - m[2] - t.z - 0.5)
+    if (q < nej) { nej = q; sip = e }
+  })
+  if (!sip) return
+  let o = sip.owner, h = o && S.hraci[String(o.uuid)], zbran = sip.getWeaponItem()
+  sip.discard()
+  if (!h || !zbran || String(zbran.get('minecraft:custom_data') || '').indexOf('bb_strelnice') < 0) return
+  let b = (sila >= 14 ? 5 : sila >= 9 ? 3 : 1) * t.b
+  h.serie++; if (h.serie % 5 === 0) b += 5
+  h.body += b; h.zas++
+  o.setStatusMessage(st((sila >= 14 ? 'Střed! ' : 'Zásah ') + '+' + b, sila >= 14 ? 'gold' : 'green').append(st(h.serie % 5 === 0 ? '  (pátý zásah)' : '', 'aqua')).append(st('   celkem ' + h.body, 'white')))
+  server.runCommandSilent('execute as ' + o.username + ' at @s run playsound ' + (sila >= 14 ? 'minecraft:block.note_block.bell' : 'minecraft:entity.arrow.hit_player') + ' master @s ~ ~ ~ 0.8 ' + (sila >= 14 ? '1.6' : '1'))
+}
+const strelniceTik = server => {
+  let zb = Math.ceil((S.do - ted()) / 1000)
+  if (server.tickCount % 20 === 0) strelciZde(server).forEach(p => { if (!p.isAlive() || !naStrelnici(p) || A && A.hraci[String(p.uuid)]) { delete S.hraci[String(p.uuid)]; vratLuk(p); p.tell(Text.gray('Odešel/odešla jsi ze střelnice.')) } })
+  let strelci = strelciZde(server)
+  if (!strelci.length) { uklidStrelnici(server); S = null; return }
+  if (S.stav === 'cekani') {
+    if (server.tickCount % 20 === 0) strelci.forEach(p => p.setStatusMessage(st('Začíná za ' + zb + ' s', 'yellow')))
+    if (S.do > ted()) return
+    S.stav = 'hra'; S.do = ted() + HRA_MS; for (let i = 0; i < 3 + Math.min(2, strelci.length - 1); i++) pridejTerc(server)
+    S.jede = { x: STR.kolej[0], y: STR.kolej[1], z: STR.kolej[2], b: 2, zpet: 'minecraft:air', smer: 1 }; terc(server, S.jede, true)
+    strelci.forEach(p => { p.tell(Text.green('Teď!')); zvuk(p, 'minecraft:block.note_block.pling') }); return
+  }
+  let l = server.getLevel('minecraft:overworld'), m = D.mesto
+  let sila = t => { let b = l.getBlock(m[0] + t.x, m[1] + t.y - 1, m[2] + t.z); return String(b.id) === 'minecraft:target' ? Number(b.properties.power || b.properties.get && b.properties.get('power') || 0) : -1 }
+  S.terce.slice().forEach(t => {
+    let q = sila(t)
+    if (q > 0) zasah(server, t, q); else if (q === 0 && ted() < t.do) return
+    terc(server, t, false); S.terce.splice(S.terce.indexOf(t), 1); pridejTerc(server)
+  })
+  let j = S.jede, qj = sila(j)
+  if (qj > 0) { zasah(server, j, qj); terc(server, j, false); j.z = j.smer > 0 ? STR.kolej[2] : STR.kolej[3]; terc(server, j, true) }
+  else if (server.tickCount % 12 === 0) { terc(server, j, false); if (j.z + j.smer > STR.kolej[3] || j.z + j.smer < STR.kolej[2]) j.smer = -j.smer; j.z += j.smer; terc(server, j, true) }
+  if (zb <= 5 && zb > 0 && server.tickCount % 20 === 0) strelci.forEach(p => zvuk(p, 'minecraft:block.note_block.hat'))
+  if (S.do > ted()) return
+  let d = nacti(server), R = strRekord(d), por = strelci.map(p => [S.hraci[String(p.uuid)], p]).sort((a, b) => b[0].body - a[0].body)
+  let nejDnes = Object.keys(R).reduce((a, k) => Math.max(a, R[k].b), 0)
+  por.forEach(q => {
+    let h = q[0], p = q[1], u = String(p.uuid); vratLuk(p)
+    p.tell(zlata('🏹 Konec! ').append(Text.white(h.body + ' bodů, zásahů ' + h.zas + '.')))
+    if (h.body && (!R[u] || h.body > R[u].b)) R[u] = { jm: h.jm, b: h.body }
+    if (h.body && (!d.strMax || h.body > d.strMax.b)) { d.strMax = { jm: h.jm, b: h.body }; server.tell(zlata('✦ ' + h.jm + ' má nový rekord střelnice: ' + h.body + ' bodů!')) }
+    else if (h.body > nejDnes) server.tell(zlata('🏹 ' + h.jm + ' vede dnešní střelnici: ' + h.body + ' bodů.'))
+  })
+  if (por.length > 1) por.forEach(q => q[1].tell(Text.gray(por.map((x, i) => (i + 1) + '. ' + x[0].jm + ' ' + x[0].body).join('   '))))
+  uklidStrelnici(server); S = null; ulozHned(server); strTabule(server)
+}
+const strTabule = server => {
+  let d = nacti(server), R = strRekord(d), t = [{ text: 'STŘELNICE\n', color: 'gold', bold: true }], v = Object.keys(R).map(k => R[k]).sort((a, b) => b.b - a.b).slice(0, 4)
+  v.forEach((q, i) => t.push({ text: (i + 1) + '. ' + q.jm + '  ' + q.b + '\n', color: 'white' })); if (!v.length) t.push({ text: 'Dnes zatím nikdo\n', color: 'gray' })
+  t.push({ text: d.strMax ? 'Rekord: ' + d.strMax.jm + '  ' + d.strMax.b : 'Rekord čeká na tebe', color: 'aqua' })
+  vOW(server, 'data modify entity @e[tag=bb_str_tab,limit=1] text set value ' + js(t))
+}
+const oknoStrelnice = p => {
+  let d = nacti(p.server), R = strRekord(d), v = Object.keys(R).map(k => R[k]).sort((a, b) => b.b - a.b).slice(0, 4)
+  otevri(p, Text.of('Střelnice'), 3, g => {
+    ram(g, 3)
+    tlac(g, 4, 1, vec('minecraft:bow', S && S.stav === 'cekani' ? 'Přidat se' : 'Začít střílet', 'gold', ['Minuta, zdarma. Luk ti půjčím.', 'Můžete střílet i společně.', st('Klikni a jdeme na to', 'green')]), () => strelbaPrihlas(p))
+    tlac(g, 2, 1, vec('minecraft:target', 'Jak se počítá', 'aqua', ['Okraj 1, blíž středu 3, střed 5.', 'Zadní stěna a jezdící terč', 'dávají dvojnásob.', 'Každý pátý zásah: +5.', 'Terč po 7 vteřinách zmizí.']))
+    tlac(g, 6, 1, vec('minecraft:writable_book', 'Dnešní pořadí', 'aqua', (v.length ? v.map((q, i) => st((i + 1) + '. ' + q.jm + ': ' + q.b, 'white')) : ['Dnes zatím nikdo']).concat([st(d.strMax ? 'Rekord: ' + d.strMax.jm + ', ' + d.strMax.b : 'Rekord čeká na tebe', 'gold')])))
+    zavri(g, 8, 2, p)
+  })
+}
+ItemEvents.dropped(event => {
+  if (!jeNase(event.item)) return
+  let p = event.player, kus = event.item.copy(), u = p ? String(p.uuid) : ''
+  if (p && S && S.hraci[u]) p.server.scheduleInTicks(1, () => { if (zivy() && S && S.hraci[u] && p.isAlive()) p.give(kus) })
+  if (event.itemEntity) event.itemEntity.discard()
+  event.cancel()   // cancel ukončí celou funkci, proto až nakonec
+})
+
 // ---------- SBÍRKA NÁLEZŮ A PLYŠÁCI ----------
 // Nálezy (bombovo:nalez_*) padají v truhlách podle dimenze, viz data/bombovo/loot_modifiers. Sběratelka z nich dělá figurky, nikdy ne dvakrát stejnou.
 const SADY = /*SADY*/[["ruiny", "Ruiny", "minecraft:mossy_cobblestone", ["kostlivec", "duch", "mumie", "obr", "rytir"]], ["nether", "Nether", "minecraft:netherrack", ["ohnivec", "snek", "pes", "netopyr", "demon"]], ["end", "End", "minecraft:end_stone", ["kocour", "brouk", "dracek", "oko", "meduza"]], ["twilight", "Twilight Forest", "twilightforest:firefly_jar", ["jelen", "sova", "muchomur", "skritek", "jezek"]], ["aether", "Aether", "aether:cold_aercloud", ["beranek", "velryba", "gryf", "zajic", "slunicko"]], ["vesmir", "Vesmír", "ad_astra:moon_stone", ["ufon", "raketka", "robot", "kosmonaut", "cerv"]]]   // [klíč, název, ikona, figurky]
 const JMENA_FIG = {"kostlivec": "Kostlivec", "duch": "Zámecký duch", "mumie": "Mumie", "obr": "Kamenný obr", "rytir": "Zapomenutý rytíř", "ohnivec": "Ohnivec", "snek": "Lávový šnek", "pes": "Pekelný pes", "netopyr": "Popelavý netopýr", "demon": "Rohatý strážce", "kocour": "Stínový kocour", "brouk": "Krystalový brouk", "dracek": "Dráček prázdnoty", "oko": "Bdělé oko", "meduza": "Hvězdná medúza", "jelen": "Bludný jelen", "sova": "Noční sova", "muchomur": "Pan Muchomůrka", "skritek": "Lesní skřítek", "jezek": "Ježek s jablkem", "beranek": "Nebeský beránek", "velryba": "Oblačná velryba", "gryf": "Zlatý gryf", "zajic": "Okřídlený zajíc", "slunicko": "Ranní sluníčko", "ufon": "Zvědavý mimozemšťan", "raketka": "Raketka", "robot": "Zapomenutý robot", "kosmonaut": "Malý kosmonaut", "cerv": "Měsíční červ"}
 const JMENA_PLYS = {"drak": "Dračí medvěd", "wither": "Medvěd temnoty", "warden": "Medvěd, co všechno slyší", "naga": "Hadí medvěd", "lich": "Medvěd čaroděj", "minoshroom": "Houbový medvěd", "hydra": "Trojhlavý medvěd", "rytiri": "Medvěd fantom", "urghast": "Uplakaný medvěd", "alfayeti": "Medvěd z ledovce", "kralovna": "Ledová medvědice", "slider": "Kamenný medvěd", "valkyra": "Medvědí valkýra", "slunce": "Sluneční medvěd", "boure": "Bouřkový medvěd", "strazce": "Hlubinný medvěd", "jezdec": "Dýňový medvěd", "luxtructo": "Lávový medvěd", "kat": "Medvěd kat", "forsaken": "Netopýří medvěd", "anu": "Faraonův medvěd", "cerv": "Medvěd z prázdnoty", "golem": "Medvěd golem", "krab": "Krabí medvěd", "yeti": "Zimní medvěd", "fenix": "Medvěd fénix", "s_ruiny": "Medvěd archeolog", "s_nether": "Pekelný medvěd", "s_end": "Hvězdný mág", "s_twilight": "Medvěd lesní duch", "s_aether": "Andělský medvěd", "s_vesmir": "Medvěd kosmonaut", "zlaty": "Zlatý medvěd", "u_diamant": "Diamantový medvěd", "u_duha": "Duhový medvěd", "u_kral": "Medvědí král", "u_duch": "Medvěd duch", "u_neon": "Neonový medvěd", "u_mramor": "Mramorový medvěd", "u_rytir": "Černý rytíř", "u_kostka": "Medvěd šašek", "b_krupier": "Medvěd krupiér", "b_pirat": "Medvěd pirát", "b_punk": "Medvěd pankáč"}
+BOSS_DNE.forEach(b => { JMENA_PLYS['a_' + b.k] = b.plys })
 const CENA_KOPIE_FIG = 10, CENA_KOPIE_PLYS = 25, CENA_PREBYTEK = 2
 // Věc, kterou hráč dostane hned, nebo počká, až bude naživu a připojený.
 const dejVeci = (h, p, id, t) => { if (p && p.isAlive()) { p.give(Item.of(id)); p.tell(t); return } (h.veci = h.veci || []).push([id, t.getString()]) }
@@ -1537,10 +2224,10 @@ const otevriBednu = p => {
   tik()
 }
 
-const OKNA = { bb_menu_starosta: oknoStarosta, bb_menu_arena: oknoArena, bb_menu_pruvodce: oknoPruvodce, bb_menu_kronikar: oknoKronikar, bb_menu_portretista: oknoPortret, bb_menu_potulny: oknoPotulny, bb_menu_svaca: oknoSvaca, bb_menu_semena: oknoSemena, bb_menu_vycep: oknoVycep, bb_menu_krupier: oknoKasino, bb_menu_sberatelka: oknoSbirka, bb_menu_krejci: oknoKrejci }
+const OKNA = { bb_menu_starosta: oknoStarosta, bb_menu_arena: oknoArena, bb_menu_pruvodce: oknoPruvodce, bb_menu_kronikar: oknoKronikar, bb_menu_portretista: oknoPortret, bb_menu_potulny: oknoPotulny, bb_menu_svaca: oknoSvaca, bb_menu_semena: oknoSemena, bb_menu_vycep: oknoVycep, bb_menu_krupier: oknoKasino, bb_menu_sberatelka: oknoSbirka, bb_menu_krejci: oknoKrejci, bb_menu_socha: oknoSocha, bb_menu_strelec: oknoStrelnice }
 ItemEvents.entityInteracted(event => {
   let e = event.target, p = event.player
-  if (!e || !p || !String(e.type).startsWith('easy_npc:') || String(event.item.id).startsWith('easy_npc:')) return
+  if (!e || !p || !(String(e.type).startsWith('easy_npc:') || String(e.type) === 'minecraft:interaction') || String(event.item.id).startsWith('easy_npc:')) return
   let t = e.getTags(), okno = null
   if (t.contains('bb_npc') && String(event.item.id) === 'minecraft:name_tag' && !p.isCreative()) { event.cancel(); return }   // obyvatele nejde přejmenovat
   for (let k in OKNA) if (t.contains(k)) okno = OKNA[k]
@@ -1565,16 +2252,18 @@ const PRIKAZY = {
     else if (vArene(u)) vyrad(p, true)
     else p.tell(Text.gray('Teď v žádném zápase nejsi.'))
   },
-  fond: p => { let h = zapisHrace(p); p.tell(zlata('Ve fondu arény máš ' + grosu(fond(h)) + '. ').append(Text.gray('Každý týden přibude ' + FOND_TYDNE + ' a nic nepropadá.'))) },
+  fond: p => { let h = zapisHrace(p); p.tell(zlata('Ve fondu arény máš ' + grosu(fond(h)) + '. ').append(Text.gray('Každý den přibude ' + FOND_DNE + ' a nic nepropadá.'))) },
   zkontroluj: p => {
     if (!jeOW(p.level)) { p.tell(Text.red('Město se staví jen v Overworldu.')); return }
     let x = Math.floor(p.x), y = Math.floor(p.y), z = Math.floor(p.z); sNactenym(p, x, z, () => { zkontroluj(p, x, y, z) })
   },
   postav: p => postav(p, false), postavPresto: p => postav(p, true),
   prestav: p => prestav(p, false), prestavPresto: p => prestav(p, true),
-  dalsi: p => { let d = nacti(p.server); d.zak.od = (d.zak.od || ted()) - TYDEN; uloz(p.server); tabule(p.server); p.tell(Text.green('Vypsána další zakázka.')) },
-  pravidlo: p => { let d = nacti(p.server); d.posun = (d.posun || 0) + 1; let pr = tydenAreny(d); uloz(p.server); tabule(p.server); p.tell(Text.green('Pravidlo arény je teď: ' + pr.jmeno + '. ').append(Text.gray('Týdenní rekordy začínají znovu.'))) },
+  dalsi: p => { let d = nacti(p.server); if (!d.zak.od) d.zak.od = ted(); vydano(d); d.zak.den--; uloz(p.server); tabule(p.server); p.tell(Text.green('Vypsána další zakázka.')) },
+  pravidlo: p => { let d = nacti(p.server); d.posun = (d.posun || 0) + 1; let pr = denAreny(d); uloz(p.server); tabule(p.server); p.tell(Text.green('Pravidlo arény je teď: ' + pr.jmeno + '. ').append(Text.gray('Dnešní rekordy začínají znovu.'))) },
   plysaci: p => { let n = 0; p.server.players.forEach(x => { let h = zapisHrace(x); if (!h.plys) h.plys = {}; BOSSOVE.forEach(b => { if (cislo(p.server, 'bb_trofeje', '#' + b[0]) > 0 && !h.plys[b[0]]) { h.plys[b[0]] = 1; n++; dejVeci(h, x, 'bombovo:plys_' + b[0], zlata('Za dřívější souboj: ' + JMENA_PLYS[b[0]] + '!')) } }) }); ulozHned(p.server, p); p.tell(Text.green('Rozdáno plyšáků: ' + n)) },
+  hlaska: (p, t) => hlaska(p, t), rytina: (p, t) => rytina(p, t), sochaVolna: (p, t) => { if (!veMeste(p)) return; let i = Number(t) - 1, d = nacti(p.server); if (d.sochy && d.sochy[i]) { delete d.sochy[i]; podstavec(p.server, i); socha(p.server, i); ulozHned(p.server); p.tell(Text.green('Podstavec ' + t + ' je volný.')) } else p.tell(Text.yellow('Zadej číslo obsazeného podstavce 1 až 4.')) },
+  bossZkus: (p, t) => { let b = BOSS_DNE.filter(x => x.k === String(t).trim())[0]; if (b) prihlas(p, 'boss', b); else p.tell(Text.yellow('Bossové: ' + BOSS_DNE.map(x => x.k).join(', '))) },
   chran: p => { nacti(p.server).ochrana = true; uloz(p.server); p.tell(Text.green('Ochrana města je zapnutá.')) },
   nechran: p => { nacti(p.server).ochrana = false; uloz(p.server); p.tell(Text.yellow('Ochrana města je vypnutá.')) }
 }
@@ -1583,12 +2272,17 @@ ServerEvents.commandRegistry(event => {
   const C = event.commands
   const hr = k => ctx => { let p = ctx.source.player; if (!p) return 0; global.bbPrikazy[k](p); return 1 }
   event.register(C.literal('zakazka').executes(hr('zakazka')).then(C.literal('predat').executes(hr('predat'))))
+  const A_ = event.arguments, txt = k => C.argument('text', A_.GREEDY_STRING.create(event)).executes(ctx => { let p = ctx.source.player; if (!p) return 0; global.bbPrikazy[k](p, String(A_.GREEDY_STRING.getResult(ctx, 'text'))); return 1 })
+  event.register(C.literal('hlaska').then(txt('hlaska')))
+  event.register(C.literal('rytina').then(txt('rytina')))
   event.register(C.literal('rozcestnik').executes(hr('rozcestnik')))
   let ar = C.literal('arena')
   ;['pridat', 'vzdat', 'fond', 'panos', 'rytir', 'sampion', 'nekonecna', 'vyber1', 'vyber2', 'vyber3'].forEach(k => { ar = ar.then(C.literal(k).executes(hr(k))) })
   event.register(ar)
   event.register(C.literal('mesto').requires(s => s.hasPermission(2))
     .then(C.literal('ozivit').executes(hr('ozivit')))
+    .then(C.literal('boss').then(txt('bossZkus')))
+    .then(C.literal('socha_uvolnit').then(txt('sochaVolna')))
     .then(C.literal('zkontroluj').executes(hr('zkontroluj')))
     .then(C.literal('postav').executes(hr('postav')).then(C.literal('presto').executes(hr('postavPresto'))))
     .then(C.literal('prestav').executes(hr('prestav')).then(C.literal('presto').executes(hr('prestavPresto'))))
@@ -1597,6 +2291,9 @@ ServerEvents.commandRegistry(event => {
     .then(C.literal('dalsi_pravidlo').executes(hr('pravidlo')))
     .then(C.literal('ochrana').then(C.literal('zapnout').executes(hr('chran'))).then(C.literal('vypnout').executes(hr('nechran')))))
 })
+
+// Z modu Bosses'Rise chceme jen bosse do arény: jeho zbraně a brnění se nedají vyrobit (stavby a kořist vypíná kubejs/data/block_factorys_bosses).
+ServerEvents.recipes(event => { event.remove({ mod: 'block_factorys_bosses' }) })
 
 ServerEvents.loaded(event => {
   D = null; nacti(event.server)

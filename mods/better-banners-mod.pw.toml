@@ -1,0 +1,13 @@
+name = "Better Banners"
+filename = "betterbanners-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YNSqbOjm/versions/2KcyVIEP/betterbanners-1.4.1.jar"
+hash-format = "sha512"
+hash = "755432fbfc8babd28bdd67b08e8b764baa36da686dc259fefbf04b405c8c90d178ac863255e994a21c3b1735aed384dd7707a56c9d7a798544f2733960f0e3fb"
+
+[update]
+[update.modrinth]
+mod-id = "YNSqbOjm"
+version = "2KcyVIEP"

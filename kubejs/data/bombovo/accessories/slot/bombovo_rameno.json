@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "amount": 1,
+ "operation": "set",
+ "order": 2001,
+ "icon": "bombovo:gui/slot/bombovo_rameno",
+ "drop_rule": "KEEP",
+ "validators": [
+  "accessories:tag"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "amount": 1,
+ "operation": "set",
+ "order": 2000,
+ "icon": "bombovo:gui/slot/bombovo_zada",
+ "drop_rule": "KEEP",
+ "validators": [
+  "accessories:tag"
+ ]
+}

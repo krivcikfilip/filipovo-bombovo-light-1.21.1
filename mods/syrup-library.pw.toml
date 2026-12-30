@@ -1,0 +1,13 @@
+name = "Syrup Library"
+filename = "syrup_library-0.8.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9tBNzmjo/versions/pQmNon58/syrup_library-0.8.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "6d6f483c922bbe3c770015c6093a9c1c967285ae63570efa48ce15c344766703f2f7d5c4bebc059398a8ad69967e8baa0c1a4664df8ba02e12966a88db317c69"
+
+[update]
+[update.modrinth]
+mod-id = "9tBNzmjo"
+version = "pQmNon58"

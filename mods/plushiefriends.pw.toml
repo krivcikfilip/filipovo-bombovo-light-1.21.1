@@ -1,0 +1,13 @@
+name = "Plushie Friends"
+filename = "plushie_friends-1.1.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dcPq78Za/versions/ZQA1fxx1/plushie_friends-1.1.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "70dfcd81e376bccbe83ea003a15ca8101859df1afa38e516314211e63b1f19849e29fa2252f2834949eff19b64c13b0f1a73ce1baa1dbf00b34168564b9ce27f"
+
+[update]
+[update.modrinth]
+mod-id = "dcPq78Za"
+version = "ZQA1fxx1"
