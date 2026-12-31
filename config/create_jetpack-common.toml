@@ -1,4 +1,4 @@
-heightAboveGroundLimit = 16
+heightAboveGroundLimit = 8
 
 [air]
 	# Default: 450

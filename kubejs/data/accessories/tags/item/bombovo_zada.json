@@ -137,6 +137,13 @@
   "bombovo:nos_pb_zoglin",
   "bombovo:nos_pb_zombie",
   "bombovo:nos_pb_zombie_villager",
-  "bombovo:nos_pb_zombified_piglin"
+  "bombovo:nos_pb_zombified_piglin",
+  "bombovo:nos_plys_m_draha",
+  "bombovo:nos_plys_m_kolo",
+  "bombovo:nos_plys_m_strom",
+  "bombovo:nos_plys_m_obr",
+  "bombovo:nos_plys_m_drak",
+  "bombovo:nos_plys_m_akvarium",
+  "bombovo:nos_plys_m_ostrov"
  ]
 }

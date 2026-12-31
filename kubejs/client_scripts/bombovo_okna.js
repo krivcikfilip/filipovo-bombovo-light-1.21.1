@@ -11,7 +11,7 @@ RecipeViewerEvents.removeEntries('item', event => { ['workbench', 'thread', 'stu
 // ---------- JETPACKY ----------
 // Žádný jetpack nevyletí výš než JET_VYSKA bloků nad zem (nebo vodu) pod hráčem. Create Jetpack má stejný limit i ve vlastním nastavení
 // (config/create_jetpack-common.toml), Mekanism a Create Stuff & Additions žádný nemají, proto to hlídá tenhle skript.
-const JET_VYSKA = 16
+const JET_VYSKA = 8
 const JetVec = Java.loadClass('net.minecraft.world.phys.Vec3')
 const maMekanism = Platform.isLoaded('mekanism')
 let JetMek = null, jetVzduch = 0, jetChyba = false

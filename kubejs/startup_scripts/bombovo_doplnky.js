@@ -25,6 +25,13 @@ const ZAKLADNI = [["plys_z_hnedy", "plys/z_hnedy", "Hnědý medvěd"],
   ["plys_m_vez", "plys/m_vez", "Medvěd hodinář"],
   ["plys_m_hvezd", "plys/m_hvezd", "Medvěd hvězdář"],
   ["plys_m_lod", "plys/m_lod", "Medvěd vzduchoplavec"],
+  ["plys_m_draha", "plys/m_draha", "Medvěd horník"],
+  ["plys_m_kolo", "plys/m_kolo", "Medvěd pouťák"],
+  ["plys_m_strom", "plys/m_strom", "Medvěd lesník"],
+  ["plys_m_obr", "plys/m_obr", "Medvěd strojník"],
+  ["plys_m_drak", "plys/m_drak", "Medvěd dráček"],
+  ["plys_m_akvarium", "plys/m_akvarium", "Medvěd potápěč"],
+  ["plys_m_ostrov", "plys/m_ostrov", "Medvěd boháč"],
   ["figurka_z_papousek", "figurka/z_papousek", "Papoušek"],
   ["figurka_z_kure", "figurka/z_kure", "Kuřátko"]]
 // Plyšáci z modu Plushie Buddies: [klíč, jméno, zvětšení na zádech]. Prodává je Plyšárna (server_scripts/bombovo_mesto.js).
