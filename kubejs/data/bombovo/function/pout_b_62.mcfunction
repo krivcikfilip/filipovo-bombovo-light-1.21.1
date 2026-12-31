@@ -17,15 +17,15 @@ setblock ~23 ~10 ~181 supplementaries:rope[down=false,east=true,knot=true,north=
 fill ~24 ~10 ~181 ~36 ~10 ~181 supplementaries:rope[down=false,east=true,knot=false,north=false,south=false,up=false,waterlogged=false,west=true]
 setblock ~37 ~10 ~181 supplementaries:rope[down=false,east=false,knot=true,north=false,south=false,up=true,waterlogged=false,west=true]
 fill ~33 ~10 ~189 ~34 ~10 ~205 minecraft:dark_oak_slab[type=bottom]
-setblock ~77 ~10 ~190 minecraft:black_concrete
+setblock ~77 ~10 ~190 chipped:knitted_black_wool
 fill ~78 ~10 ~190 ~78 ~10 ~192 minecraft:waxed_cut_copper
-setblock ~77 ~10 ~192 minecraft:black_concrete
+setblock ~77 ~10 ~192 chipped:knitted_black_wool
 setblock ~77 ~10 ~193 minecraft:smooth_quartz
 fill ~78 ~10 ~194 ~78 ~10 ~196 minecraft:waxed_cut_copper
 setblock ~77 ~10 ~196 minecraft:smooth_quartz
-fill ~77 ~10 ~198 ~77 ~10 ~200 minecraft:black_concrete
+fill ~77 ~10 ~198 ~77 ~10 ~200 chipped:knitted_black_wool
 fill ~78 ~10 ~198 ~78 ~10 ~200 minecraft:waxed_cut_copper
-fill ~77 ~10 ~202 ~77 ~10 ~204 minecraft:black_concrete
+fill ~77 ~10 ~202 ~77 ~10 ~204 chipped:knitted_black_wool
 fill ~78 ~10 ~202 ~78 ~10 ~204 minecraft:waxed_cut_copper
 setblock ~39 ~10 ~206 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
 fill ~40 ~10 ~206 ~40 ~10 ~222 minecraft:dark_oak_slab[type=bottom]

@@ -1,8 +1,8 @@
 fill ~-71 ~ ~106 ~-69 ~ ~106 minecraft:smooth_stone
 fill ~-82 ~ ~107 ~-79 ~ ~107 minecraft:smooth_stone
-setblock ~-78 ~ ~107 minecraft:blue_concrete
+setblock ~-78 ~ ~107 chipped:knitted_blue_wool
 setblock ~-77 ~ ~107 minecraft:pearlescent_froglight
-fill ~-76 ~ ~107 ~-74 ~ ~107 minecraft:blue_concrete
+fill ~-76 ~ ~107 ~-74 ~ ~107 chipped:knitted_blue_wool
 fill ~-73 ~ ~107 ~-70 ~ ~107 minecraft:smooth_stone
 fill ~-81 ~ ~108 ~-71 ~ ~108 minecraft:smooth_stone
 fill ~-78 ~ ~109 ~-74 ~ ~109 minecraft:smooth_stone

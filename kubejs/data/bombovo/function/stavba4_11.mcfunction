@@ -49,12 +49,12 @@ setblock ~-87 ~ ~134 minecraft:short_grass
 setblock ~-85 ~ ~134 minecraft:short_grass
 setblock ~-83 ~ ~134 minecraft:short_grass
 setblock ~-86 ~ ~135 minecraft:short_grass
-fill ~44 ~14 ~134 ~44 ~15 ~134 minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
-setblock ~44 ~16 ~134 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]
-fill ~45 ~16 ~134 ~46 ~16 ~134 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]
-setblock ~44 ~16 ~137 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]
-fill ~45 ~16 ~137 ~46 ~16 ~137 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]
-setblock ~43 ~17 ~134 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]
-setblock ~44 ~17 ~134 minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]
-setblock ~44 ~17 ~137 minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]
-fill ~-66 ~-4 ~177 ~-65 ~-2 ~177 minecraft:dirt
+fill ~-32 ~1 ~93 ~-22 ~3 ~93 minecraft:smooth_quartz
+fill ~-33 ~1 ~94 ~-33 ~5 ~95 minecraft:smooth_quartz
+fill ~-21 ~1 ~94 ~-21 ~5 ~95 minecraft:smooth_quartz
+fill ~-33 ~1 ~99 ~-33 ~3 ~100 minecraft:smooth_quartz
+fill ~-21 ~1 ~99 ~-21 ~5 ~100 minecraft:smooth_quartz
+fill ~-33 ~3 ~96 ~-33 ~4 ~98 minecraft:smooth_quartz
+fill ~-21 ~3 ~96 ~-21 ~4 ~98 minecraft:smooth_quartz
+fill ~-32 ~3 ~101 ~-30 ~3 ~101 minecraft:smooth_quartz
+fill ~-28 ~3 ~101 ~-26 ~3 ~101 minecraft:smooth_quartz

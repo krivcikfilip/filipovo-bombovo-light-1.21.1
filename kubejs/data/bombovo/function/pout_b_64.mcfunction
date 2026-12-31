@@ -29,7 +29,7 @@ fill ~39 ~11 ~211 ~39 ~14 ~211 minecraft:stripped_dark_oak_log[axis=y]
 fill ~39 ~11 ~212 ~39 ~12 ~216 minecraft:red_wool
 fill ~39 ~11 ~217 ~39 ~14 ~217 minecraft:stripped_dark_oak_log[axis=y]
 fill ~39 ~11 ~218 ~39 ~11 ~219 minecraft:calcite
-fill ~69 ~11 ~218 ~71 ~13 ~218 minecraft:red_concrete
+fill ~69 ~11 ~218 ~71 ~13 ~218 chipped:rectangle_red_wool
 setblock ~18 ~11 ~219 minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom]
 fill ~19 ~11 ~219 ~19 ~11 ~221 minecraft:waxed_oxidized_cut_copper_stairs[facing=east,half=bottom]
 fill ~21 ~11 ~219 ~21 ~11 ~221 minecraft:waxed_oxidized_cut_copper_stairs[facing=west,half=bottom]
@@ -40,11 +40,11 @@ fill ~29 ~11 ~219 ~32 ~11 ~219 minecraft:waxed_oxidized_cut_copper_stairs[facing
 fill ~33 ~11 ~219 ~33 ~11 ~221 minecraft:waxed_oxidized_cut_copper_stairs[facing=east,half=bottom]
 fill ~35 ~11 ~219 ~35 ~11 ~221 minecraft:waxed_oxidized_cut_copper_stairs[facing=west,half=bottom]
 fill ~36 ~11 ~219 ~38 ~11 ~219 minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom]
-fill ~68 ~11 ~219 ~68 ~13 ~219 minecraft:red_concrete
-fill ~72 ~11 ~219 ~72 ~13 ~219 minecraft:red_concrete
+fill ~68 ~11 ~219 ~68 ~13 ~219 chipped:rectangle_red_wool
+fill ~72 ~11 ~219 ~72 ~13 ~219 chipped:rectangle_red_wool
 setblock ~39 ~11 ~220 minecraft:stripped_dark_oak_log[axis=z]
-fill ~67 ~11 ~220 ~67 ~13 ~222 minecraft:red_concrete
-fill ~73 ~11 ~220 ~73 ~13 ~222 minecraft:red_concrete
+fill ~67 ~11 ~220 ~67 ~13 ~222 chipped:rectangle_red_wool
+fill ~73 ~11 ~220 ~73 ~13 ~222 chipped:rectangle_red_wool
 setblock ~39 ~11 ~221 minecraft:gold_block
 setblock ~46 ~11 ~221 minecraft:mangrove_planks
 setblock ~47 ~11 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]

@@ -35,7 +35,7 @@ fill ~80 ~ ~197 ~81 ~1 ~197 minecraft:waxed_copper_grate
 setblock ~82 ~ ~197 minecraft:dark_oak_fence_gate[facing=east,in_wall=false,open=false,powered=false]
 fill ~25 ~ ~198 ~25 ~ ~199 minecraft:short_grass
 fill ~27 ~ ~198 ~27 ~ ~203 minecraft:dark_oak_planks
-fill ~77 ~ ~198 ~77 ~ ~204 minecraft:light_gray_concrete
+fill ~77 ~ ~198 ~77 ~ ~204 chipped:knitted_light_gray_wool
 fill ~82 ~ ~198 ~82 ~ ~206 minecraft:dark_oak_fence
 setblock ~52 ~ ~199 minecraft:lily_pad
 setblock ~79 ~ ~199 minecraft:barrel[facing=east]

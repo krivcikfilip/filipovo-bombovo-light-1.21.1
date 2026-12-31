@@ -1,3 +1,31 @@
+fill ~-24 ~3 ~101 ~-22 ~3 ~101 minecraft:smooth_quartz
+setblock ~-33 ~4 ~93 minecraft:smooth_quartz
+setblock ~-21 ~4 ~93 minecraft:smooth_quartz
+fill ~-33 ~4 ~100 ~-33 ~4 ~101 minecraft:smooth_quartz
+setblock ~-21 ~4 ~101 minecraft:smooth_quartz
+fill ~-33 ~5 ~96 ~-33 ~7 ~96 minecraft:smooth_quartz
+fill ~-21 ~5 ~96 ~-21 ~7 ~96 minecraft:smooth_quartz
+fill ~-33 ~5 ~98 ~-33 ~5 ~100 minecraft:smooth_quartz
+fill ~-21 ~5 ~98 ~-21 ~7 ~98 minecraft:smooth_quartz
+setblock ~-33 ~6 ~95 minecraft:smooth_quartz
+setblock ~-21 ~6 ~95 minecraft:smooth_quartz
+fill ~-33 ~6 ~98 ~-33 ~6 ~99 minecraft:smooth_quartz
+setblock ~-21 ~6 ~99 minecraft:smooth_quartz
+setblock ~-27 ~6 ~102 chipped:knitted_black_wool
+fill ~-33 ~7 ~97 ~-33 ~7 ~98 minecraft:smooth_quartz
+fill ~-21 ~7 ~97 ~-21 ~8 ~97 minecraft:smooth_quartz
+setblock ~-33 ~8 ~97 minecraft:smooth_quartz
+setblock ~-29 ~8 ~102 chipped:knitted_black_wool
+setblock ~-25 ~8 ~102 chipped:knitted_black_wool
+fill ~44 ~14 ~134 ~44 ~15 ~134 minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+setblock ~44 ~16 ~134 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]
+fill ~45 ~16 ~134 ~46 ~16 ~134 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]
+setblock ~44 ~16 ~137 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=false]
+fill ~45 ~16 ~137 ~46 ~16 ~137 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]
+setblock ~43 ~17 ~134 minecraft:spruce_fence[east=true,north=false,south=false,waterlogged=false,west=true]
+setblock ~44 ~17 ~134 minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]
+setblock ~44 ~17 ~137 minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=true]
+fill ~-66 ~-4 ~177 ~-65 ~-2 ~177 minecraft:dirt
 fill ~90 ~-3 ~-2 ~92 ~-2 ~2 minecraft:dirt
 fill ~-66 ~-3 ~178 ~-65 ~-2 ~178 minecraft:dirt
 fill ~-68 ~-3 ~179 ~-66 ~-2 ~179 minecraft:dirt
@@ -30,31 +58,3 @@ setblock ~-59 ~-1 ~-82 minecraft:rooted_dirt
 setblock ~-58 ~-1 ~-82 minecraft:grass_block
 fill ~-28 ~-1 ~-82 ~-28 ~-1 ~-80 minecraft:grass_block
 setblock ~-27 ~-1 ~-82 minecraft:rooted_dirt
-setblock ~-26 ~-1 ~-82 minecraft:grass_block
-setblock ~-24 ~-1 ~-82 minecraft:cracked_stone_bricks
-setblock ~-23 ~-1 ~-82 minecraft:cobblestone
-fill ~-20 ~-1 ~-82 ~-20 ~-1 ~-80 minecraft:grass_block
-setblock ~-19 ~-1 ~-82 minecraft:rooted_dirt
-fill ~-27 ~-1 ~-81 ~-27 ~-1 ~-80 minecraft:grass_block
-setblock ~-26 ~-1 ~-81 minecraft:rooted_dirt
-setblock ~-24 ~-1 ~-81 minecraft:polished_andesite
-fill ~-23 ~-1 ~-81 ~-23 ~-1 ~-80 minecraft:stone_bricks
-fill ~-19 ~-1 ~-81 ~-19 ~-1 ~-80 minecraft:grass_block
-setblock ~-69 ~-1 ~-80 minecraft:cracked_stone_bricks
-setblock ~-68 ~-1 ~-80 minecraft:stone_bricks
-setblock ~-67 ~-1 ~-80 minecraft:polished_andesite
-setblock ~-66 ~-1 ~-80 minecraft:cobblestone
-setblock ~-65 ~-1 ~-80 minecraft:polished_andesite
-setblock ~-64 ~-1 ~-80 minecraft:cobblestone
-fill ~-63 ~-1 ~-80 ~-63 ~-1 ~-79 minecraft:polished_andesite
-setblock ~-62 ~-1 ~-80 minecraft:andesite
-setblock ~-61 ~-1 ~-80 minecraft:polished_andesite
-setblock ~-60 ~-1 ~-80 minecraft:cobblestone
-fill ~-59 ~-1 ~-80 ~-57 ~-1 ~-80 minecraft:stone_bricks
-setblock ~-26 ~-1 ~-80 minecraft:grass_block
-setblock ~-24 ~-1 ~-80 minecraft:cobblestone
-setblock ~-21 ~-1 ~-80 minecraft:rooted_dirt
-setblock ~-69 ~-1 ~-79 minecraft:andesite
-setblock ~-68 ~-1 ~-79 minecraft:cobblestone
-setblock ~-67 ~-1 ~-79 minecraft:cracked_stone_bricks
-setblock ~-66 ~-1 ~-79 minecraft:polished_andesite

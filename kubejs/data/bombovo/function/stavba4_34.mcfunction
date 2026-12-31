@@ -1,3 +1,31 @@
+setblock ~42 ~ ~27 chipped:rectangle_pink_wool
+setblock ~-84 ~ ~28 minecraft:chiseled_stone_bricks
+fill ~-81 ~ ~28 ~-81 ~ ~30 minecraft:air
+setblock ~43 ~ ~109 minecraft:chiseled_stone_bricks
+setblock ~-94 ~ ~136 chipped:rectangle_blue_wool
+fill ~-93 ~ ~136 ~-85 ~ ~136 minecraft:dark_oak_fence
+setblock ~-84 ~ ~136 chipped:rectangle_blue_wool
+fill ~-94 ~ ~137 ~-94 ~ ~140 minecraft:dark_oak_fence
+fill ~-93 ~ ~137 ~-92 ~ ~137 minecraft:air
+setblock ~-93 ~ ~138 minecraft:air
+fill ~-89 ~ ~138 ~-89 ~3 ~138 minecraft:red_wool
+setblock ~-80 ~ ~138 minecraft:air
+setblock ~-79 ~ ~138 minecraft:cornflower
+setblock ~-92 ~ ~139 minecraft:air
+fill ~-89 ~ ~139 ~-89 ~3 ~139 minecraft:white_wool
+setblock ~-79 ~ ~139 minecraft:oxeye_daisy
+fill ~-89 ~ ~140 ~-89 ~3 ~140 minecraft:red_wool
+setblock ~-80 ~ ~140 minecraft:air
+fill ~-94 ~ ~141 ~-93 ~ ~142 chipped:cubed_light_gray_wool
+fill ~-92 ~ ~141 ~-92 ~3 ~142 chipped:cubed_red_wool
+fill ~-91 ~ ~141 ~-90 ~ ~142 chipped:cubed_light_gray_wool
+fill ~-89 ~ ~141 ~-89 ~4 ~142 minecraft:stripped_dark_oak_log
+fill ~-88 ~ ~141 ~-87 ~ ~142 chipped:cubed_light_gray_wool
+fill ~-86 ~ ~141 ~-86 ~3 ~142 chipped:cubed_red_wool
+fill ~-85 ~ ~141 ~-84 ~ ~142 chipped:cubed_light_gray_wool
+setblock ~-79 ~ ~141 minecraft:polished_andesite
+fill ~-94 ~ ~143 ~-94 ~ ~145 minecraft:dark_oak_fence
+fill ~-89 ~ ~143 ~-89 ~3 ~143 minecraft:red_wool
 setblock ~-79 ~ ~143 minecraft:allium
 fill ~-89 ~ ~144 ~-89 ~3 ~144 minecraft:white_wool
 setblock ~-80 ~ ~144 minecraft:air
@@ -8,9 +36,9 @@ setblock ~-79 ~ ~146 minecraft:cornflower
 fill ~-93 ~ ~147 ~-93 ~7 ~147 minecraft:air
 setblock ~-79 ~ ~148 minecraft:oxeye_daisy
 fill ~-93 ~ ~149 ~-93 ~1 ~149 minecraft:spruce_fence
-setblock ~-94 ~ ~150 minecraft:red_concrete
+setblock ~-94 ~ ~150 chipped:rectangle_red_wool
 fill ~-93 ~ ~150 ~-86 ~ ~150 minecraft:dark_oak_fence
-setblock ~-85 ~ ~150 minecraft:yellow_concrete
+setblock ~-85 ~ ~150 chipped:rectangle_yellow_wool
 setblock ~-79 ~ ~150 minecraft:polished_andesite
 fill ~-94 ~ ~151 ~-94 ~4 ~151 minecraft:stripped_dark_oak_log
 setblock ~-92 ~ ~151 minecraft:air
@@ -30,31 +58,3 @@ fill ~-77 ~ ~158 ~-75 ~ ~158 minecraft:spruce_stairs[facing=north,half=bottom,sh
 setblock ~-73 ~ ~158 minecraft:polished_andesite
 fill ~-94 ~ ~159 ~-94 ~4 ~159 minecraft:stripped_dark_oak_log
 setblock ~-92 ~ ~159 minecraft:air
-setblock ~-94 ~ ~160 minecraft:yellow_concrete
-setblock ~-85 ~ ~160 minecraft:red_concrete
-setblock ~-57 ~ ~160 minecraft:oxeye_daisy
-fill ~-46 ~ ~160 ~-46 ~4 ~160 minecraft:stripped_dark_oak_log
-fill ~-44 ~ ~161 ~-44 ~ ~174 minecraft:dark_oak_fence
-fill ~-92 ~ ~162 ~-92 ~ ~163 minecraft:air
-setblock ~-45 ~ ~162 minecraft:allium
-setblock ~-57 ~ ~163 minecraft:cornflower
-fill ~-91 ~ ~165 ~-91 ~2 ~165 minecraft:stripped_dark_oak_log
-fill ~-90 ~ ~165 ~-88 ~ ~165 minecraft:dark_oak_fence
-fill ~-87 ~ ~165 ~-87 ~2 ~165 minecraft:stripped_dark_oak_log
-fill ~-86 ~ ~165 ~-84 ~ ~165 minecraft:dark_oak_fence
-fill ~-83 ~ ~165 ~-83 ~2 ~165 minecraft:stripped_dark_oak_log
-fill ~-82 ~ ~165 ~-80 ~ ~165 minecraft:dark_oak_fence
-fill ~-79 ~ ~165 ~-79 ~2 ~165 minecraft:stripped_dark_oak_log
-fill ~-78 ~ ~165 ~-76 ~ ~165 minecraft:dark_oak_fence
-fill ~-75 ~ ~165 ~-75 ~2 ~165 minecraft:stripped_dark_oak_log
-fill ~-53 ~ ~165 ~-53 ~27 ~165 minecraft:stripped_dark_oak_log
-fill ~-52 ~ ~165 ~-51 ~ ~165 minecraft:stone_bricks
-setblock ~-50 ~ ~165 minecraft:andesite
-fill ~-49 ~ ~165 ~-49 ~27 ~165 minecraft:stripped_dark_oak_log
-fill ~-91 ~ ~166 ~-91 ~ ~168 minecraft:dark_oak_fence
-fill ~-75 ~ ~166 ~-75 ~ ~168 minecraft:dark_oak_fence
-setblock ~-71 ~ ~166 minecraft:ochre_froglight
-fill ~-70 ~ ~166 ~-70 ~7 ~166 minecraft:red_concrete
-fill ~-69 ~ ~166 ~-69 ~3 ~166 minecraft:white_concrete
-fill ~-68 ~ ~166 ~-68 ~3 ~166 minecraft:red_concrete
-fill ~-67 ~ ~166 ~-67 ~3 ~166 minecraft:white_concrete

@@ -1,10 +1,10 @@
 fill ~-76 ~4 ~108 ~-76 ~5 ~108 minecraft:quartz_pillar[axis=y]
-fill ~-75 ~4 ~108 ~-75 ~5 ~108 minecraft:white_concrete
+fill ~-75 ~4 ~108 ~-75 ~5 ~108 chipped:rectangle_white_wool
 fill ~-74 ~4 ~108 ~-74 ~5 ~108 minecraft:light_blue_stained_glass
 setblock ~-78 ~5 ~90 minecraft:light_blue_stained_glass
-setblock ~-77 ~5 ~90 minecraft:white_concrete
+setblock ~-77 ~5 ~90 chipped:rectangle_white_wool
 setblock ~-76 ~5 ~90 minecraft:quartz_pillar[axis=y]
-setblock ~-75 ~5 ~90 minecraft:white_concrete
+setblock ~-75 ~5 ~90 chipped:rectangle_white_wool
 setblock ~-74 ~5 ~90 minecraft:light_blue_stained_glass
 setblock ~-80 ~5 ~91 minecraft:quartz_pillar[axis=y]
 setblock ~-79 ~5 ~91 minecraft:light_blue_stained_glass
@@ -27,10 +27,10 @@ fill ~-65 ~5 ~96 ~-65 ~5 ~102 minecraft:dark_oak_slab[type=bottom]
 setblock ~-85 ~5 ~97 minecraft:light_blue_stained_glass
 setblock ~-76 ~5 ~97 minecraft:stripped_dark_oak_log
 fill ~-67 ~5 ~97 ~-66 ~5 ~101 minecraft:dark_oak_planks
-setblock ~-85 ~5 ~98 minecraft:white_concrete
+setblock ~-85 ~5 ~98 chipped:rectangle_white_wool
 setblock ~-85 ~5 ~99 minecraft:quartz_pillar[axis=y]
 setblock ~-76 ~5 ~99 minecraft:polished_deepslate_wall
-setblock ~-85 ~5 ~100 minecraft:white_concrete
+setblock ~-85 ~5 ~100 chipped:rectangle_white_wool
 setblock ~-85 ~5 ~101 minecraft:light_blue_stained_glass
 setblock ~-76 ~5 ~101 minecraft:stripped_dark_oak_log
 setblock ~-84 ~5 ~102 minecraft:light_blue_stained_glass
@@ -51,6 +51,6 @@ setblock ~-79 ~5 ~107 minecraft:light_blue_stained_glass
 setblock ~-73 ~5 ~107 minecraft:light_blue_stained_glass
 setblock ~-72 ~5 ~107 minecraft:quartz_pillar[axis=y]
 setblock ~-78 ~5 ~108 minecraft:light_blue_stained_glass
-setblock ~-77 ~5 ~108 minecraft:white_concrete
+setblock ~-77 ~5 ~108 chipped:rectangle_white_wool
 setblock ~-66 ~5 ~96 minecraft:lantern
 setblock ~-66 ~5 ~102 minecraft:lantern

@@ -14,10 +14,10 @@ fill ~39 ~5 ~216 ~39 ~7 ~216 minecraft:stone_bricks
 fill ~40 ~5 ~216 ~41 ~5 ~216 minecraft:white_wool
 fill ~40 ~5 ~217 ~41 ~5 ~217 minecraft:purple_wool
 fill ~40 ~5 ~218 ~41 ~5 ~218 minecraft:white_wool
-fill ~69 ~5 ~218 ~71 ~7 ~218 minecraft:red_concrete
+fill ~69 ~5 ~218 ~71 ~7 ~218 chipped:rectangle_red_wool
 setblock ~39 ~5 ~219 minecraft:cracked_stone_bricks
-fill ~68 ~5 ~219 ~68 ~7 ~219 minecraft:red_concrete
-fill ~72 ~5 ~219 ~72 ~7 ~219 minecraft:red_concrete
+fill ~68 ~5 ~219 ~68 ~7 ~219 chipped:rectangle_red_wool
+fill ~72 ~5 ~219 ~72 ~7 ~219 chipped:rectangle_red_wool
 setblock ~20 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
 setblock ~24 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
 setblock ~28 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
@@ -27,8 +27,8 @@ fill ~39 ~5 ~220 ~39 ~7 ~220 minecraft:stone_bricks
 setblock ~58 ~5 ~220 minecraft:gold_block
 fill ~59 ~5 ~220 ~61 ~5 ~220 minecraft:dark_oak_planks
 setblock ~62 ~5 ~220 minecraft:gold_block
-fill ~67 ~5 ~220 ~67 ~7 ~222 minecraft:red_concrete
-fill ~73 ~5 ~220 ~73 ~7 ~222 minecraft:red_concrete
+fill ~67 ~5 ~220 ~67 ~7 ~222 chipped:rectangle_red_wool
+fill ~73 ~5 ~220 ~73 ~7 ~222 chipped:rectangle_red_wool
 fill ~40 ~5 ~221 ~40 ~6 ~221 minecraft:gold_block
 setblock ~45 ~5 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
 setblock ~46 ~5 ~221 minecraft:mangrove_planks
@@ -47,9 +47,9 @@ setblock ~53 ~5 ~223 minecraft:white_wool
 fill ~55 ~5 ~223 ~55 ~6 ~223 minecraft:red_wool
 setblock ~56 ~5 ~223 minecraft:gold_block
 fill ~57 ~5 ~223 ~58 ~12 ~223 minecraft:yellow_terracotta
-fill ~68 ~5 ~223 ~68 ~7 ~223 minecraft:red_concrete
-fill ~72 ~5 ~223 ~72 ~7 ~223 minecraft:red_concrete
-fill ~69 ~5 ~224 ~71 ~7 ~224 minecraft:red_concrete
+fill ~68 ~5 ~223 ~68 ~7 ~223 chipped:rectangle_red_wool
+fill ~72 ~5 ~223 ~72 ~7 ~223 chipped:rectangle_red_wool
+fill ~69 ~5 ~224 ~71 ~7 ~224 chipped:rectangle_red_wool
 setblock ~86 ~6 ~167 minecraft:black_wool
 setblock ~86 ~6 ~168 minecraft:white_wool
 fill ~91 ~6 ~168 ~92 ~6 ~176 minecraft:dark_oak_slab[type=bottom]

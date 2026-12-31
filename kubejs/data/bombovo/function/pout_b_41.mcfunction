@@ -47,7 +47,7 @@ fill ~44 ~1 ~226 ~44 ~2 ~226 minecraft:stripped_dark_oak_log[axis=y]
 fill ~58 ~1 ~226 ~58 ~2 ~226 minecraft:stripped_dark_oak_log[axis=y]
 setblock ~86 ~2 ~167 minecraft:red_wool
 fill ~91 ~2 ~169 ~91 ~4 ~169 minecraft:mangrove_planks
-fill ~91 ~2 ~170 ~91 ~4 ~174 minecraft:black_concrete
+fill ~91 ~2 ~170 ~91 ~4 ~174 chipped:knitted_black_wool
 setblock ~86 ~2 ~174 minecraft:red_wool
 fill ~91 ~2 ~175 ~91 ~4 ~175 minecraft:mangrove_planks
 fill ~69 ~2 ~177 ~69 ~3 ~177 minecraft:ochre_froglight

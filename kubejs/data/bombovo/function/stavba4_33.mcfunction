@@ -1,3 +1,31 @@
+setblock ~-26 ~ ~-54 minecraft:air
+setblock ~-27 ~ ~-53 minecraft:air
+setblock ~-26 ~ ~-52 minecraft:air
+setblock ~29 ~ ~-27 minecraft:orange_tulip
+setblock ~30 ~ ~-27 minecraft:dandelion
+setblock ~31 ~ ~-27 minecraft:orange_tulip
+setblock ~32 ~ ~-27 minecraft:dandelion
+setblock ~33 ~ ~-27 minecraft:chiseled_stone_bricks
+fill ~34 ~ ~-27 ~35 ~ ~-27 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
+setblock ~36 ~ ~-27 minecraft:chiseled_stone_bricks
+setblock ~37 ~ ~-27 minecraft:blue_orchid
+setblock ~38 ~ ~-27 minecraft:cornflower
+setblock ~39 ~ ~-27 minecraft:blue_orchid
+setblock ~40 ~ ~-27 minecraft:cornflower
+fill ~28 ~ ~-25 ~41 ~ ~-24 minecraft:air
+setblock ~29 ~ ~-22 minecraft:poppy
+setblock ~30 ~ ~-22 minecraft:oxeye_daisy
+setblock ~31 ~ ~-22 minecraft:poppy
+setblock ~38 ~ ~-22 minecraft:allium
+setblock ~39 ~ ~-22 minecraft:pink_tulip
+setblock ~40 ~ ~-22 minecraft:allium
+setblock ~94 ~ ~-3 minecraft:stone_bricks
+fill ~95 ~ ~-3 ~95 ~1 ~-3 minecraft:mossy_stone_bricks
+setblock ~92 ~ ~-2 minecraft:air
+fill ~93 ~ ~-2 ~93 ~ ~ minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~95 ~ ~-2 ~105 ~1 ~2 minecraft:dirt
+setblock ~93 ~ ~1 minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight]
+setblock ~93 ~ ~2 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~93 ~ ~3 ~93 ~1 ~3 minecraft:mossy_stone_bricks
 fill ~94 ~ ~3 ~95 ~1 ~3 minecraft:stone_bricks
 fill ~-82 ~ ~9 ~-82 ~ ~28 minecraft:air
@@ -18,7 +46,7 @@ setblock ~-84 ~ ~19 minecraft:oxeye_daisy
 setblock ~-83 ~ ~19 minecraft:red_tulip
 fill ~-84 ~ ~20 ~-84 ~ ~21 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
 setblock ~-84 ~ ~22 minecraft:chiseled_stone_bricks
-setblock ~42 ~ ~22 minecraft:pink_concrete
+setblock ~42 ~ ~22 chipped:rectangle_pink_wool
 fill ~46 ~ ~22 ~46 ~ ~23 minecraft:pink_tulip
 setblock ~-84 ~ ~23 minecraft:cornflower
 setblock ~-83 ~ ~23 minecraft:oxeye_daisy
@@ -30,31 +58,3 @@ setblock ~-84 ~ ~25 minecraft:oxeye_daisy
 setblock ~-83 ~ ~25 minecraft:red_tulip
 fill ~-84 ~ ~26 ~-84 ~ ~27 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
 setblock ~46 ~ ~26 minecraft:pink_tulip
-setblock ~42 ~ ~27 minecraft:pink_concrete
-setblock ~-84 ~ ~28 minecraft:chiseled_stone_bricks
-fill ~-81 ~ ~28 ~-81 ~ ~30 minecraft:air
-setblock ~43 ~ ~109 minecraft:chiseled_stone_bricks
-setblock ~-94 ~ ~136 minecraft:blue_concrete
-fill ~-93 ~ ~136 ~-85 ~ ~136 minecraft:dark_oak_fence
-setblock ~-84 ~ ~136 minecraft:blue_concrete
-fill ~-94 ~ ~137 ~-94 ~ ~140 minecraft:dark_oak_fence
-fill ~-93 ~ ~137 ~-92 ~ ~137 minecraft:air
-setblock ~-93 ~ ~138 minecraft:air
-fill ~-89 ~ ~138 ~-89 ~3 ~138 minecraft:red_wool
-setblock ~-80 ~ ~138 minecraft:air
-setblock ~-79 ~ ~138 minecraft:cornflower
-setblock ~-92 ~ ~139 minecraft:air
-fill ~-89 ~ ~139 ~-89 ~3 ~139 minecraft:white_wool
-setblock ~-79 ~ ~139 minecraft:oxeye_daisy
-fill ~-89 ~ ~140 ~-89 ~3 ~140 minecraft:red_wool
-setblock ~-80 ~ ~140 minecraft:air
-fill ~-94 ~ ~141 ~-93 ~ ~142 minecraft:white_concrete
-fill ~-92 ~ ~141 ~-92 ~3 ~142 minecraft:red_concrete
-fill ~-91 ~ ~141 ~-90 ~ ~142 minecraft:white_concrete
-fill ~-89 ~ ~141 ~-89 ~4 ~142 minecraft:stripped_dark_oak_log
-fill ~-88 ~ ~141 ~-87 ~ ~142 minecraft:white_concrete
-fill ~-86 ~ ~141 ~-86 ~3 ~142 minecraft:red_concrete
-fill ~-85 ~ ~141 ~-84 ~ ~142 minecraft:white_concrete
-setblock ~-79 ~ ~141 minecraft:polished_andesite
-fill ~-94 ~ ~143 ~-94 ~ ~145 minecraft:dark_oak_fence
-fill ~-89 ~ ~143 ~-89 ~3 ~143 minecraft:red_wool

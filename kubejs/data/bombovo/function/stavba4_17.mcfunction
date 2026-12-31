@@ -1,3 +1,31 @@
+setblock ~-85 ~-1 ~140 minecraft:smooth_stone
+setblock ~-84 ~-1 ~140 minecraft:polished_andesite
+fill ~-83 ~-1 ~140 ~-83 ~-1 ~141 minecraft:andesite
+setblock ~-82 ~-1 ~140 minecraft:stone_bricks
+setblock ~-81 ~-1 ~140 minecraft:cobblestone
+fill ~-96 ~-1 ~141 ~-96 ~8 ~141 minecraft:air
+fill ~-94 ~-1 ~141 ~-84 ~-1 ~142 minecraft:polished_deepslate
+setblock ~-82 ~-1 ~141 minecraft:cobblestone
+setblock ~-81 ~-1 ~141 minecraft:stone_bricks
+fill ~-83 ~-1 ~142 ~-82 ~-1 ~142 minecraft:stone_bricks
+setblock ~-81 ~-1 ~142 minecraft:cracked_stone_bricks
+setblock ~-94 ~-1 ~143 minecraft:smooth_stone
+setblock ~-93 ~-1 ~143 minecraft:polished_andesite
+setblock ~-92 ~-1 ~143 minecraft:smooth_stone
+setblock ~-91 ~-1 ~143 minecraft:polished_andesite
+setblock ~-90 ~-1 ~143 minecraft:smooth_stone
+setblock ~-89 ~-1 ~143 minecraft:polished_andesite
+setblock ~-88 ~-1 ~143 minecraft:smooth_stone
+setblock ~-87 ~-1 ~143 minecraft:polished_andesite
+setblock ~-86 ~-1 ~143 minecraft:smooth_stone
+setblock ~-85 ~-1 ~143 minecraft:polished_andesite
+setblock ~-84 ~-1 ~143 minecraft:smooth_stone
+setblock ~-83 ~-1 ~143 minecraft:andesite
+fill ~-82 ~-1 ~143 ~-81 ~-1 ~144 minecraft:stone_bricks
+setblock ~-94 ~-1 ~144 minecraft:polished_andesite
+setblock ~-93 ~-1 ~144 minecraft:smooth_stone
+setblock ~-92 ~-1 ~144 minecraft:polished_andesite
+setblock ~-91 ~-1 ~144 minecraft:smooth_stone
 setblock ~-90 ~-1 ~144 minecraft:polished_andesite
 setblock ~-89 ~-1 ~144 minecraft:smooth_stone
 setblock ~-88 ~-1 ~144 minecraft:polished_andesite
@@ -7,11 +35,11 @@ setblock ~-85 ~-1 ~144 minecraft:smooth_stone
 setblock ~-84 ~-1 ~144 minecraft:polished_andesite
 setblock ~-83 ~-1 ~144 minecraft:stone_bricks
 setblock ~-94 ~-1 ~145 minecraft:smooth_stone
-fill ~-93 ~-1 ~145 ~-91 ~-1 ~145 minecraft:orange_concrete
+fill ~-93 ~-1 ~145 ~-91 ~-1 ~145 chipped:orange_glazed_terracotta_smooth_tiles
 setblock ~-90 ~-1 ~145 minecraft:smooth_stone
 setblock ~-89 ~-1 ~145 minecraft:polished_andesite
 setblock ~-88 ~-1 ~145 minecraft:smooth_stone
-fill ~-87 ~-1 ~145 ~-85 ~-1 ~145 minecraft:orange_concrete
+fill ~-87 ~-1 ~145 ~-85 ~-1 ~145 chipped:orange_glazed_terracotta_smooth_tiles
 setblock ~-84 ~-1 ~145 minecraft:smooth_stone
 setblock ~-83 ~-1 ~145 minecraft:cracked_stone_bricks
 setblock ~-82 ~-1 ~145 minecraft:stone_bricks
@@ -30,31 +58,3 @@ setblock ~-84 ~-1 ~146 minecraft:polished_andesite
 setblock ~-83 ~-1 ~146 minecraft:stone_bricks
 setblock ~-82 ~-1 ~146 minecraft:andesite
 setblock ~-81 ~-1 ~146 minecraft:stone_bricks
-fill ~-94 ~-1 ~147 ~-93 ~-1 ~147 minecraft:stone_bricks
-setblock ~-92 ~-1 ~147 minecraft:andesite
-fill ~-91 ~-1 ~147 ~-90 ~-1 ~147 minecraft:cobblestone
-setblock ~-89 ~-1 ~147 minecraft:andesite
-setblock ~-88 ~-1 ~147 minecraft:stone_bricks
-fill ~-87 ~-1 ~147 ~-87 ~-1 ~148 minecraft:andesite
-setblock ~-85 ~-1 ~147 minecraft:stone_bricks
-setblock ~-84 ~-1 ~147 minecraft:cracked_stone_bricks
-setblock ~-83 ~-1 ~147 minecraft:cobblestone
-setblock ~-82 ~-1 ~147 minecraft:cracked_stone_bricks
-setblock ~-81 ~-1 ~147 minecraft:cobblestone
-setblock ~-94 ~-1 ~148 minecraft:cobblestone
-fill ~-93 ~-1 ~148 ~-92 ~-1 ~148 minecraft:stone_bricks
-setblock ~-91 ~-1 ~148 minecraft:cracked_stone_bricks
-setblock ~-90 ~-1 ~148 minecraft:andesite
-fill ~-89 ~-1 ~148 ~-88 ~-1 ~148 minecraft:cobblestone
-fill ~-86 ~-1 ~148 ~-86 ~-1 ~149 minecraft:andesite
-setblock ~-85 ~-1 ~148 minecraft:cracked_stone_bricks
-fill ~-84 ~-1 ~148 ~-81 ~-1 ~149 minecraft:stone_bricks
-setblock ~-94 ~-1 ~149 minecraft:andesite
-setblock ~-93 ~-1 ~149 minecraft:rooted_dirt
-fill ~-92 ~-1 ~149 ~-92 ~-1 ~150 minecraft:stone_bricks
-setblock ~-91 ~-1 ~149 minecraft:cobblestone
-setblock ~-90 ~-1 ~149 minecraft:cracked_stone_bricks
-setblock ~-89 ~-1 ~149 minecraft:andesite
-fill ~-88 ~-1 ~149 ~-88 ~-1 ~150 minecraft:polished_andesite
-setblock ~-87 ~-1 ~149 minecraft:cracked_stone_bricks
-setblock ~-85 ~-1 ~149 minecraft:polished_andesite

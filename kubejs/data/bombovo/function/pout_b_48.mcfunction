@@ -39,7 +39,7 @@ setblock ~57 ~4 ~191 minecraft:dark_oak_fence
 setblock ~59 ~4 ~191 minecraft:dark_oak_fence
 fill ~27 ~4 ~193 ~27 ~5 ~193 minecraft:white_wool
 setblock ~26 ~4 ~197 minecraft:dark_oak_stairs[facing=east,half=top]
-fill ~77 ~4 ~198 ~77 ~6 ~201 minecraft:blue_concrete
+fill ~77 ~4 ~198 ~77 ~6 ~201 chipped:knitted_blue_wool
 fill ~27 ~4 ~201 ~27 ~5 ~201 minecraft:white_wool
 fill ~75 ~4 ~202 ~76 ~6 ~203 minecraft:iron_bars
 setblock ~77 ~4 ~202 minecraft:blue_terracotta

@@ -1,3 +1,31 @@
+setblock ~-56 ~ ~173 minecraft:poppy
+setblock ~-46 ~ ~173 minecraft:cornflower
+fill ~-91 ~ ~174 ~-91 ~ ~176 minecraft:dark_oak_fence
+setblock ~-59 ~ ~174 minecraft:cornflower
+fill ~-67 ~ ~175 ~-67 ~2 ~175 minecraft:polished_deepslate
+fill ~-66 ~ ~175 ~-66 ~2 ~177 chipped:rectangle_red_wool
+fill ~-65 ~ ~175 ~-65 ~2 ~175 minecraft:polished_deepslate
+setblock ~-60 ~ ~175 minecraft:poppy
+setblock ~-58 ~ ~175 chipped:rectangle_blue_wool
+fill ~-57 ~ ~175 ~-45 ~ ~175 minecraft:dark_oak_fence
+setblock ~-44 ~ ~175 chipped:rectangle_red_wool
+fill ~-88 ~ ~176 ~-88 ~ ~179 minecraft:air
+fill ~-86 ~ ~176 ~-86 ~ ~177 minecraft:air
+setblock ~-79 ~ ~176 minecraft:air
+fill ~-76 ~ ~176 ~-76 ~ ~180 minecraft:air
+setblock ~-75 ~ ~176 minecraft:dark_oak_fence
+fill ~-74 ~ ~176 ~-72 ~ ~176 minecraft:air
+fill ~-71 ~ ~176 ~-71 ~2 ~176 minecraft:stripped_dark_oak_log
+setblock ~-70 ~ ~176 minecraft:air
+fill ~-67 ~ ~176 ~-67 ~2 ~176 chipped:rectangle_red_wool
+fill ~-65 ~ ~176 ~-65 ~2 ~176 chipped:rectangle_red_wool
+setblock ~-63 ~ ~176 minecraft:air
+fill ~-61 ~ ~176 ~-61 ~2 ~176 minecraft:stripped_dark_oak_log
+fill ~-91 ~ ~177 ~-91 ~2 ~177 minecraft:stripped_dark_oak_log
+fill ~-90 ~ ~177 ~-90 ~ ~178 minecraft:air
+fill ~-87 ~ ~177 ~-87 ~ ~179 minecraft:air
+fill ~-85 ~ ~177 ~-83 ~ ~177 minecraft:air
+fill ~-77 ~ ~177 ~-77 ~ ~178 minecraft:air
 fill ~-75 ~ ~177 ~-75 ~2 ~177 minecraft:stripped_dark_oak_log
 setblock ~-74 ~ ~177 minecraft:air
 setblock ~-68 ~ ~177 minecraft:air
@@ -30,31 +58,3 @@ fill ~-87 ~ ~181 ~-87 ~2 ~181 minecraft:stripped_dark_oak_log
 fill ~-86 ~ ~181 ~-84 ~ ~181 minecraft:dark_oak_fence
 fill ~-83 ~ ~181 ~-83 ~2 ~181 minecraft:stripped_dark_oak_log
 fill ~-82 ~ ~181 ~-80 ~ ~181 minecraft:dark_oak_fence
-fill ~-79 ~ ~181 ~-79 ~2 ~181 minecraft:stripped_dark_oak_log
-fill ~-78 ~ ~181 ~-76 ~ ~181 minecraft:dark_oak_fence
-fill ~-75 ~ ~181 ~-75 ~2 ~181 minecraft:stripped_dark_oak_log
-setblock ~-74 ~ ~181 minecraft:dark_oak_fence
-fill ~-73 ~ ~181 ~-73 ~2 ~181 minecraft:stripped_dark_oak_log
-setblock ~-72 ~ ~181 minecraft:dark_oak_fence
-fill ~-71 ~ ~181 ~-71 ~8 ~181 minecraft:dark_oak_planks
-fill ~-70 ~ ~181 ~-62 ~3 ~181 minecraft:light_blue_wool
-fill ~-61 ~ ~181 ~-61 ~8 ~181 minecraft:dark_oak_planks
-fill ~-60 ~ ~181 ~-59 ~ ~181 minecraft:dark_oak_fence
-fill ~-90 ~ ~182 ~-90 ~10 ~182 minecraft:air
-fill ~-80 ~ ~182 ~-80 ~18 ~182 minecraft:air
-setblock ~-68 ~1 ~-83 minecraft:rose_bush[half=upper]
-setblock ~-67 ~1 ~-83 minecraft:peony[half=upper]
-setblock ~-66 ~1 ~-83 minecraft:rose_bush[half=upper]
-setblock ~-65 ~1 ~-83 minecraft:peony[half=upper]
-setblock ~-64 ~1 ~-83 minecraft:rose_bush[half=upper]
-setblock ~-62 ~1 ~-83 minecraft:rose_bush[half=upper]
-setblock ~-61 ~1 ~-83 minecraft:lilac[half=upper]
-setblock ~-60 ~1 ~-83 minecraft:rose_bush[half=upper]
-setblock ~-59 ~1 ~-83 minecraft:lilac[half=upper]
-setblock ~-58 ~1 ~-83 minecraft:rose_bush[half=upper]
-fill ~-69 ~1 ~-82 ~-69 ~2 ~-82 minecraft:dark_oak_fence
-setblock ~-68 ~1 ~-82 minecraft:peony[half=upper]
-setblock ~-67 ~1 ~-82 minecraft:rose_bush[half=upper]
-setblock ~-66 ~1 ~-82 minecraft:peony[half=upper]
-setblock ~-65 ~1 ~-82 minecraft:rose_bush[half=upper]
-setblock ~-64 ~1 ~-82 minecraft:peony[half=upper]

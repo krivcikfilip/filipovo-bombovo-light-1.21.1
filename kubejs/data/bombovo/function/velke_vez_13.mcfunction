@@ -19,26 +19,26 @@ fill ~-38 ~28 ~102 ~-38 ~29 ~102 minecraft:waxed_cut_copper
 fill ~-37 ~28 ~102 ~-37 ~29 ~102 minecraft:polished_deepslate
 fill ~-49 ~29 ~90 ~-49 ~30 ~90 minecraft:polished_deepslate
 fill ~-48 ~29 ~90 ~-48 ~30 ~90 minecraft:waxed_cut_copper
-setblock ~-47 ~29 ~90 minecraft:black_concrete
+setblock ~-47 ~29 ~90 chipped:knitted_black_wool
 fill ~-46 ~29 ~90 ~-44 ~30 ~90 minecraft:smooth_quartz
 setblock ~-43 ~29 ~90 minecraft:gold_block
 fill ~-42 ~29 ~90 ~-40 ~30 ~90 minecraft:smooth_quartz
-setblock ~-39 ~29 ~90 minecraft:black_concrete
-setblock ~-49 ~29 ~92 minecraft:black_concrete
-setblock ~-37 ~29 ~92 minecraft:black_concrete
+setblock ~-39 ~29 ~90 chipped:knitted_black_wool
+setblock ~-49 ~29 ~92 chipped:knitted_black_wool
+setblock ~-37 ~29 ~92 chipped:knitted_black_wool
 fill ~-49 ~29 ~93 ~-49 ~30 ~95 minecraft:smooth_quartz
 fill ~-37 ~29 ~93 ~-37 ~30 ~95 minecraft:smooth_quartz
 setblock ~-49 ~29 ~96 minecraft:gold_block
 setblock ~-37 ~29 ~96 minecraft:gold_block
 fill ~-49 ~29 ~97 ~-49 ~30 ~99 minecraft:smooth_quartz
 fill ~-37 ~29 ~97 ~-37 ~30 ~99 minecraft:smooth_quartz
-setblock ~-49 ~29 ~100 minecraft:black_concrete
-setblock ~-37 ~29 ~100 minecraft:black_concrete
-setblock ~-47 ~29 ~102 minecraft:black_concrete
+setblock ~-49 ~29 ~100 chipped:knitted_black_wool
+setblock ~-37 ~29 ~100 chipped:knitted_black_wool
+setblock ~-47 ~29 ~102 chipped:knitted_black_wool
 fill ~-46 ~29 ~102 ~-44 ~30 ~102 minecraft:smooth_quartz
 setblock ~-43 ~29 ~102 minecraft:gold_block
 fill ~-42 ~29 ~102 ~-40 ~30 ~102 minecraft:smooth_quartz
-setblock ~-39 ~29 ~102 minecraft:black_concrete
+setblock ~-39 ~29 ~102 chipped:knitted_black_wool
 setblock ~-47 ~30 ~90 minecraft:smooth_quartz
 setblock ~-43 ~30 ~90 minecraft:smooth_quartz
 setblock ~-39 ~30 ~90 minecraft:smooth_quartz

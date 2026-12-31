@@ -28,7 +28,7 @@ setblock ~-37 ~24 ~102 minecraft:polished_deepslate
 fill ~-48 ~25 ~90 ~-47 ~25 ~90 minecraft:stone_bricks
 setblock ~-46 ~25 ~90 minecraft:waxed_cut_copper
 fill ~-45 ~25 ~90 ~-44 ~25 ~90 minecraft:smooth_quartz
-setblock ~-43 ~25 ~90 minecraft:black_concrete
+setblock ~-43 ~25 ~90 chipped:knitted_black_wool
 fill ~-42 ~25 ~90 ~-41 ~25 ~90 minecraft:smooth_quartz
 setblock ~-40 ~25 ~90 minecraft:waxed_cut_copper
 fill ~-39 ~25 ~90 ~-38 ~25 ~90 minecraft:stone_bricks
@@ -39,6 +39,6 @@ setblock ~-37 ~25 ~93 minecraft:waxed_cut_copper
 fill ~-49 ~25 ~94 ~-49 ~25 ~95 minecraft:smooth_quartz
 fill ~-37 ~25 ~94 ~-37 ~25 ~95 minecraft:smooth_quartz
 fill ~-44 ~25 ~95 ~-42 ~25 ~95 minecraft:waxed_copper_block
-setblock ~-49 ~25 ~96 minecraft:black_concrete
+setblock ~-49 ~25 ~96 chipped:knitted_black_wool
 setblock ~-44 ~25 ~96 minecraft:waxed_copper_block
 fill ~-43 ~24 ~93 ~-43 ~25 ~93 minecraft:ladder[facing=south]

@@ -20,10 +20,10 @@ fill ~-83 ~13 ~96 ~-83 ~13 ~97 minecraft:waxed_oxidized_copper
 fill ~-69 ~13 ~96 ~-69 ~13 ~97 minecraft:waxed_oxidized_copper
 fill ~-84 ~13 ~97 ~-84 ~13 ~98 minecraft:waxed_oxidized_copper
 setblock ~-68 ~13 ~97 minecraft:waxed_oxidized_copper
-fill ~-73 ~13 ~98 ~-72 ~13 ~100 minecraft:white_concrete
+fill ~-73 ~13 ~98 ~-72 ~13 ~100 chipped:rectangle_white_wool
 setblock ~-84 ~13 ~99 minecraft:waxed_weathered_cut_copper
-setblock ~-74 ~13 ~99 minecraft:white_concrete
-setblock ~-71 ~13 ~99 minecraft:white_concrete
+setblock ~-74 ~13 ~99 chipped:rectangle_white_wool
+setblock ~-71 ~13 ~99 chipped:rectangle_white_wool
 fill ~-84 ~13 ~100 ~-84 ~13 ~101 minecraft:waxed_oxidized_copper
 fill ~-83 ~13 ~101 ~-83 ~13 ~103 minecraft:waxed_oxidized_copper
 fill ~-69 ~13 ~101 ~-68 ~13 ~101 minecraft:waxed_oxidized_copper

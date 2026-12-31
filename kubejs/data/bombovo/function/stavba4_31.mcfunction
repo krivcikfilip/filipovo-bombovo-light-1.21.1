@@ -1,3 +1,31 @@
+setblock ~-76 ~-1 ~179 minecraft:white_wool
+setblock ~-70 ~-1 ~179 minecraft:lime_wool
+setblock ~-69 ~-1 ~179 minecraft:light_blue_wool
+setblock ~-68 ~-1 ~179 minecraft:yellow_wool
+setblock ~-67 ~-1 ~179 minecraft:red_wool
+setblock ~-66 ~-1 ~179 minecraft:yellow_wool
+setblock ~-65 ~-1 ~179 minecraft:orange_wool
+setblock ~-64 ~-1 ~179 minecraft:yellow_wool
+setblock ~-63 ~-1 ~179 minecraft:light_blue_wool
+setblock ~-62 ~-1 ~179 minecraft:pink_wool
+setblock ~-90 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-89 ~-1 ~180 minecraft:white_wool
+setblock ~-88 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-87 ~-1 ~180 minecraft:white_wool
+setblock ~-86 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-85 ~-1 ~180 minecraft:white_wool
+setblock ~-84 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-83 ~-1 ~180 minecraft:white_wool
+setblock ~-82 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-81 ~-1 ~180 minecraft:white_wool
+setblock ~-80 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-79 ~-1 ~180 minecraft:white_wool
+setblock ~-78 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-77 ~-1 ~180 minecraft:white_wool
+setblock ~-76 ~-1 ~180 minecraft:light_blue_wool
+setblock ~-70 ~-1 ~180 minecraft:red_wool
+setblock ~-69 ~-1 ~180 minecraft:lime_wool
+setblock ~-68 ~-1 ~180 minecraft:light_blue_wool
 setblock ~-67 ~-1 ~180 minecraft:lime_wool
 setblock ~-66 ~-1 ~180 minecraft:red_wool
 setblock ~-65 ~-1 ~180 minecraft:lime_wool
@@ -30,31 +58,3 @@ setblock ~-67 ~ ~-82 minecraft:rose_bush[half=lower]
 setblock ~-66 ~ ~-82 minecraft:peony[half=lower]
 setblock ~-65 ~ ~-82 minecraft:rose_bush[half=lower]
 setblock ~-64 ~ ~-82 minecraft:peony[half=lower]
-setblock ~-63 ~ ~-82 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
-setblock ~-62 ~ ~-82 minecraft:lilac[half=lower]
-setblock ~-61 ~ ~-82 minecraft:rose_bush[half=lower]
-setblock ~-60 ~ ~-82 minecraft:lilac[half=lower]
-setblock ~-59 ~ ~-82 minecraft:rose_bush[half=lower]
-setblock ~-58 ~ ~-82 minecraft:lilac[half=lower]
-setblock ~-57 ~ ~-82 minecraft:polished_andesite
-setblock ~-28 ~ ~-82 minecraft:cornflower
-fill ~-27 ~ ~-82 ~-26 ~ ~-82 minecraft:allium
-setblock ~-22 ~ ~-82 minecraft:water_cauldron[level=3]
-fill ~-28 ~ ~-81 ~-28 ~ ~-80 minecraft:allium
-setblock ~-27 ~ ~-81 minecraft:cornflower
-setblock ~-26 ~ ~-81 minecraft:allium
-fill ~-69 ~ ~-80 ~-57 ~ ~-79 minecraft:air
-setblock ~-27 ~ ~-80 minecraft:allium
-setblock ~-26 ~ ~-80 minecraft:cornflower
-setblock ~-25 ~ ~-79 minecraft:polished_andesite
-setblock ~-22 ~ ~-79 minecraft:chiseled_stone_bricks
-fill ~-28 ~ ~-78 ~-25 ~ ~-77 minecraft:air
-fill ~-22 ~ ~-78 ~-19 ~ ~-77 minecraft:air
-setblock ~-68 ~ ~-77 minecraft:pink_tulip
-setblock ~-67 ~ ~-77 minecraft:white_tulip
-setblock ~-66 ~ ~-77 minecraft:pink_tulip
-setblock ~-65 ~ ~-77 minecraft:white_tulip
-fill ~-64 ~ ~-77 ~-62 ~ ~-77 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight]
-setblock ~-25 ~ ~-76 minecraft:chiseled_stone_bricks
-setblock ~-22 ~ ~-76 minecraft:chiseled_stone_bricks
-fill ~-28 ~ ~-75 ~-28 ~ ~-72 minecraft:white_tulip

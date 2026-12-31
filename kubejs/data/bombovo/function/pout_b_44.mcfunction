@@ -28,7 +28,7 @@ fill ~21 ~3 ~188 ~21 ~5 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
 fill ~31 ~3 ~188 ~31 ~5 ~188 minecraft:oak_leaves[distance=1,persistent=true]
 fill ~39 ~3 ~188 ~39 ~5 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
 fill ~77 ~3 ~189 ~77 ~5 ~189 minecraft:waxed_cut_copper
-fill ~77 ~3 ~190 ~77 ~5 ~194 minecraft:black_concrete
+fill ~77 ~3 ~190 ~77 ~5 ~194 chipped:knitted_black_wool
 fill ~27 ~3 ~192 ~27 ~5 ~192 minecraft:white_wool
 setblock ~27 ~3 ~193 minecraft:ochre_froglight
 fill ~77 ~3 ~195 ~77 ~5 ~195 minecraft:waxed_cut_copper

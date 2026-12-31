@@ -1,3 +1,29 @@
+fill ~-63 ~9 ~177 ~-63 ~11 ~177 minecraft:air
+fill ~-61 ~9 ~177 ~-61 ~11 ~177 minecraft:air
+fill ~-62 ~9 ~178 ~-62 ~11 ~178 minecraft:air
+fill ~-85 ~9 ~180 ~-85 ~14 ~180 minecraft:air
+setblock ~-91 ~9 ~181 minecraft:dark_oak_slab[type=bottom]
+fill ~-90 ~9 ~181 ~-90 ~10 ~181 minecraft:air
+fill ~-86 ~9 ~181 ~-86 ~11 ~183 minecraft:air
+setblock ~-75 ~9 ~181 minecraft:dark_oak_slab[type=bottom]
+fill ~-71 ~9 ~181 ~-61 ~9 ~181 minecraft:waxed_cut_copper_stairs[facing=north]
+fill ~-91 ~9 ~182 ~-91 ~9 ~183 minecraft:air
+fill ~-89 ~9 ~182 ~-89 ~9 ~183 minecraft:air
+fill ~-90 ~9 ~183 ~-90 ~10 ~183 minecraft:air
+fill ~-79 ~9 ~183 ~-79 ~17 ~183 minecraft:air
+fill ~-76 ~9 ~183 ~-75 ~9 ~184 minecraft:air
+fill ~-85 ~9 ~184 ~-85 ~11 ~184 minecraft:air
+fill ~-83 ~9 ~184 ~-83 ~11 ~184 minecraft:air
+setblock ~-74 ~9 ~184 minecraft:air
+fill ~-76 ~9 ~185 ~-76 ~10 ~185 minecraft:air
+fill ~107 ~10 ~-5 ~109 ~12 ~-5 minecraft:air
+fill ~102 ~10 ~-4 ~102 ~14 ~-2 minecraft:air
+fill ~106 ~10 ~-4 ~107 ~12 ~-4 minecraft:air
+fill ~109 ~10 ~-4 ~110 ~12 ~-4 minecraft:air
+setblock ~116 ~10 ~-4 minecraft:air
+fill ~118 ~10 ~-4 ~118 ~10 ~ minecraft:air
+fill ~101 ~10 ~-3 ~101 ~14 ~-3 minecraft:air
+fill ~103 ~10 ~-3 ~103 ~15 ~-2 minecraft:air
 fill ~106 ~10 ~-3 ~106 ~10 ~-1 minecraft:air
 fill ~110 ~10 ~-3 ~110 ~12 ~-2 minecraft:air
 fill ~117 ~10 ~-3 ~117 ~10 ~ minecraft:air
@@ -32,29 +58,3 @@ fill ~-81 ~10 ~184 ~-81 ~12 ~185 minecraft:air
 fill ~-79 ~10 ~184 ~-79 ~12 ~185 minecraft:air
 setblock ~-76 ~10 ~184 minecraft:air
 fill ~-80 ~10 ~185 ~-80 ~14 ~185 minecraft:air
-setblock ~-77 ~10 ~185 minecraft:air
-fill ~101 ~11 ~-5 ~103 ~13 ~-5 minecraft:air
-fill ~100 ~11 ~-4 ~101 ~13 ~-4 minecraft:air
-fill ~103 ~11 ~-4 ~104 ~15 ~-4 minecraft:air
-fill ~100 ~11 ~-3 ~100 ~13 ~-2 minecraft:air
-fill ~104 ~11 ~-3 ~106 ~13 ~-3 minecraft:air
-fill ~118 ~11 ~-3 ~118 ~12 ~-1 minecraft:air
-fill ~101 ~11 ~-2 ~101 ~12 ~2 minecraft:air
-fill ~104 ~11 ~-2 ~104 ~14 ~ minecraft:air
-fill ~106 ~11 ~-2 ~106 ~13 ~-2 minecraft:air
-fill ~117 ~11 ~-2 ~117 ~12 ~-2 minecraft:air
-fill ~119 ~11 ~-2 ~119 ~12 ~-2 minecraft:air
-fill ~102 ~11 ~-1 ~103 ~14 ~-1 minecraft:air
-fill ~102 ~11 ~ ~102 ~12 ~ minecraft:air
-fill ~105 ~11 ~ ~105 ~20 ~ minecraft:air
-fill ~102 ~11 ~2 ~102 ~12 ~3 minecraft:air
-fill ~-86 ~11 ~177 ~-84 ~13 ~177 minecraft:air
-fill ~-87 ~11 ~178 ~-86 ~13 ~178 minecraft:air
-fill ~-84 ~11 ~178 ~-83 ~13 ~178 minecraft:air
-fill ~-87 ~11 ~179 ~-87 ~13 ~180 minecraft:air
-fill ~-83 ~11 ~179 ~-83 ~13 ~180 minecraft:air
-setblock ~-79 ~11 ~179 minecraft:air
-fill ~-86 ~11 ~180 ~-86 ~13 ~180 minecraft:air
-fill ~-84 ~11 ~180 ~-84 ~13 ~180 minecraft:air
-setblock ~-80 ~11 ~180 minecraft:air
-fill ~-80 ~11 ~186 ~-80 ~15 ~188 minecraft:air

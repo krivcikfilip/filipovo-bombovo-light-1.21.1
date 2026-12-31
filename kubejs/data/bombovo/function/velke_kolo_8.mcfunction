@@ -7,8 +7,8 @@ setblock ~60 ~3 ~127 minecraft:dark_oak_stairs[facing=north,half=top]
 setblock ~60 ~3 ~128 minecraft:dark_oak_stairs[facing=south,half=top]
 setblock ~60 ~3 ~129 minecraft:stripped_dark_oak_log[axis=y]
 setblock ~63 ~3 ~130 minecraft:ochre_froglight
-setblock ~64 ~3 ~130 minecraft:white_concrete
-setblock ~79 ~3 ~130 minecraft:white_concrete
+setblock ~64 ~3 ~130 chipped:rectangle_white_wool
+setblock ~79 ~3 ~130 chipped:rectangle_white_wool
 setblock ~80 ~3 ~130 minecraft:ochre_froglight
 setblock ~65 ~3 ~132 minecraft:stripped_dark_oak_log[axis=y]
 setblock ~78 ~3 ~132 minecraft:stripped_dark_oak_log[axis=y]
@@ -21,5 +21,5 @@ setblock ~58 ~4 ~125 minecraft:pink_wool
 setblock ~59 ~4 ~125 minecraft:white_wool
 setblock ~60 ~4 ~125 minecraft:pink_wool
 setblock ~62 ~4 ~125 minecraft:smooth_quartz_stairs[facing=east]
-setblock ~63 ~4 ~125 minecraft:white_concrete
+setblock ~63 ~4 ~125 chipped:rectangle_white_wool
 setblock ~83 ~4 ~123 minecraft:lantern

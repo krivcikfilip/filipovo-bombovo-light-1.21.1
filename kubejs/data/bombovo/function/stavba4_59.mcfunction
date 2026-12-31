@@ -1,3 +1,29 @@
+setblock ~-48 ~32 ~164 minecraft:red_wool
+setblock ~-54 ~32 ~165 minecraft:white_wool
+setblock ~-48 ~32 ~165 minecraft:white_wool
+setblock ~-54 ~32 ~166 minecraft:red_wool
+setblock ~-48 ~32 ~166 minecraft:red_wool
+setblock ~-54 ~32 ~167 minecraft:white_wool
+setblock ~-48 ~32 ~167 minecraft:white_wool
+setblock ~-54 ~32 ~168 minecraft:red_wool
+setblock ~-48 ~32 ~168 minecraft:red_wool
+setblock ~-54 ~32 ~169 minecraft:white_wool
+setblock ~-48 ~32 ~169 minecraft:white_wool
+setblock ~-54 ~32 ~170 minecraft:red_wool
+setblock ~-53 ~32 ~170 minecraft:white_wool
+setblock ~-52 ~32 ~170 minecraft:red_wool
+setblock ~-51 ~32 ~170 minecraft:white_wool
+setblock ~-50 ~32 ~170 minecraft:red_wool
+setblock ~-49 ~32 ~170 minecraft:white_wool
+setblock ~-48 ~32 ~170 minecraft:red_wool
+fill ~-53 ~33 ~165 ~-53 ~34 ~165 minecraft:red_wool
+fill ~-52 ~33 ~165 ~-52 ~34 ~165 minecraft:white_wool
+fill ~-51 ~33 ~165 ~-51 ~34 ~165 minecraft:red_wool
+fill ~-50 ~33 ~165 ~-50 ~34 ~165 minecraft:white_wool
+fill ~-49 ~33 ~165 ~-49 ~34 ~165 minecraft:red_wool
+fill ~-53 ~33 ~166 ~-53 ~34 ~166 minecraft:white_wool
+fill ~-49 ~33 ~166 ~-49 ~34 ~166 minecraft:white_wool
+fill ~-53 ~33 ~167 ~-53 ~34 ~167 minecraft:red_wool
 fill ~-49 ~33 ~167 ~-49 ~34 ~167 minecraft:red_wool
 fill ~-53 ~33 ~168 ~-53 ~34 ~168 minecraft:white_wool
 fill ~-49 ~33 ~168 ~-49 ~34 ~168 minecraft:white_wool
@@ -32,29 +58,3 @@ setblock ~45 ~ ~26 plushie_buddies:plushie_fox[facing=east,offset=0]
 setblock ~43 ~ ~27 bombovo:plys_m_vydra[facing=north]
 setblock ~44 ~ ~27 bombovo:plys_m_kacenka[facing=north]
 setblock ~45 ~ ~27 bombovo:plys_m_tulen[facing=north]
-setblock ~-89 ~ ~137 minecraft:azalea
-setblock ~-93 ~ ~160 minecraft:azalea
-setblock ~-92 ~ ~160 minecraft:flowering_azalea
-setblock ~-87 ~ ~160 minecraft:azalea
-setblock ~-86 ~ ~160 minecraft:flowering_azalea
-setblock ~-70 ~ ~165 minecraft:azalea
-setblock ~-68 ~ ~165 minecraft:flowering_azalea
-setblock ~-64 ~ ~165 minecraft:flowering_azalea
-setblock ~-62 ~ ~165 minecraft:azalea
-setblock ~-64 ~ ~167 minecraft:orange_carpet
-setblock ~-67 ~ ~168 minecraft:red_carpet
-setblock ~-60 ~ ~168 minecraft:flowering_azalea
-setblock ~-65 ~ ~169 minecraft:pink_carpet
-setblock ~-66 ~ ~170 minecraft:pink_carpet
-setblock ~-65 ~ ~170 minecraft:light_blue_carpet
-setblock ~-67 ~ ~171 minecraft:lime_carpet
-setblock ~-62 ~ ~172 minecraft:pink_carpet
-setblock ~-63 ~ ~173 minecraft:yellow_carpet
-setblock ~-60 ~ ~173 minecraft:azalea
-setblock ~-62 ~ ~175 minecraft:orange_carpet
-setblock ~-63 ~ ~177 minecraft:lime_carpet
-setblock ~-60 ~ ~178 minecraft:flowering_azalea
-setblock ~-68 ~ ~180 minecraft:pink_carpet
-setblock ~-67 ~ ~180 minecraft:light_blue_carpet
-setblock ~-63 ~ ~180 minecraft:red_carpet
-setblock ~-22 ~1 ~-79 minecraft:potted_flowering_azalea_bush

@@ -2,7 +2,7 @@ fill ~39 ~4 ~209 ~39 ~6 ~209 minecraft:stone_bricks
 setblock ~45 ~4 ~209 minecraft:dark_oak_fence
 setblock ~57 ~4 ~209 minecraft:dark_oak_fence
 fill ~16 ~4 ~210 ~16 ~6 ~210 minecraft:stripped_dark_oak_log[axis=y]
-fill ~17 ~4 ~211 ~17 ~5 ~217 minecraft:black_concrete
+fill ~17 ~4 ~211 ~17 ~5 ~217 chipped:knitted_black_wool
 fill ~38 ~4 ~212 ~39 ~4 ~212 minecraft:polished_blackstone_brick_stairs[facing=north,half=top]
 fill ~38 ~4 ~216 ~39 ~4 ~216 minecraft:polished_blackstone_brick_stairs[facing=south,half=top]
 fill ~16 ~4 ~218 ~16 ~6 ~218 minecraft:stripped_dark_oak_log[axis=y]
@@ -50,9 +50,9 @@ setblock ~91 ~5 ~175 minecraft:stripped_mangrove_log
 fill ~66 ~5 ~176 ~66 ~6 ~176 minecraft:mangrove_planks
 fill ~67 ~5 ~176 ~83 ~6 ~176 minecraft:dark_oak_planks
 fill ~84 ~5 ~176 ~84 ~6 ~176 minecraft:mangrove_planks
-fill ~67 ~5 ~177 ~71 ~5 ~177 minecraft:white_concrete
-fill ~73 ~5 ~177 ~77 ~5 ~177 minecraft:white_concrete
-fill ~79 ~5 ~177 ~83 ~5 ~177 minecraft:white_concrete
+fill ~67 ~5 ~177 ~71 ~5 ~177 chipped:rectangle_white_wool
+fill ~73 ~5 ~177 ~77 ~5 ~177 chipped:rectangle_white_wool
+fill ~79 ~5 ~177 ~83 ~5 ~177 chipped:rectangle_white_wool
 setblock ~62 ~5 ~178 minecraft:cherry_leaves[distance=1,persistent=true]
 fill ~60 ~5 ~180 ~61 ~5 ~180 minecraft:cherry_leaves[distance=1,persistent=true]
 fill ~18 ~5 ~181 ~18 ~10 ~181 minecraft:stripped_dark_oak_log[axis=y]

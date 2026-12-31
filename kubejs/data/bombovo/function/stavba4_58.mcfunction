@@ -1,3 +1,29 @@
+setblock ~-50 ~26 ~165 minecraft:cracked_stone_bricks
+setblock ~-50 ~27 ~165 minecraft:stone_bricks
+setblock ~-53 ~27 ~166 minecraft:stone_bricks
+setblock ~-49 ~27 ~166 minecraft:stone_bricks
+setblock ~-53 ~27 ~167 minecraft:yellow_stained_glass
+fill ~-51 ~27 ~167 ~-51 ~28 ~167 minecraft:ochre_froglight
+setblock ~-49 ~27 ~167 minecraft:yellow_stained_glass
+setblock ~-53 ~27 ~168 minecraft:stone_bricks
+setblock ~-49 ~27 ~168 minecraft:stone_bricks
+fill ~-54 ~28 ~164 ~-48 ~28 ~166 minecraft:dark_oak_planks
+fill ~-54 ~28 ~167 ~-52 ~28 ~170 minecraft:dark_oak_planks
+fill ~-50 ~28 ~167 ~-48 ~28 ~170 minecraft:dark_oak_planks
+fill ~-51 ~28 ~168 ~-51 ~28 ~170 minecraft:dark_oak_planks
+fill ~-54 ~29 ~164 ~-54 ~30 ~164 minecraft:stripped_dark_oak_log
+fill ~-53 ~29 ~164 ~-49 ~29 ~164 minecraft:dark_oak_fence
+fill ~-48 ~29 ~164 ~-48 ~30 ~164 minecraft:stripped_dark_oak_log
+fill ~-54 ~29 ~165 ~-54 ~29 ~169 minecraft:dark_oak_fence
+fill ~-48 ~29 ~165 ~-48 ~29 ~169 minecraft:dark_oak_fence
+fill ~-54 ~29 ~170 ~-54 ~30 ~170 minecraft:stripped_dark_oak_log
+fill ~-53 ~29 ~170 ~-49 ~29 ~170 minecraft:dark_oak_fence
+fill ~-48 ~29 ~170 ~-48 ~30 ~170 minecraft:stripped_dark_oak_log
+setblock ~-55 ~31 ~163 minecraft:red_wool
+setblock ~-54 ~31 ~163 minecraft:white_wool
+setblock ~-53 ~31 ~163 minecraft:red_wool
+setblock ~-52 ~31 ~163 minecraft:white_wool
+setblock ~-51 ~31 ~163 minecraft:red_wool
 setblock ~-50 ~31 ~163 minecraft:white_wool
 setblock ~-49 ~31 ~163 minecraft:red_wool
 setblock ~-48 ~31 ~163 minecraft:white_wool
@@ -32,29 +58,3 @@ setblock ~-52 ~32 ~164 minecraft:red_wool
 setblock ~-51 ~32 ~164 minecraft:white_wool
 setblock ~-50 ~32 ~164 minecraft:red_wool
 setblock ~-49 ~32 ~164 minecraft:white_wool
-setblock ~-48 ~32 ~164 minecraft:red_wool
-setblock ~-54 ~32 ~165 minecraft:white_wool
-setblock ~-48 ~32 ~165 minecraft:white_wool
-setblock ~-54 ~32 ~166 minecraft:red_wool
-setblock ~-48 ~32 ~166 minecraft:red_wool
-setblock ~-54 ~32 ~167 minecraft:white_wool
-setblock ~-48 ~32 ~167 minecraft:white_wool
-setblock ~-54 ~32 ~168 minecraft:red_wool
-setblock ~-48 ~32 ~168 minecraft:red_wool
-setblock ~-54 ~32 ~169 minecraft:white_wool
-setblock ~-48 ~32 ~169 minecraft:white_wool
-setblock ~-54 ~32 ~170 minecraft:red_wool
-setblock ~-53 ~32 ~170 minecraft:white_wool
-setblock ~-52 ~32 ~170 minecraft:red_wool
-setblock ~-51 ~32 ~170 minecraft:white_wool
-setblock ~-50 ~32 ~170 minecraft:red_wool
-setblock ~-49 ~32 ~170 minecraft:white_wool
-setblock ~-48 ~32 ~170 minecraft:red_wool
-fill ~-53 ~33 ~165 ~-53 ~34 ~165 minecraft:red_wool
-fill ~-52 ~33 ~165 ~-52 ~34 ~165 minecraft:white_wool
-fill ~-51 ~33 ~165 ~-51 ~34 ~165 minecraft:red_wool
-fill ~-50 ~33 ~165 ~-50 ~34 ~165 minecraft:white_wool
-fill ~-49 ~33 ~165 ~-49 ~34 ~165 minecraft:red_wool
-fill ~-53 ~33 ~166 ~-53 ~34 ~166 minecraft:white_wool
-fill ~-49 ~33 ~166 ~-49 ~34 ~166 minecraft:white_wool
-fill ~-53 ~33 ~167 ~-53 ~34 ~167 minecraft:red_wool

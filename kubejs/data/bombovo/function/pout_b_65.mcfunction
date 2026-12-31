@@ -3,9 +3,9 @@ setblock ~49 ~11 ~223 minecraft:red_wool
 setblock ~53 ~11 ~223 minecraft:red_wool
 setblock ~54 ~11 ~223 minecraft:gold_block
 fill ~55 ~11 ~223 ~55 ~12 ~223 minecraft:yellow_terracotta
-fill ~68 ~11 ~223 ~68 ~13 ~223 minecraft:red_concrete
-fill ~72 ~11 ~223 ~72 ~13 ~223 minecraft:red_concrete
-fill ~69 ~11 ~224 ~71 ~13 ~224 minecraft:red_concrete
+fill ~68 ~11 ~223 ~68 ~13 ~223 chipped:rectangle_red_wool
+fill ~72 ~11 ~223 ~72 ~13 ~223 chipped:rectangle_red_wool
+fill ~69 ~11 ~224 ~71 ~13 ~224 chipped:rectangle_red_wool
 fill ~47 ~12 ~155 ~47 ~12 ~156 minecraft:waxed_copper_block
 fill ~48 ~12 ~155 ~54 ~12 ~156 minecraft:dark_oak_slab[type=bottom]
 fill ~55 ~12 ~155 ~55 ~12 ~156 minecraft:waxed_copper_block

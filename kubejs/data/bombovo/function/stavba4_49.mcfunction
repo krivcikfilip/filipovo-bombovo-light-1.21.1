@@ -1,7 +1,33 @@
-setblock ~-75 ~5 ~173 minecraft:red_concrete
-setblock ~-91 ~5 ~181 minecraft:white_concrete
-setblock ~-83 ~5 ~181 minecraft:red_concrete
-setblock ~-75 ~5 ~181 minecraft:white_concrete
+fill ~-94 ~5 ~152 ~-94 ~5 ~158 minecraft:waxed_cut_copper_slab[type=bottom]
+fill ~-96 ~5 ~153 ~-96 ~6 ~153 minecraft:air
+setblock ~-46 ~5 ~157 minecraft:ochre_froglight
+fill ~-46 ~5 ~158 ~-46 ~5 ~159 minecraft:waxed_cut_copper_slab[type=bottom]
+setblock ~-94 ~5 ~159 minecraft:dark_oak_slab[type=bottom]
+fill ~-94 ~5 ~160 ~-93 ~6 ~164 minecraft:air
+setblock ~-46 ~5 ~160 minecraft:ochre_froglight
+setblock ~-91 ~5 ~165 chipped:rectangle_white_wool
+setblock ~-83 ~5 ~165 chipped:rectangle_red_wool
+setblock ~-75 ~5 ~165 chipped:rectangle_white_wool
+fill ~-52 ~5 ~165 ~-52 ~7 ~165 minecraft:stone_bricks
+setblock ~-51 ~5 ~165 minecraft:cracked_stone_bricks
+setblock ~-50 ~5 ~165 minecraft:stone_bricks
+setblock ~-71 ~5 ~166 minecraft:dark_oak_planks
+fill ~-69 ~5 ~166 ~-68 ~5 ~166 minecraft:polished_blackstone_bricks
+setblock ~-67 ~5 ~166 minecraft:gold_block
+fill ~-66 ~5 ~166 ~-66 ~7 ~166 minecraft:polished_blackstone_bricks
+setblock ~-65 ~5 ~166 minecraft:gold_block
+fill ~-64 ~5 ~166 ~-63 ~5 ~166 minecraft:polished_blackstone_bricks
+setblock ~-61 ~5 ~166 minecraft:dark_oak_planks
+fill ~-53 ~5 ~166 ~-53 ~6 ~168 minecraft:stone_bricks
+fill ~-49 ~5 ~166 ~-49 ~6 ~167 minecraft:stone_bricks
+setblock ~-49 ~5 ~168 minecraft:mossy_stone_bricks
+setblock ~-52 ~5 ~169 minecraft:mossy_stone_bricks
+fill ~-51 ~5 ~169 ~-50 ~8 ~169 minecraft:stone_bricks
+setblock ~-91 ~5 ~173 chipped:rectangle_red_wool
+setblock ~-75 ~5 ~173 chipped:rectangle_red_wool
+setblock ~-91 ~5 ~181 chipped:rectangle_white_wool
+setblock ~-83 ~5 ~181 chipped:rectangle_red_wool
+setblock ~-75 ~5 ~181 chipped:rectangle_white_wool
 setblock ~-66 ~5 ~181 minecraft:light_blue_wool
 fill ~-65 ~5 ~181 ~-64 ~5 ~181 minecraft:white_wool
 fill ~-63 ~5 ~181 ~-63 ~7 ~181 minecraft:light_blue_wool
@@ -28,33 +54,7 @@ fill ~-98 ~6 ~161 ~-98 ~7 ~164 minecraft:air
 fill ~-97 ~6 ~162 ~-97 ~7 ~164 minecraft:air
 fill ~-95 ~6 ~162 ~-95 ~7 ~164 minecraft:air
 fill ~-96 ~6 ~163 ~-96 ~7 ~164 minecraft:air
-setblock ~-91 ~6 ~165 minecraft:red_concrete
+setblock ~-91 ~6 ~165 chipped:rectangle_red_wool
 setblock ~-83 ~6 ~165 minecraft:ochre_froglight
-setblock ~-75 ~6 ~165 minecraft:blue_concrete
+setblock ~-75 ~6 ~165 chipped:rectangle_blue_wool
 fill ~-51 ~6 ~165 ~-51 ~8 ~165 minecraft:stone_bricks
-setblock ~-50 ~6 ~165 minecraft:cracked_stone_bricks
-setblock ~-71 ~6 ~166 minecraft:ochre_froglight
-fill ~-69 ~6 ~166 ~-69 ~7 ~166 minecraft:black_concrete
-setblock ~-68 ~6 ~166 minecraft:yellow_concrete
-fill ~-67 ~6 ~166 ~-67 ~7 ~166 minecraft:black_concrete
-fill ~-65 ~6 ~166 ~-65 ~7 ~166 minecraft:black_concrete
-setblock ~-64 ~6 ~166 minecraft:yellow_concrete
-fill ~-63 ~6 ~166 ~-63 ~7 ~166 minecraft:black_concrete
-setblock ~-61 ~6 ~166 minecraft:ochre_froglight
-fill ~-49 ~6 ~168 ~-49 ~8 ~168 minecraft:stone_bricks
-fill ~-52 ~6 ~169 ~-52 ~8 ~169 minecraft:stone_bricks
-setblock ~-91 ~6 ~173 minecraft:ochre_froglight
-setblock ~-75 ~6 ~173 minecraft:ochre_froglight
-setblock ~-91 ~6 ~181 minecraft:yellow_concrete
-setblock ~-83 ~6 ~181 minecraft:ochre_froglight
-fill ~-82 ~6 ~181 ~-81 ~11 ~181 minecraft:air
-fill ~-76 ~6 ~181 ~-76 ~7 ~186 minecraft:air
-setblock ~-75 ~6 ~181 minecraft:lime_concrete
-fill ~-74 ~6 ~181 ~-73 ~7 ~182 minecraft:air
-fill ~-70 ~6 ~181 ~-70 ~7 ~181 minecraft:light_blue_wool
-fill ~-69 ~6 ~181 ~-66 ~6 ~181 minecraft:white_wool
-fill ~-65 ~6 ~181 ~-64 ~7 ~181 minecraft:light_blue_wool
-fill ~-84 ~6 ~182 ~-83 ~12 ~182 minecraft:air
-fill ~-81 ~6 ~182 ~-81 ~12 ~182 minecraft:air
-fill ~-75 ~6 ~182 ~-75 ~8 ~185 minecraft:air
-fill ~-72 ~6 ~182 ~-72 ~6 ~185 minecraft:air

@@ -2,7 +2,7 @@ fill ~-49 ~33 ~102 ~-49 ~35 ~102 minecraft:polished_deepslate
 fill ~-48 ~33 ~102 ~-47 ~35 ~102 minecraft:stone_bricks
 setblock ~-46 ~33 ~102 minecraft:waxed_cut_copper
 fill ~-45 ~33 ~102 ~-44 ~33 ~102 minecraft:smooth_quartz
-setblock ~-43 ~33 ~102 minecraft:black_concrete
+setblock ~-43 ~33 ~102 chipped:knitted_black_wool
 fill ~-42 ~33 ~102 ~-41 ~33 ~102 minecraft:smooth_quartz
 setblock ~-40 ~33 ~102 minecraft:waxed_cut_copper
 fill ~-39 ~33 ~102 ~-38 ~35 ~102 minecraft:stone_bricks

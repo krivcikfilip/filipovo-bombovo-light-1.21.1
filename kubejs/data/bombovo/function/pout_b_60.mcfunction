@@ -19,26 +19,26 @@ fill ~39 ~9 ~189 ~39 ~9 ~205 minecraft:dark_oak_slab[type=bottom]
 fill ~78 ~9 ~189 ~78 ~15 ~189 minecraft:waxed_cut_copper
 setblock ~79 ~9 ~189 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 fill ~32 ~9 ~191 ~35 ~9 ~192 minecraft:white_wool
-setblock ~78 ~9 ~191 minecraft:white_concrete
+setblock ~78 ~9 ~191 chipped:rectangle_white_wool
 fill ~32 ~9 ~193 ~35 ~9 ~194 minecraft:green_wool
-setblock ~77 ~9 ~193 minecraft:light_gray_concrete
+setblock ~77 ~9 ~193 chipped:knitted_light_gray_wool
 setblock ~79 ~9 ~193 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 fill ~77 ~9 ~194 ~77 ~10 ~195 minecraft:smooth_quartz
 fill ~32 ~9 ~195 ~35 ~9 ~196 minecraft:white_wool
-setblock ~78 ~9 ~195 minecraft:white_concrete
-setblock ~77 ~9 ~196 minecraft:light_gray_concrete
+setblock ~78 ~9 ~195 chipped:rectangle_white_wool
+setblock ~77 ~9 ~196 chipped:knitted_light_gray_wool
 fill ~32 ~9 ~197 ~35 ~9 ~198 minecraft:green_wool
-fill ~77 ~9 ~197 ~77 ~10 ~197 minecraft:black_concrete
+fill ~77 ~9 ~197 ~77 ~10 ~197 chipped:knitted_black_wool
 setblock ~79 ~9 ~197 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 fill ~32 ~9 ~199 ~35 ~9 ~200 minecraft:white_wool
-fill ~77 ~9 ~199 ~77 ~9 ~203 minecraft:black_concrete
-setblock ~78 ~9 ~199 minecraft:white_concrete
+fill ~77 ~9 ~199 ~77 ~9 ~203 chipped:knitted_black_wool
+setblock ~78 ~9 ~199 chipped:rectangle_white_wool
 fill ~32 ~9 ~201 ~35 ~9 ~202 minecraft:green_wool
 setblock ~79 ~9 ~201 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 fill ~75 ~9 ~202 ~76 ~9 ~202 minecraft:waxed_cut_copper_slab[type=bottom]
 fill ~32 ~9 ~203 ~35 ~9 ~204 minecraft:white_wool
 setblock ~76 ~9 ~203 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~78 ~9 ~203 minecraft:white_concrete
+setblock ~78 ~9 ~203 chipped:rectangle_white_wool
 fill ~32 ~9 ~205 ~35 ~9 ~205 minecraft:green_wool
 setblock ~79 ~9 ~205 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 fill ~20 ~9 ~206 ~20 ~10 ~206 minecraft:yellow_stained_glass_pane

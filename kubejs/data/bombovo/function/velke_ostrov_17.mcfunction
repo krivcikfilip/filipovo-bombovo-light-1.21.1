@@ -3,7 +3,7 @@ fill ~55 ~55 ~56 ~55 ~55 ~57 minecraft:smooth_sandstone
 fill ~56 ~55 ~56 ~56 ~55 ~58 minecraft:sandstone
 fill ~57 ~55 ~56 ~58 ~55 ~57 minecraft:smooth_sandstone
 fill ~59 ~55 ~56 ~59 ~55 ~58 minecraft:smooth_quartz
-fill ~60 ~55 ~56 ~60 ~55 ~58 minecraft:red_concrete
+fill ~60 ~55 ~56 ~60 ~55 ~58 chipped:rectangle_red_wool
 fill ~61 ~55 ~56 ~61 ~55 ~58 minecraft:smooth_quartz
 fill ~62 ~55 ~56 ~66 ~55 ~56 minecraft:grass_block
 fill ~67 ~55 ~56 ~72 ~55 ~56 minecraft:smooth_sandstone

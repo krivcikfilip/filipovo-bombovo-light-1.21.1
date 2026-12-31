@@ -1,3 +1,31 @@
+setblock ~-88 ~-1 ~157 minecraft:packed_mud
+setblock ~-87 ~-1 ~157 minecraft:coal_block
+setblock ~-86 ~-1 ~157 minecraft:packed_mud
+setblock ~-85 ~-1 ~157 minecraft:coal_block
+fill ~-84 ~-1 ~157 ~-83 ~-1 ~157 minecraft:stone_bricks
+fill ~-82 ~-1 ~157 ~-81 ~-1 ~157 minecraft:polished_andesite
+fill ~-79 ~-1 ~157 ~-79 ~-1 ~158 minecraft:grass_block
+fill ~-66 ~-1 ~157 ~-66 ~-1 ~158 minecraft:grass_block
+fill ~-65 ~-1 ~157 ~-64 ~-1 ~157 minecraft:stone_bricks
+setblock ~-63 ~-1 ~157 minecraft:cobblestone
+setblock ~-62 ~-1 ~157 minecraft:cracked_stone_bricks
+setblock ~-61 ~-1 ~157 minecraft:cobblestone
+fill ~-60 ~-1 ~157 ~-54 ~-1 ~157 minecraft:stone_bricks
+setblock ~-53 ~-1 ~157 minecraft:cobblestone
+setblock ~-52 ~-1 ~157 minecraft:polished_andesite
+setblock ~-51 ~-1 ~157 minecraft:stone_bricks
+fill ~-50 ~-1 ~157 ~-50 ~-1 ~158 minecraft:polished_andesite
+fill ~-49 ~-1 ~157 ~-46 ~-1 ~157 minecraft:stone_bricks
+fill ~-45 ~-1 ~157 ~-45 ~-1 ~158 minecraft:polished_andesite
+setblock ~-44 ~-1 ~157 minecraft:cobblestone
+setblock ~-94 ~-1 ~158 minecraft:andesite
+setblock ~-93 ~-1 ~158 minecraft:packed_mud
+setblock ~-92 ~-1 ~158 minecraft:moss_block
+setblock ~-91 ~-1 ~158 minecraft:packed_mud
+setblock ~-90 ~-1 ~158 minecraft:moss_block
+setblock ~-89 ~-1 ~158 minecraft:packed_mud
+setblock ~-88 ~-1 ~158 minecraft:moss_block
+setblock ~-87 ~-1 ~158 minecraft:packed_mud
 setblock ~-86 ~-1 ~158 minecraft:moss_block
 setblock ~-85 ~-1 ~158 minecraft:packed_mud
 setblock ~-84 ~-1 ~158 minecraft:cracked_stone_bricks
@@ -25,36 +53,8 @@ fill ~-47 ~-1 ~158 ~-47 ~-1 ~159 minecraft:andesite
 setblock ~-46 ~-1 ~158 minecraft:stone_bricks
 setblock ~-44 ~-1 ~158 minecraft:stone_bricks
 setblock ~-94 ~-1 ~159 minecraft:cracked_stone_bricks
-setblock ~-93 ~-1 ~159 minecraft:black_concrete
+setblock ~-93 ~-1 ~159 minecraft:coal_block
 setblock ~-92 ~-1 ~159 minecraft:packed_mud
-setblock ~-91 ~-1 ~159 minecraft:black_concrete
+setblock ~-91 ~-1 ~159 minecraft:coal_block
 setblock ~-90 ~-1 ~159 minecraft:packed_mud
-setblock ~-89 ~-1 ~159 minecraft:black_concrete
-setblock ~-88 ~-1 ~159 minecraft:packed_mud
-setblock ~-87 ~-1 ~159 minecraft:black_concrete
-setblock ~-86 ~-1 ~159 minecraft:packed_mud
-setblock ~-85 ~-1 ~159 minecraft:black_concrete
-fill ~-84 ~-1 ~159 ~-84 ~-1 ~160 minecraft:stone_bricks
-setblock ~-83 ~-1 ~159 minecraft:cracked_stone_bricks
-setblock ~-81 ~-1 ~159 minecraft:cobblestone
-setblock ~-80 ~-1 ~159 minecraft:andesite
-fill ~-79 ~-1 ~159 ~-79 ~-1 ~162 minecraft:stone_bricks
-setblock ~-78 ~-1 ~159 minecraft:cracked_stone_bricks
-setblock ~-77 ~-1 ~159 minecraft:stone_bricks
-setblock ~-76 ~-1 ~159 minecraft:cracked_stone_bricks
-fill ~-75 ~-1 ~159 ~-74 ~-1 ~159 minecraft:polished_andesite
-fill ~-73 ~-1 ~159 ~-72 ~-1 ~159 minecraft:stone_bricks
-setblock ~-71 ~-1 ~159 minecraft:polished_andesite
-fill ~-69 ~-1 ~159 ~-68 ~-1 ~159 minecraft:stone_bricks
-setblock ~-67 ~-1 ~159 minecraft:andesite
-fill ~-66 ~-1 ~159 ~-66 ~-1 ~160 minecraft:stone_bricks
-fill ~-65 ~-1 ~159 ~-64 ~-1 ~159 minecraft:andesite
-setblock ~-63 ~-1 ~159 minecraft:cracked_stone_bricks
-setblock ~-62 ~-1 ~159 minecraft:cobblestone
-setblock ~-61 ~-1 ~159 minecraft:cracked_stone_bricks
-setblock ~-60 ~-1 ~159 minecraft:andesite
-fill ~-59 ~-1 ~159 ~-58 ~-1 ~159 minecraft:cracked_stone_bricks
-setblock ~-57 ~-1 ~159 minecraft:polished_andesite
-setblock ~-56 ~-1 ~159 minecraft:stone_bricks
-setblock ~-55 ~-1 ~159 minecraft:polished_andesite
-setblock ~-54 ~-1 ~159 minecraft:stone_bricks
+setblock ~-89 ~-1 ~159 minecraft:coal_block

@@ -16,7 +16,7 @@ fill ~-85 ~8 ~97 ~-85 ~8 ~101 minecraft:dark_oak_planks
 setblock ~-76 ~8 ~97 minecraft:stripped_dark_oak_log
 fill ~-67 ~8 ~97 ~-67 ~8 ~101 minecraft:dark_oak_planks
 fill ~-66 ~8 ~97 ~-66 ~8 ~101 minecraft:dark_oak_slab[type=top]
-fill ~-78 ~8 ~99 ~-77 ~8 ~99 minecraft:gray_concrete
+fill ~-78 ~8 ~99 ~-77 ~8 ~99 chipped:knitted_gray_wool
 setblock ~-76 ~8 ~99 minecraft:gold_block
 setblock ~-76 ~8 ~101 minecraft:stripped_dark_oak_log
 fill ~-85 ~8 ~102 ~-85 ~8 ~104 minecraft:dark_oak_slab[type=top]

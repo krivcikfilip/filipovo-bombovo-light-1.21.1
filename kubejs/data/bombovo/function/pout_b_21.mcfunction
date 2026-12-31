@@ -1,6 +1,6 @@
-setblock ~69 ~-1 ~193 minecraft:yellow_concrete
-fill ~70 ~-1 ~193 ~71 ~-1 ~193 minecraft:black_concrete
-fill ~72 ~-1 ~193 ~72 ~-1 ~194 minecraft:yellow_concrete
+setblock ~69 ~-1 ~193 chipped:yellow_glazed_terracotta_smooth_tiles
+fill ~70 ~-1 ~193 ~71 ~-1 ~193 chipped:black_glazed_terracotta_smooth_tiles
+fill ~72 ~-1 ~193 ~72 ~-1 ~194 chipped:yellow_glazed_terracotta_smooth_tiles
 setblock ~73 ~-1 ~193 minecraft:polished_deepslate
 setblock ~74 ~-1 ~193 minecraft:andesite
 setblock ~75 ~-1 ~193 minecraft:smooth_stone
@@ -26,9 +26,9 @@ setblock ~63 ~-1 ~194 minecraft:smooth_stone
 setblock ~64 ~-1 ~194 minecraft:andesite
 setblock ~65 ~-1 ~194 minecraft:stone
 setblock ~66 ~-1 ~194 minecraft:polished_deepslate
-setblock ~67 ~-1 ~194 minecraft:black_concrete
+setblock ~67 ~-1 ~194 chipped:black_glazed_terracotta_smooth_tiles
 fill ~69 ~-1 ~194 ~71 ~-1 ~194 minecraft:smooth_stone
-fill ~73 ~-1 ~194 ~73 ~-1 ~195 minecraft:black_concrete
+fill ~73 ~-1 ~194 ~73 ~-1 ~195 chipped:black_glazed_terracotta_smooth_tiles
 setblock ~74 ~-1 ~194 minecraft:polished_deepslate
 setblock ~75 ~-1 ~194 minecraft:andesite
 setblock ~39 ~-1 ~195 minecraft:polished_andesite
@@ -52,9 +52,9 @@ setblock ~62 ~-1 ~195 minecraft:smooth_stone
 setblock ~63 ~-1 ~195 minecraft:polished_andesite
 fill ~64 ~-1 ~195 ~64 ~-1 ~197 minecraft:smooth_stone
 fill ~65 ~-1 ~195 ~65 ~-1 ~199 minecraft:polished_deepslate
-fill ~66 ~-1 ~195 ~67 ~-1 ~195 minecraft:yellow_concrete
+fill ~66 ~-1 ~195 ~67 ~-1 ~195 chipped:yellow_glazed_terracotta_smooth_tiles
 fill ~68 ~-1 ~195 ~72 ~-1 ~195 minecraft:polished_andesite
-setblock ~74 ~-1 ~195 minecraft:black_concrete
+setblock ~74 ~-1 ~195 chipped:black_glazed_terracotta_smooth_tiles
 fill ~75 ~-1 ~195 ~75 ~-1 ~199 minecraft:polished_deepslate
 fill ~77 ~-1 ~195 ~82 ~-1 ~195 minecraft:dark_oak_planks
 setblock ~26 ~-1 ~196 minecraft:grass_block

@@ -7,9 +7,9 @@ setblock ~64 ~-1 ~201 minecraft:andesite
 setblock ~65 ~-1 ~201 minecraft:smooth_stone
 setblock ~66 ~-1 ~201 minecraft:andesite
 setblock ~67 ~-1 ~201 minecraft:polished_deepslate
-fill ~69 ~-1 ~201 ~70 ~-1 ~201 minecraft:black_concrete
-setblock ~71 ~-1 ~201 minecraft:yellow_concrete
-setblock ~72 ~-1 ~201 minecraft:black_concrete
+fill ~69 ~-1 ~201 ~70 ~-1 ~201 chipped:black_glazed_terracotta_smooth_tiles
+setblock ~71 ~-1 ~201 chipped:yellow_glazed_terracotta_smooth_tiles
+setblock ~72 ~-1 ~201 chipped:black_glazed_terracotta_smooth_tiles
 setblock ~73 ~-1 ~201 minecraft:polished_deepslate
 fill ~74 ~-1 ~201 ~74 ~-1 ~203 minecraft:smooth_stone
 fill ~75 ~-1 ~201 ~75 ~-1 ~203 minecraft:stone

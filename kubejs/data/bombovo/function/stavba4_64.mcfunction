@@ -1,35 +1,40 @@
-setblock ~-51 ~23 ~170 minecraft:lantern[hanging=true]
-setblock ~-51 ~18 ~164 minecraft:lantern[hanging=true]
-setblock ~-51 ~13 ~170 minecraft:lantern[hanging=true]
-setblock ~-51 ~8 ~164 minecraft:lantern[hanging=true]
-setblock ~110 ~7 ~-4 minecraft:lantern[hanging=false]
-setblock ~116 ~7 ~-4 minecraft:lantern[hanging=false]
-setblock ~97 ~7 ~-3 minecraft:lantern[hanging=false]
-setblock ~110 ~7 ~4 minecraft:lantern[hanging=false]
-setblock ~116 ~7 ~4 minecraft:lantern[hanging=false]
-setblock ~97 ~6 ~3 minecraft:lantern[hanging=false]
-setblock ~56 ~5 ~-50 minecraft:lantern[hanging=false]
-setblock ~7 ~5 ~-21 minecraft:lantern[hanging=false]
-setblock ~-21 ~5 ~-7 minecraft:lantern[hanging=false]
-setblock ~76 ~5 ~-7 minecraft:lantern[hanging=false]
-setblock ~117 ~5 ~ minecraft:lantern[hanging=false]
-setblock ~-76 ~5 ~7 minecraft:lantern[hanging=false]
-setblock ~21 ~5 ~7 minecraft:lantern[hanging=false]
-setblock ~-7 ~5 ~21 minecraft:lantern[hanging=false]
-setblock ~4 ~5 ~76 minecraft:lantern[hanging=false]
-setblock ~10 ~5 ~95 minecraft:lantern[hanging=false]
-setblock ~43 ~5 ~109 minecraft:lantern[hanging=false]
-setblock ~-69 ~3 ~-82 minecraft:lantern[hanging=false]
-setblock ~-57 ~3 ~-82 minecraft:lantern[hanging=false]
-setblock ~-25 ~3 ~-79 minecraft:lantern[hanging=false]
-setblock ~-84 ~3 ~16 minecraft:lantern[hanging=false]
-setblock ~-79 ~3 ~141 minecraft:lantern
-setblock ~-79 ~3 ~150 minecraft:lantern
-setblock ~-63 ~3 ~156 minecraft:lantern
-setblock ~-57 ~3 ~156 minecraft:lantern
-setblock ~-79 ~3 ~158 minecraft:lantern
-setblock ~-73 ~3 ~158 minecraft:lantern
-setblock ~-59 ~3 ~166 minecraft:lantern
-setblock ~-51 ~3 ~170 minecraft:lantern[hanging=true]
-setblock ~-73 ~2 ~176 minecraft:lantern[hanging=true]
-setblock ~44 ~1 ~24 minecraft:lantern[hanging=false]
+data merge block ~56 ~4 ~-49 {front_text:{messages:['"↑ Nether"','"↖ End"','"↓ Aether"','"→ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~3 ~-49 {front_text:{messages:['"← Radnice"','"↓ Tržiště"','"← Nádraží"','"↗ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~2 ~-49 {front_text:{messages:['"↓ Aréna"','"↓ Síň hrdinů"','"← Hospoda"','"↓ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~1 ~-49 {front_text:{messages:['"↓ Pouť"','"↙ Hřiště"','"↙ Plyšárna"','"↙ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~4 ~-51 {front_text:{messages:['"↓ Nether"','"↘ End"','"↑ Aether"','"← Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~3 ~-51 {front_text:{messages:['"→ Radnice"','"↑ Tržiště"','"→ Nádraží"','"↙ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~2 ~-51 {front_text:{messages:['"↑ Aréna"','"↑ Síň hrdinů"','"→ Hospoda"','"↑ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~56 ~1 ~-51 {front_text:{messages:['"↑ Pouť"','"↗ Hřiště"','"↗ Plyšárna"','"↗ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~77 ~4 ~-7 {front_text:{messages:['"→ Nether"','"↗ End"','"↗ Aether"','"→ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~77 ~3 ~-7 {front_text:{messages:['"↗ Radnice"','"↑ Tržiště"','"↑ Nádraží"','"→ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~77 ~2 ~-7 {front_text:{messages:['"↖ Aréna"','"← Síň hrdinů"','"↑ Hospoda"','"← Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~77 ~1 ~-7 {front_text:{messages:['"← Pouť"','"↖ Hřiště"','"↖ Plyšárna"','"↖ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~75 ~4 ~-7 {front_text:{messages:['"← Nether"','"↙ End"','"↙ Aether"','"← Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~75 ~3 ~-7 {front_text:{messages:['"↙ Radnice"','"↓ Tržiště"','"↓ Nádraží"','"← Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~75 ~2 ~-7 {front_text:{messages:['"↘ Aréna"','"→ Síň hrdinů"','"↓ Hospoda"','"→ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~75 ~1 ~-7 {front_text:{messages:['"→ Pouť"','"↘ Hřiště"','"↘ Plyšárna"','"↘ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~4 ~-6 {front_text:{messages:['"↑ Nether"','"↖ End"','"↖ Aether"','"↑ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~3 ~-6 {front_text:{messages:['"↖ Radnice"','"← Tržiště"','"← Nádraží"','"↑ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~2 ~-6 {front_text:{messages:['"↙ Aréna"','"↓ Síň hrdinů"','"← Hospoda"','"↓ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~1 ~-6 {front_text:{messages:['"↓ Pouť"','"↙ Hřiště"','"↙ Plyšárna"','"↙ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~4 ~-8 {front_text:{messages:['"↓ Nether"','"↘ End"','"↘ Aether"','"↓ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~3 ~-8 {front_text:{messages:['"↘ Radnice"','"→ Tržiště"','"→ Nádraží"','"↓ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~2 ~-8 {front_text:{messages:['"↗ Aréna"','"↑ Síň hrdinů"','"→ Hospoda"','"↑ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~76 ~1 ~-8 {front_text:{messages:['"↑ Pouť"','"↗ Hřiště"','"↗ Plyšárna"','"↗ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~44 ~4 ~109 {front_text:{messages:['"→ Nether"','"→ End"','"→ Aether"','"→ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~44 ~3 ~109 {front_text:{messages:['"→ Radnice"','"→ Tržiště"','"↗ Nádraží"','"→ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~44 ~2 ~109 {front_text:{messages:['"↑ Aréna"','"↓ Síň hrdinů"','"↗ Hospoda"','"→ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~44 ~1 ~109 {front_text:{messages:['"← Pouť"','"↖ Hřiště"','"↑ Plyšárna"','"↑ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~42 ~4 ~109 {front_text:{messages:['"← Nether"','"← End"','"← Aether"','"← Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~42 ~3 ~109 {front_text:{messages:['"← Radnice"','"← Tržiště"','"↙ Nádraží"','"← Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~42 ~2 ~109 {front_text:{messages:['"↓ Aréna"','"↑ Síň hrdinů"','"↙ Hospoda"','"← Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~42 ~1 ~109 {front_text:{messages:['"→ Pouť"','"↘ Hřiště"','"↓ Plyšárna"','"↓ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~4 ~110 {front_text:{messages:['"↑ Nether"','"↑ End"','"↑ Aether"','"↑ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~3 ~110 {front_text:{messages:['"↑ Radnice"','"↑ Tržiště"','"↖ Nádraží"','"↑ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~2 ~110 {front_text:{messages:['"← Aréna"','"→ Síň hrdinů"','"↖ Hospoda"','"↑ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~1 ~110 {front_text:{messages:['"↓ Pouť"','"↙ Hřiště"','"← Plyšárna"','"← Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~4 ~108 {front_text:{messages:['"↓ Nether"','"↓ End"','"↓ Aether"','"↓ Twilight"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~3 ~108 {front_text:{messages:['"↓ Radnice"','"↓ Tržiště"','"↘ Nádraží"','"↓ Kosmodrom"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~2 ~108 {front_text:{messages:['"→ Aréna"','"← Síň hrdinů"','"↘ Hospoda"','"↓ Kovárna"'],color:"white",has_glowing_text:1b},is_waxed:1b}
+data merge block ~43 ~1 ~108 {front_text:{messages:['"↑ Pouť"','"↗ Hřiště"','"→ Plyšárna"','"→ Stavitel"'],color:"white",has_glowing_text:1b},is_waxed:1b}

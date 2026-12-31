@@ -3,7 +3,7 @@ setblock ~-66 ~9 ~98 minecraft:stone_brick_wall
 setblock ~-86 ~9 ~99 minecraft:iron_bars
 fill ~-85 ~9 ~99 ~-85 ~9 ~101 minecraft:waxed_weathered_cut_copper
 fill ~-77 ~9 ~99 ~-76 ~9 ~100 minecraft:gold_block
-setblock ~-75 ~9 ~99 minecraft:white_concrete
+setblock ~-75 ~9 ~99 chipped:rectangle_white_wool
 setblock ~-66 ~9 ~99 minecraft:iron_bars
 setblock ~-86 ~9 ~100 minecraft:stone_brick_wall
 setblock ~-66 ~9 ~100 minecraft:stone_brick_wall

@@ -45,10 +45,10 @@ fill ~52 ~-1 ~168 ~52 ~-1 ~169 minecraft:andesite
 fill ~53 ~-1 ~168 ~53 ~-1 ~169 minecraft:stone_bricks
 setblock ~54 ~-1 ~168 minecraft:polished_andesite
 fill ~62 ~-1 ~168 ~63 ~-1 ~168 minecraft:packed_mud
-fill ~64 ~-1 ~168 ~64 ~-1 ~173 minecraft:white_concrete
+fill ~64 ~-1 ~168 ~64 ~-1 ~173 chipped:white_glazed_terracotta_smooth_tiles
 fill ~65 ~-1 ~168 ~85 ~-1 ~168 minecraft:packed_mud
-setblock ~86 ~-1 ~168 minecraft:black_concrete
-setblock ~87 ~-1 ~168 minecraft:white_concrete
+setblock ~86 ~-1 ~168 chipped:black_glazed_terracotta_smooth_tiles
+setblock ~87 ~-1 ~168 chipped:white_glazed_terracotta_smooth_tiles
 fill ~88 ~-1 ~168 ~89 ~-1 ~168 minecraft:packed_mud
 fill ~29 ~-1 ~169 ~30 ~-1 ~169 minecraft:smooth_stone
 setblock ~31 ~-1 ~169 minecraft:stone_bricks

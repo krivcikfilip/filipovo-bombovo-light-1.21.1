@@ -1,9 +1,9 @@
 setblock ~91 ~1 ~169 minecraft:stripped_mangrove_log
-fill ~92 ~1 ~169 ~92 ~5 ~171 minecraft:white_concrete
+fill ~92 ~1 ~169 ~92 ~5 ~171 chipped:rectangle_white_wool
 fill ~56 ~1 ~170 ~56 ~4 ~170 minecraft:dark_oak_fence
 fill ~91 ~1 ~170 ~91 ~1 ~174 minecraft:mangrove_planks
 fill ~43 ~1 ~173 ~43 ~7 ~173 minecraft:stripped_dark_oak_log[axis=y]
-fill ~92 ~1 ~173 ~92 ~5 ~175 minecraft:white_concrete
+fill ~92 ~1 ~173 ~92 ~5 ~175 chipped:rectangle_white_wool
 fill ~18 ~1 ~174 ~18 ~3 ~174 minecraft:stripped_dark_oak_log[axis=y]
 fill ~20 ~1 ~174 ~20 ~3 ~174 minecraft:stripped_dark_oak_log[axis=y]
 fill ~40 ~1 ~174 ~40 ~3 ~174 minecraft:stripped_dark_oak_log[axis=y]
@@ -22,17 +22,17 @@ fill ~73 ~1 ~176 ~77 ~1 ~176 minecraft:dark_oak_stairs[facing=south,half=bottom]
 fill ~79 ~1 ~176 ~83 ~1 ~176 minecraft:dark_oak_stairs[facing=south,half=bottom]
 setblock ~88 ~1 ~176 minecraft:hay_block[axis=x]
 fill ~66 ~1 ~177 ~66 ~7 ~177 minecraft:stripped_dark_oak_log[axis=y]
-fill ~67 ~1 ~177 ~68 ~3 ~177 minecraft:white_concrete
+fill ~67 ~1 ~177 ~68 ~3 ~177 chipped:rectangle_white_wool
 setblock ~69 ~1 ~177 minecraft:red_wool
-fill ~70 ~1 ~177 ~71 ~3 ~177 minecraft:white_concrete
+fill ~70 ~1 ~177 ~71 ~3 ~177 chipped:rectangle_white_wool
 fill ~72 ~1 ~177 ~72 ~7 ~177 minecraft:stripped_dark_oak_log[axis=y]
-fill ~73 ~1 ~177 ~74 ~3 ~177 minecraft:white_concrete
+fill ~73 ~1 ~177 ~74 ~3 ~177 chipped:rectangle_white_wool
 setblock ~75 ~1 ~177 minecraft:red_wool
-fill ~76 ~1 ~177 ~77 ~3 ~177 minecraft:white_concrete
+fill ~76 ~1 ~177 ~77 ~3 ~177 chipped:rectangle_white_wool
 fill ~78 ~1 ~177 ~78 ~7 ~177 minecraft:stripped_dark_oak_log[axis=y]
-fill ~79 ~1 ~177 ~80 ~3 ~177 minecraft:white_concrete
+fill ~79 ~1 ~177 ~80 ~3 ~177 chipped:rectangle_white_wool
 setblock ~81 ~1 ~177 minecraft:red_wool
-fill ~82 ~1 ~177 ~83 ~3 ~177 minecraft:white_concrete
+fill ~82 ~1 ~177 ~83 ~3 ~177 chipped:rectangle_white_wool
 fill ~84 ~1 ~177 ~84 ~7 ~177 minecraft:stripped_dark_oak_log[axis=y]
 setblock ~66 ~1 ~178 minecraft:dark_oak_fence
 setblock ~72 ~1 ~178 minecraft:dark_oak_fence
@@ -46,7 +46,7 @@ fill ~56 ~1 ~182 ~56 ~4 ~182 minecraft:dark_oak_fence
 fill ~21 ~1 ~183 ~23 ~1 ~183 minecraft:stone_brick_slab[type=bottom]
 setblock ~25 ~1 ~183 minecraft:stone_brick_slab[type=bottom]
 fill ~26 ~1 ~183 ~26 ~3 ~183 minecraft:prismarine_bricks
-fill ~27 ~1 ~183 ~33 ~3 ~183 minecraft:black_concrete
+fill ~27 ~1 ~183 ~33 ~3 ~183 chipped:knitted_black_wool
 fill ~34 ~1 ~183 ~34 ~3 ~183 minecraft:prismarine_bricks
 fill ~35 ~1 ~183 ~35 ~3 ~183 minecraft:mossy_cobblestone
 setblock ~39 ~1 ~183 minecraft:stone_brick_slab[type=bottom]

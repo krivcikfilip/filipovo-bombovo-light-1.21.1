@@ -10,8 +10,8 @@ setblock ~51 ~-1 ~169 minecraft:andesite
 setblock ~54 ~-1 ~169 minecraft:stone_bricks
 fill ~62 ~-1 ~169 ~63 ~-1 ~169 minecraft:coarse_dirt
 fill ~65 ~-1 ~169 ~85 ~-1 ~169 minecraft:coarse_dirt
-setblock ~86 ~-1 ~169 minecraft:white_concrete
-setblock ~87 ~-1 ~169 minecraft:black_concrete
+setblock ~86 ~-1 ~169 chipped:white_glazed_terracotta_smooth_tiles
+setblock ~87 ~-1 ~169 chipped:black_glazed_terracotta_smooth_tiles
 fill ~88 ~-1 ~169 ~89 ~-1 ~169 minecraft:coarse_dirt
 setblock ~24 ~-1 ~170 minecraft:waxed_chiseled_copper
 fill ~26 ~-1 ~170 ~27 ~-1 ~170 minecraft:stone_bricks
@@ -43,8 +43,8 @@ setblock ~53 ~-1 ~170 minecraft:smooth_stone
 fill ~54 ~-1 ~170 ~54 ~-1 ~174 minecraft:polished_andesite
 fill ~62 ~-1 ~170 ~63 ~-1 ~170 minecraft:packed_mud
 fill ~65 ~-1 ~170 ~85 ~-1 ~170 minecraft:packed_mud
-setblock ~86 ~-1 ~170 minecraft:black_concrete
-setblock ~87 ~-1 ~170 minecraft:white_concrete
+setblock ~86 ~-1 ~170 chipped:black_glazed_terracotta_smooth_tiles
+setblock ~87 ~-1 ~170 chipped:white_glazed_terracotta_smooth_tiles
 fill ~88 ~-1 ~170 ~89 ~-1 ~170 minecraft:packed_mud
 setblock ~25 ~-1 ~171 minecraft:andesite
 setblock ~26 ~-1 ~171 minecraft:cracked_stone_bricks

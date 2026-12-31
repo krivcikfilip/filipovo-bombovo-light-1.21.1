@@ -45,16 +45,16 @@ setblock ~50 ~7 ~223 minecraft:waxed_copper_block
 setblock ~52 ~7 ~223 minecraft:waxed_copper_block
 fill ~53 ~7 ~223 ~55 ~7 ~223 minecraft:white_wool
 fill ~56 ~7 ~223 ~56 ~8 ~223 minecraft:gold_block
-fill ~46 ~8 ~155 ~46 ~9 ~156 minecraft:red_concrete
+fill ~46 ~8 ~155 ~46 ~9 ~156 chipped:rectangle_red_wool
 fill ~47 ~8 ~155 ~47 ~8 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~48 ~8 ~155 ~48 ~8 ~156 minecraft:red_concrete
+fill ~48 ~8 ~155 ~48 ~8 ~156 chipped:rectangle_red_wool
 fill ~49 ~8 ~155 ~49 ~8 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~50 ~8 ~155 ~50 ~8 ~156 minecraft:red_concrete
+fill ~50 ~8 ~155 ~50 ~8 ~156 chipped:rectangle_red_wool
 fill ~51 ~8 ~155 ~51 ~8 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~52 ~8 ~155 ~52 ~8 ~156 minecraft:red_concrete
+fill ~52 ~8 ~155 ~52 ~8 ~156 chipped:rectangle_red_wool
 fill ~53 ~8 ~155 ~53 ~8 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~54 ~8 ~155 ~54 ~8 ~156 minecraft:red_concrete
+fill ~54 ~8 ~155 ~54 ~8 ~156 chipped:rectangle_red_wool
 fill ~55 ~8 ~155 ~55 ~8 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~56 ~8 ~155 ~56 ~9 ~156 minecraft:red_concrete
+fill ~56 ~8 ~155 ~56 ~9 ~156 chipped:rectangle_red_wool
 setblock ~49 ~8 ~164 supplementaries:rope[down=false,east=true,knot=true,north=false,south=false,up=true,waterlogged=false,west=false]
 fill ~50 ~8 ~164 ~52 ~8 ~164 supplementaries:rope[down=false,east=true,knot=false,north=false,south=false,up=false,waterlogged=false,west=true]

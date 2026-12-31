@@ -31,7 +31,7 @@ fill ~32 ~8 ~189 ~35 ~8 ~189 minecraft:dark_oak_planks
 fill ~36 ~8 ~189 ~37 ~8 ~190 minecraft:green_wool
 fill ~77 ~8 ~189 ~77 ~10 ~189 minecraft:waxed_cut_copper
 setblock ~39 ~8 ~190 minecraft:gold_block
-fill ~77 ~8 ~190 ~77 ~9 ~192 minecraft:black_concrete
+fill ~77 ~8 ~190 ~77 ~9 ~192 chipped:knitted_black_wool
 fill ~30 ~8 ~191 ~31 ~8 ~192 minecraft:white_wool
 fill ~36 ~8 ~191 ~37 ~8 ~192 minecraft:white_wool
 setblock ~39 ~8 ~191 minecraft:waxed_copper_bulb[lit=true,powered=false]
@@ -44,14 +44,14 @@ setblock ~39 ~8 ~194 minecraft:green_wool
 fill ~30 ~8 ~195 ~31 ~8 ~196 minecraft:white_wool
 fill ~36 ~8 ~195 ~37 ~8 ~196 minecraft:white_wool
 setblock ~39 ~8 ~195 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~77 ~8 ~195 minecraft:light_gray_concrete
+setblock ~77 ~8 ~195 chipped:knitted_light_gray_wool
 setblock ~28 ~8 ~196 minecraft:light[level=14]
 setblock ~39 ~8 ~196 minecraft:green_wool
 setblock ~77 ~8 ~196 minecraft:smooth_quartz
 fill ~30 ~8 ~197 ~31 ~8 ~198 minecraft:green_wool
 fill ~36 ~8 ~197 ~37 ~8 ~198 minecraft:green_wool
 setblock ~39 ~8 ~197 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~77 ~8 ~197 ~77 ~8 ~200 minecraft:black_concrete
+fill ~77 ~8 ~197 ~77 ~8 ~200 chipped:knitted_black_wool
 setblock ~39 ~8 ~198 minecraft:green_wool
 fill ~30 ~8 ~199 ~31 ~8 ~200 minecraft:white_wool
 fill ~36 ~8 ~199 ~37 ~8 ~200 minecraft:white_wool

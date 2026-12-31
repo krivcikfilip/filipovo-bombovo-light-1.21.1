@@ -7,9 +7,9 @@ fill ~78 ~2 ~189 ~79 ~8 ~189 minecraft:waxed_cut_copper
 fill ~80 ~2 ~189 ~80 ~4 ~189 minecraft:waxed_copper_grate
 setblock ~81 ~2 ~189 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 fill ~77 ~2 ~190 ~77 ~2 ~194 minecraft:waxed_cut_copper
-fill ~78 ~2 ~190 ~78 ~4 ~191 minecraft:light_gray_concrete
+fill ~78 ~2 ~190 ~78 ~4 ~191 chipped:knitted_light_gray_wool
 fill ~29 ~2 ~193 ~29 ~4 ~193 minecraft:dark_oak_planks
-fill ~29 ~2 ~194 ~29 ~4 ~200 minecraft:black_concrete
+fill ~29 ~2 ~194 ~29 ~4 ~200 chipped:knitted_black_wool
 setblock ~77 ~2 ~195 minecraft:waxed_copper_block
 fill ~77 ~2 ~196 ~77 ~4 ~197 minecraft:blue_terracotta
 fill ~80 ~2 ~197 ~80 ~4 ~197 minecraft:waxed_copper_grate
@@ -48,7 +48,7 @@ fill ~38 ~2 ~219 ~38 ~2 ~220 minecraft:dark_oak_planks
 fill ~39 ~2 ~219 ~39 ~3 ~220 minecraft:yellow_stained_glass
 fill ~68 ~2 ~219 ~68 ~4 ~219 minecraft:smooth_quartz
 fill ~72 ~2 ~219 ~72 ~4 ~219 minecraft:smooth_quartz
-fill ~58 ~2 ~220 ~62 ~4 ~220 minecraft:black_concrete
+fill ~58 ~2 ~220 ~62 ~4 ~220 chipped:knitted_black_wool
 fill ~67 ~2 ~220 ~67 ~4 ~220 minecraft:smooth_quartz
 fill ~73 ~2 ~220 ~73 ~4 ~222 minecraft:smooth_quartz
 fill ~17 ~2 ~221 ~19 ~2 ~221 minecraft:dark_oak_planks

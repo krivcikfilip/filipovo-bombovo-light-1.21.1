@@ -26,7 +26,7 @@ fill ~78 ~5 ~194 ~78 ~5 ~196 minecraft:waxed_cut_copper
 setblock ~39 ~5 ~195 minecraft:waxed_copper_bulb[lit=true,powered=false]
 setblock ~39 ~5 ~196 minecraft:green_wool
 setblock ~39 ~5 ~197 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~77 ~5 ~197 ~77 ~7 ~197 minecraft:blue_concrete
+fill ~77 ~5 ~197 ~77 ~7 ~197 chipped:knitted_blue_wool
 setblock ~80 ~5 ~197 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 setblock ~39 ~5 ~198 minecraft:green_wool
 fill ~78 ~5 ~198 ~78 ~5 ~200 minecraft:waxed_cut_copper
@@ -36,7 +36,7 @@ setblock ~29 ~5 ~201 minecraft:gold_block
 setblock ~39 ~5 ~201 minecraft:waxed_copper_bulb[lit=true,powered=false]
 setblock ~80 ~5 ~201 minecraft:waxed_cut_copper_stairs[facing=west,half=bottom]
 setblock ~39 ~5 ~202 minecraft:green_wool
-fill ~77 ~5 ~202 ~77 ~6 ~204 minecraft:blue_concrete
+fill ~77 ~5 ~202 ~77 ~6 ~204 chipped:knitted_blue_wool
 fill ~78 ~5 ~202 ~78 ~5 ~204 minecraft:waxed_cut_copper
 setblock ~39 ~5 ~203 minecraft:waxed_copper_bulb[lit=true,powered=false]
 fill ~29 ~5 ~204 ~38 ~5 ~204 minecraft:stripped_dark_oak_log[axis=x]

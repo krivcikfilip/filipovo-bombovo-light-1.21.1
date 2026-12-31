@@ -104,42 +104,42 @@ setblock ~54 ~61 ~64 minecraft:cocoa[age=2,facing=east]
 setblock ~55 ~61 ~64 minecraft:stripped_jungle_log[axis=y]
 setblock ~56 ~61 ~64 minecraft:cocoa[age=2,facing=west]
 setblock ~58 ~61 ~64 minecraft:jungle_leaves[distance=7,persistent=true]
-setblock ~59 ~62 ~40 minecraft:purple_concrete
+setblock ~59 ~62 ~40 chipped:rectangle_purple_wool
 fill ~60 ~62 ~40 ~60 ~63 ~40 minecraft:gold_block
-setblock ~61 ~62 ~40 minecraft:purple_concrete
-fill ~56 ~62 ~41 ~58 ~62 ~41 minecraft:purple_concrete
-fill ~62 ~62 ~41 ~64 ~62 ~41 minecraft:purple_concrete
+setblock ~61 ~62 ~40 chipped:rectangle_purple_wool
+fill ~56 ~62 ~41 ~58 ~62 ~41 chipped:rectangle_purple_wool
+fill ~62 ~62 ~41 ~64 ~62 ~41 chipped:rectangle_purple_wool
 setblock ~55 ~62 ~42 minecraft:gold_block
-fill ~56 ~62 ~42 ~56 ~63 ~42 minecraft:purple_concrete
-fill ~64 ~62 ~42 ~64 ~63 ~42 minecraft:purple_concrete
+fill ~56 ~62 ~42 ~56 ~63 ~42 chipped:rectangle_purple_wool
+fill ~64 ~62 ~42 ~64 ~63 ~42 chipped:rectangle_purple_wool
 setblock ~65 ~62 ~42 minecraft:gold_block
-fill ~54 ~62 ~43 ~55 ~62 ~43 minecraft:purple_concrete
-fill ~65 ~62 ~43 ~66 ~62 ~43 minecraft:purple_concrete
-fill ~54 ~62 ~44 ~54 ~62 ~45 minecraft:purple_concrete
-fill ~66 ~62 ~44 ~66 ~62 ~45 minecraft:purple_concrete
-setblock ~53 ~62 ~46 minecraft:purple_concrete
-setblock ~67 ~62 ~46 minecraft:purple_concrete
+fill ~54 ~62 ~43 ~55 ~62 ~43 chipped:rectangle_purple_wool
+fill ~65 ~62 ~43 ~66 ~62 ~43 chipped:rectangle_purple_wool
+fill ~54 ~62 ~44 ~54 ~62 ~45 chipped:rectangle_purple_wool
+fill ~66 ~62 ~44 ~66 ~62 ~45 chipped:rectangle_purple_wool
+setblock ~53 ~62 ~46 chipped:rectangle_purple_wool
+setblock ~67 ~62 ~46 chipped:rectangle_purple_wool
 setblock ~53 ~62 ~47 minecraft:gold_block
 setblock ~60 ~62 ~47 minecraft:gold_block
 setblock ~67 ~62 ~47 minecraft:gold_block
-setblock ~53 ~62 ~48 minecraft:purple_concrete
-setblock ~67 ~62 ~48 minecraft:purple_concrete
+setblock ~53 ~62 ~48 chipped:rectangle_purple_wool
+setblock ~67 ~62 ~48 chipped:rectangle_purple_wool
 fill ~73 ~62 ~48 ~73 ~62 ~52 minecraft:jungle_leaves[distance=7,persistent=true]
-fill ~54 ~62 ~49 ~54 ~62 ~51 minecraft:purple_concrete
-fill ~66 ~62 ~49 ~66 ~62 ~51 minecraft:purple_concrete
+fill ~54 ~62 ~49 ~54 ~62 ~51 chipped:rectangle_purple_wool
+fill ~66 ~62 ~49 ~66 ~62 ~51 chipped:rectangle_purple_wool
 fill ~72 ~62 ~49 ~72 ~62 ~51 minecraft:jungle_leaves[distance=7,persistent=true]
 fill ~74 ~62 ~49 ~74 ~62 ~51 minecraft:jungle_leaves[distance=7,persistent=true]
 setblock ~71 ~62 ~50 minecraft:jungle_leaves[distance=7,persistent=true]
 setblock ~75 ~62 ~50 minecraft:jungle_leaves[distance=7,persistent=true]
-setblock ~55 ~62 ~51 minecraft:purple_concrete
-setblock ~65 ~62 ~51 minecraft:purple_concrete
+setblock ~55 ~62 ~51 chipped:rectangle_purple_wool
+setblock ~65 ~62 ~51 chipped:rectangle_purple_wool
 setblock ~55 ~62 ~52 minecraft:gold_block
-fill ~56 ~62 ~52 ~56 ~62 ~53 minecraft:purple_concrete
-fill ~64 ~62 ~52 ~64 ~62 ~53 minecraft:purple_concrete
+fill ~56 ~62 ~52 ~56 ~62 ~53 chipped:rectangle_purple_wool
+fill ~64 ~62 ~52 ~64 ~62 ~53 chipped:rectangle_purple_wool
 setblock ~65 ~62 ~52 minecraft:gold_block
 setblock ~48 ~62 ~53 minecraft:jungle_leaves[distance=7,persistent=true]
-fill ~57 ~62 ~53 ~58 ~62 ~53 minecraft:purple_concrete
-fill ~62 ~62 ~53 ~63 ~62 ~53 minecraft:purple_concrete
+fill ~57 ~62 ~53 ~58 ~62 ~53 chipped:rectangle_purple_wool
+fill ~62 ~62 ~53 ~63 ~62 ~53 chipped:rectangle_purple_wool
 setblock ~71 ~62 ~53 minecraft:jungle_leaves[distance=7,persistent=true]
 setblock ~46 ~62 ~54 minecraft:jungle_leaves[distance=7,persistent=true]
 setblock ~50 ~62 ~54 minecraft:jungle_leaves[distance=7,persistent=true]
@@ -163,10 +163,10 @@ fill ~54 ~62 ~63 ~54 ~62 ~65 minecraft:jungle_leaves[distance=7,persistent=true]
 fill ~56 ~62 ~63 ~56 ~62 ~65 minecraft:jungle_leaves[distance=7,persistent=true]
 setblock ~53 ~62 ~64 minecraft:jungle_leaves[distance=7,persistent=true]
 setblock ~57 ~62 ~64 minecraft:jungle_leaves[distance=7,persistent=true]
-fill ~57 ~63 ~41 ~59 ~63 ~41 minecraft:purple_concrete
+fill ~57 ~63 ~41 ~59 ~63 ~41 chipped:rectangle_purple_wool
 setblock ~60 ~63 ~41 minecraft:gold_block
-fill ~61 ~63 ~41 ~63 ~63 ~41 minecraft:purple_concrete
-setblock ~55 ~63 ~43 minecraft:purple_concrete
+fill ~61 ~63 ~41 ~63 ~63 ~41 chipped:rectangle_purple_wool
+setblock ~55 ~63 ~43 chipped:rectangle_purple_wool
 setblock ~60 ~62 ~46 minecraft:end_rod[facing=north]
 setblock ~59 ~62 ~47 minecraft:end_rod[facing=west]
 setblock ~61 ~62 ~47 minecraft:end_rod[facing=east]

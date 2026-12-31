@@ -1,3 +1,29 @@
+fill ~-80 ~12 ~189 ~-80 ~14 ~189 minecraft:air
+fill ~103 ~13 ~-7 ~105 ~15 ~-7 minecraft:air
+fill ~102 ~13 ~-6 ~103 ~15 ~-6 minecraft:air
+fill ~105 ~13 ~-6 ~106 ~17 ~-6 minecraft:air
+fill ~106 ~13 ~-5 ~106 ~18 ~-4 minecraft:air
+fill ~101 ~13 ~-2 ~101 ~13 ~-1 minecraft:air
+fill ~118 ~13 ~ ~120 ~13 ~1 minecraft:air
+fill ~106 ~13 ~1 ~106 ~20 ~1 minecraft:air
+setblock ~121 ~13 ~1 minecraft:air
+fill ~102 ~13 ~2 ~103 ~13 ~2 minecraft:air
+fill ~105 ~13 ~2 ~105 ~19 ~2 minecraft:air
+setblock ~117 ~13 ~4 minecraft:air
+fill ~-53 ~13 ~167 ~-53 ~13 ~168 minecraft:stone_bricks
+fill ~-51 ~13 ~167 ~-51 ~16 ~167 minecraft:air
+setblock ~-49 ~13 ~167 minecraft:stone_bricks
+setblock ~-50 ~13 ~169 minecraft:stone_bricks
+setblock ~-53 ~13 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
+setblock ~-49 ~13 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
+fill ~-81 ~13 ~177 ~-81 ~15 ~178 minecraft:air
+fill ~-77 ~13 ~177 ~-77 ~15 ~178 minecraft:air
+fill ~-80 ~13 ~178 ~-80 ~15 ~179 minecraft:air
+fill ~-78 ~13 ~178 ~-78 ~15 ~179 minecraft:air
+fill ~-79 ~13 ~179 ~-79 ~15 ~179 minecraft:air
+fill ~-77 ~13 ~183 ~-77 ~17 ~185 minecraft:air
+fill ~-78 ~13 ~184 ~-78 ~17 ~184 minecraft:air
+fill ~-76 ~13 ~184 ~-76 ~17 ~184 minecraft:air
 fill ~-81 ~13 ~185 ~-81 ~14 ~185 minecraft:air
 fill ~-79 ~13 ~185 ~-79 ~16 ~185 minecraft:air
 fill ~102 ~14 ~-5 ~103 ~15 ~-5 minecraft:air
@@ -18,43 +44,17 @@ fill ~-52 ~14 ~165 ~-50 ~14 ~165 minecraft:waxed_cut_copper
 fill ~-53 ~14 ~166 ~-53 ~14 ~168 minecraft:waxed_cut_copper
 fill ~-49 ~14 ~166 ~-49 ~14 ~168 minecraft:waxed_cut_copper
 fill ~-52 ~14 ~169 ~-50 ~14 ~169 minecraft:waxed_cut_copper
-setblock ~-53 ~14 ~170 minecraft:white_concrete
-fill ~-52 ~14 ~170 ~-52 ~14 ~172 minecraft:orange_concrete
-setblock ~-51 ~14 ~170 minecraft:white_concrete
-fill ~-50 ~14 ~170 ~-50 ~14 ~172 minecraft:orange_concrete
-setblock ~-49 ~14 ~170 minecraft:white_concrete
-setblock ~-53 ~14 ~171 minecraft:orange_concrete
-setblock ~-51 ~14 ~171 minecraft:orange_concrete
-setblock ~-49 ~14 ~171 minecraft:orange_concrete
-setblock ~-53 ~14 ~172 minecraft:white_concrete
-setblock ~-51 ~14 ~172 minecraft:white_concrete
-setblock ~-49 ~14 ~172 minecraft:white_concrete
+setblock ~-53 ~14 ~170 chipped:cubed_white_wool
+fill ~-52 ~14 ~170 ~-52 ~14 ~172 chipped:cubed_orange_wool
+setblock ~-51 ~14 ~170 chipped:cubed_white_wool
+fill ~-50 ~14 ~170 ~-50 ~14 ~172 chipped:cubed_orange_wool
+setblock ~-49 ~14 ~170 chipped:cubed_white_wool
+setblock ~-53 ~14 ~171 chipped:cubed_orange_wool
+setblock ~-51 ~14 ~171 chipped:cubed_orange_wool
+setblock ~-49 ~14 ~171 chipped:cubed_orange_wool
+setblock ~-53 ~14 ~172 chipped:cubed_white_wool
+setblock ~-51 ~14 ~172 chipped:cubed_white_wool
+setblock ~-49 ~14 ~172 chipped:cubed_white_wool
 fill ~-80 ~14 ~181 ~-80 ~18 ~181 minecraft:air
 fill ~-81 ~14 ~182 ~-81 ~18 ~182 minecraft:air
 fill ~-79 ~14 ~182 ~-76 ~16 ~182 minecraft:air
-fill ~-80 ~14 ~183 ~-80 ~18 ~183 minecraft:air
-fill ~-78 ~14 ~183 ~-78 ~17 ~183 minecraft:air
-fill ~-76 ~14 ~183 ~-75 ~16 ~183 minecraft:air
-fill ~-79 ~14 ~184 ~-79 ~17 ~184 minecraft:air
-fill ~-75 ~14 ~184 ~-75 ~16 ~185 minecraft:air
-fill ~-78 ~14 ~185 ~-78 ~16 ~185 minecraft:air
-fill ~-76 ~14 ~185 ~-76 ~16 ~186 minecraft:air
-fill ~-77 ~14 ~186 ~-77 ~16 ~186 minecraft:air
-fill ~106 ~15 ~-7 ~107 ~17 ~-7 minecraft:air
-fill ~107 ~15 ~-6 ~108 ~17 ~-6 minecraft:air
-fill ~108 ~15 ~-5 ~108 ~17 ~-4 minecraft:air
-fill ~102 ~15 ~-4 ~102 ~15 ~-3 minecraft:air
-fill ~107 ~15 ~-4 ~107 ~18 ~-1 minecraft:air
-fill ~106 ~15 ~-3 ~106 ~18 ~-2 minecraft:air
-fill ~108 ~15 ~-2 ~108 ~19 ~-2 minecraft:air
-fill ~104 ~15 ~-1 ~104 ~19 ~ minecraft:air
-setblock ~120 ~15 ~2 minecraft:air
-fill ~-52 ~15 ~165 ~-52 ~18 ~165 minecraft:stone_bricks
-setblock ~-51 ~15 ~165 minecraft:andesite
-fill ~-50 ~15 ~165 ~-50 ~18 ~165 minecraft:stone_bricks
-fill ~-53 ~15 ~166 ~-53 ~18 ~166 minecraft:stone_bricks
-fill ~-49 ~15 ~166 ~-49 ~15 ~168 minecraft:stone_bricks
-setblock ~-53 ~15 ~167 minecraft:andesite
-fill ~-53 ~15 ~168 ~-53 ~18 ~168 minecraft:stone_bricks
-fill ~-52 ~15 ~169 ~-50 ~18 ~169 minecraft:stone_bricks
-fill ~-81 ~15 ~180 ~-79 ~17 ~180 minecraft:air

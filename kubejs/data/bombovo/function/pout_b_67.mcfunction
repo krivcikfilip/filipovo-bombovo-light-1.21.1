@@ -2,10 +2,10 @@ setblock ~49 ~12 ~223 minecraft:waxed_copper_bulb[lit=true,powered=false]
 fill ~50 ~12 ~223 ~52 ~12 ~223 minecraft:gold_block
 setblock ~53 ~12 ~223 minecraft:waxed_copper_bulb[lit=true,powered=false]
 setblock ~54 ~12 ~223 minecraft:yellow_terracotta
-fill ~78 ~13 ~190 ~78 ~14 ~192 minecraft:white_concrete
-fill ~78 ~13 ~194 ~78 ~14 ~196 minecraft:white_concrete
-fill ~78 ~13 ~198 ~78 ~14 ~200 minecraft:white_concrete
-fill ~78 ~13 ~202 ~78 ~14 ~204 minecraft:white_concrete
+fill ~78 ~13 ~190 ~78 ~14 ~192 chipped:rectangle_white_wool
+fill ~78 ~13 ~194 ~78 ~14 ~196 chipped:rectangle_white_wool
+fill ~78 ~13 ~198 ~78 ~14 ~200 chipped:rectangle_white_wool
+fill ~78 ~13 ~202 ~78 ~14 ~204 chipped:rectangle_white_wool
 setblock ~39 ~13 ~209 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
 fill ~21 ~13 ~210 ~24 ~13 ~210 minecraft:dark_oak_fence
 setblock ~25 ~13 ~210 minecraft:waxed_oxidized_cut_copper

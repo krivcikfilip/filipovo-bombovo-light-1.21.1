@@ -34,7 +34,7 @@ setblock ~89 ~31 ~32 minecraft:polished_blackstone
 setblock ~89 ~31 ~33 minecraft:crimson_planks
 fill ~89 ~31 ~34 ~89 ~31 ~36 minecraft:polished_blackstone
 setblock ~80 ~31 ~42 minecraft:ochre_froglight
-setblock ~81 ~31 ~42 minecraft:black_concrete
+setblock ~81 ~31 ~42 chipped:knitted_black_wool
 setblock ~82 ~31 ~42 minecraft:red_nether_bricks
 fill ~83 ~31 ~42 ~83 ~31 ~44 minecraft:nether_wart_block
 fill ~79 ~31 ~43 ~81 ~31 ~43 minecraft:red_nether_bricks

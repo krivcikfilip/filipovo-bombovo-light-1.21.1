@@ -1,3 +1,31 @@
+fill ~-79 ~ ~181 ~-79 ~2 ~181 minecraft:stripped_dark_oak_log
+fill ~-78 ~ ~181 ~-76 ~ ~181 minecraft:dark_oak_fence
+fill ~-75 ~ ~181 ~-75 ~2 ~181 minecraft:stripped_dark_oak_log
+setblock ~-74 ~ ~181 minecraft:dark_oak_fence
+fill ~-73 ~ ~181 ~-73 ~2 ~181 minecraft:stripped_dark_oak_log
+setblock ~-72 ~ ~181 minecraft:dark_oak_fence
+fill ~-71 ~ ~181 ~-71 ~8 ~181 minecraft:dark_oak_planks
+fill ~-70 ~ ~181 ~-62 ~3 ~181 minecraft:light_blue_wool
+fill ~-61 ~ ~181 ~-61 ~8 ~181 minecraft:dark_oak_planks
+fill ~-60 ~ ~181 ~-59 ~ ~181 minecraft:dark_oak_fence
+fill ~-90 ~ ~182 ~-90 ~10 ~182 minecraft:air
+fill ~-80 ~ ~182 ~-80 ~18 ~182 minecraft:air
+setblock ~-68 ~1 ~-83 minecraft:rose_bush[half=upper]
+setblock ~-67 ~1 ~-83 minecraft:peony[half=upper]
+setblock ~-66 ~1 ~-83 minecraft:rose_bush[half=upper]
+setblock ~-65 ~1 ~-83 minecraft:peony[half=upper]
+setblock ~-64 ~1 ~-83 minecraft:rose_bush[half=upper]
+setblock ~-62 ~1 ~-83 minecraft:rose_bush[half=upper]
+setblock ~-61 ~1 ~-83 minecraft:lilac[half=upper]
+setblock ~-60 ~1 ~-83 minecraft:rose_bush[half=upper]
+setblock ~-59 ~1 ~-83 minecraft:lilac[half=upper]
+setblock ~-58 ~1 ~-83 minecraft:rose_bush[half=upper]
+fill ~-69 ~1 ~-82 ~-69 ~2 ~-82 minecraft:dark_oak_fence
+setblock ~-68 ~1 ~-82 minecraft:peony[half=upper]
+setblock ~-67 ~1 ~-82 minecraft:rose_bush[half=upper]
+setblock ~-66 ~1 ~-82 minecraft:peony[half=upper]
+setblock ~-65 ~1 ~-82 minecraft:rose_bush[half=upper]
+setblock ~-64 ~1 ~-82 minecraft:peony[half=upper]
 setblock ~-62 ~1 ~-82 minecraft:lilac[half=upper]
 setblock ~-61 ~1 ~-82 minecraft:rose_bush[half=upper]
 setblock ~-60 ~1 ~-82 minecraft:lilac[half=upper]
@@ -30,31 +58,3 @@ setblock ~94 ~1 ~-3 minecraft:mossy_stone_bricks
 fill ~96 ~1 ~-3 ~104 ~1 ~-3 minecraft:dirt
 fill ~108 ~1 ~-3 ~108 ~2 ~5 minecraft:dirt
 fill ~118 ~1 ~-3 ~118 ~2 ~3 minecraft:dirt
-fill ~93 ~1 ~-2 ~93 ~2 ~2 minecraft:air
-fill ~94 ~1 ~-2 ~94 ~1 ~-1 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~106 ~1 ~-2 ~107 ~2 ~3 minecraft:dirt
-fill ~119 ~1 ~-1 ~119 ~2 ~1 minecraft:dirt
-setblock ~94 ~1 ~ minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~94 ~1 ~1 ~94 ~1 ~2 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
-fill ~96 ~1 ~3 ~105 ~1 ~3 minecraft:dirt
-fill ~107 ~1 ~4 ~107 ~2 ~4 minecraft:dirt
-fill ~-76 ~1 ~6 ~-76 ~4 ~6 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
-fill ~21 ~1 ~6 ~21 ~4 ~6 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
-fill ~-77 ~1 ~7 ~-77 ~4 ~7 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
-fill ~-75 ~1 ~7 ~-75 ~4 ~7 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
-fill ~20 ~1 ~7 ~20 ~4 ~7 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
-fill ~22 ~1 ~7 ~22 ~4 ~7 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
-fill ~-76 ~1 ~8 ~-76 ~4 ~8 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
-fill ~21 ~1 ~8 ~21 ~4 ~8 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
-fill ~-84 ~1 ~16 ~-84 ~2 ~16 minecraft:dark_oak_fence
-fill ~-7 ~1 ~20 ~-7 ~4 ~20 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
-fill ~-8 ~1 ~21 ~-8 ~4 ~21 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
-fill ~-6 ~1 ~21 ~-6 ~4 ~21 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
-fill ~-7 ~1 ~22 ~-7 ~4 ~22 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
-fill ~4 ~1 ~75 ~4 ~4 ~75 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
-fill ~3 ~1 ~76 ~3 ~4 ~76 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
-fill ~5 ~1 ~76 ~5 ~4 ~76 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
-fill ~4 ~1 ~77 ~4 ~4 ~77 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
-fill ~10 ~1 ~94 ~10 ~4 ~94 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
-fill ~9 ~1 ~95 ~9 ~4 ~95 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
-fill ~11 ~1 ~95 ~11 ~4 ~95 minecraft:spruce_wall_sign[facing=east,waterlogged=false]

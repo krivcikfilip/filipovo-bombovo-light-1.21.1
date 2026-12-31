@@ -28,7 +28,7 @@ fill ~80 ~27 ~42 ~81 ~27 ~42 minecraft:red_nether_bricks
 fill ~78 ~27 ~43 ~79 ~27 ~43 minecraft:quartz_slab[type=bottom]
 fill ~81 ~27 ~43 ~81 ~27 ~46 minecraft:red_nether_bricks
 fill ~85 ~27 ~43 ~87 ~27 ~43 minecraft:red_nether_bricks
-fill ~79 ~27 ~44 ~80 ~27 ~44 minecraft:red_concrete
+fill ~79 ~27 ~44 ~80 ~27 ~44 chipped:rectangle_red_wool
 setblock ~84 ~27 ~44 minecraft:smooth_sandstone
 fill ~85 ~27 ~44 ~86 ~27 ~45 minecraft:nether_wart_block
 setblock ~89 ~27 ~44 minecraft:bone_block[axis=y]

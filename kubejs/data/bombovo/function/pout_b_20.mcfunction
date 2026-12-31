@@ -57,4 +57,4 @@ setblock ~63 ~-1 ~193 minecraft:polished_andesite
 setblock ~64 ~-1 ~193 minecraft:stone
 fill ~65 ~-1 ~193 ~66 ~-1 ~193 minecraft:andesite
 setblock ~67 ~-1 ~193 minecraft:polished_deepslate
-fill ~68 ~-1 ~193 ~68 ~-1 ~194 minecraft:black_concrete
+fill ~68 ~-1 ~193 ~68 ~-1 ~194 chipped:black_glazed_terracotta_smooth_tiles
