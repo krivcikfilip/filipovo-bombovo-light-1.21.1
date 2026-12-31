@@ -3822,11 +3822,6 @@ file = "config/create_jetpack-common.toml"
 hash = "456bd24921e20f2aea9b2124edb1f50005a4df82c7993b92498d5e4524070bf9"
 
 [[files]]
-file = "mods/security-craft.pw.toml"
-hash = "e37373608e4c70ec261cc351a1294c3ea31f56ee066e1079418a9a8ae2dbeb0b"
-metafile = true
-
-[[files]]
 file = "kubejs/assets/bombovo/models/block/plys_m_akvarium.json"
 hash = "cbdb2fc4915b6dc82ed4de16f771daada90b349984a3edf46fd4a89269c75b5a"
 
