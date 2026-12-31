@@ -1,60 +1,60 @@
-fill ~76 ~-1 ~165 ~77 ~-1 ~165 minecraft:stone_bricks
-setblock ~78 ~-1 ~165 minecraft:andesite
-setblock ~79 ~-1 ~165 minecraft:cracked_stone_bricks
-setblock ~80 ~-1 ~165 minecraft:andesite
-setblock ~81 ~-1 ~165 minecraft:stone_bricks
-setblock ~82 ~-1 ~165 minecraft:andesite
-setblock ~83 ~-1 ~165 minecraft:cracked_stone_bricks
-fill ~84 ~-1 ~165 ~85 ~-1 ~165 minecraft:andesite
-fill ~86 ~-1 ~165 ~87 ~-1 ~165 minecraft:stone_bricks
-setblock ~88 ~-1 ~165 minecraft:cracked_stone_bricks
-setblock ~89 ~-1 ~165 minecraft:polished_andesite
-fill ~90 ~-1 ~165 ~91 ~-1 ~165 minecraft:stone_bricks
-setblock ~-90 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-89 ~-1 ~166 minecraft:white_wool
-setblock ~-88 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-87 ~-1 ~166 minecraft:white_wool
-setblock ~-86 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-85 ~-1 ~166 minecraft:white_wool
-setblock ~-84 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-83 ~-1 ~166 minecraft:white_wool
-setblock ~-82 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-81 ~-1 ~166 minecraft:white_wool
-setblock ~-80 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-79 ~-1 ~166 minecraft:white_wool
-setblock ~-78 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-77 ~-1 ~166 minecraft:white_wool
-setblock ~-76 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-70 ~-1 ~166 minecraft:orange_wool
-setblock ~-69 ~-1 ~166 minecraft:pink_wool
-setblock ~-68 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-67 ~-1 ~166 minecraft:lime_wool
-setblock ~-66 ~-1 ~166 minecraft:orange_wool
-setblock ~-65 ~-1 ~166 minecraft:lime_wool
-setblock ~-64 ~-1 ~166 minecraft:orange_wool
-setblock ~-63 ~-1 ~166 minecraft:yellow_wool
-setblock ~-62 ~-1 ~166 minecraft:light_blue_wool
-setblock ~-55 ~-1 ~166 minecraft:stone_bricks
-setblock ~-53 ~-1 ~166 minecraft:andesite
-setblock ~-52 ~-1 ~166 minecraft:polished_andesite
-setblock ~-51 ~-1 ~166 minecraft:cobblestone
-setblock ~-50 ~-1 ~166 minecraft:cracked_stone_bricks
-setblock ~-49 ~-1 ~166 minecraft:polished_andesite
-fill ~-48 ~-1 ~166 ~-47 ~-1 ~167 minecraft:stone_bricks
-setblock ~-46 ~-1 ~166 minecraft:cobblestone
-setblock ~39 ~-1 ~166 minecraft:stone_bricks
-setblock ~40 ~-1 ~166 minecraft:polished_andesite
-setblock ~41 ~-1 ~166 minecraft:cracked_stone_bricks
-setblock ~43 ~-1 ~166 minecraft:waxed_chiseled_copper
-fill ~44 ~-1 ~166 ~46 ~-1 ~166 minecraft:stone_bricks
-fill ~48 ~-1 ~166 ~48 ~-1 ~167 minecraft:stone_bricks
-setblock ~49 ~-1 ~166 minecraft:waxed_chiseled_copper
-fill ~50 ~-1 ~166 ~51 ~-1 ~166 minecraft:smooth_stone
-fill ~52 ~-1 ~166 ~52 ~-1 ~167 minecraft:stone_bricks
-setblock ~53 ~-1 ~166 minecraft:andesite
-setblock ~54 ~-1 ~166 minecraft:polished_andesite
-setblock ~55 ~-1 ~166 minecraft:waxed_chiseled_copper
-setblock ~56 ~-1 ~166 minecraft:smooth_stone
-setblock ~57 ~-1 ~166 minecraft:andesite
-setblock ~58 ~-1 ~166 minecraft:polished_andesite
-setblock ~59 ~-1 ~166 minecraft:stone_bricks
+setblock ~-82 ~4 ~146 minecraft:dark_oak_slab[type=bottom]
+setblock ~-91 ~4 ~156 minecraft:dark_oak_slab[type=bottom]
+setblock ~-82 ~4 ~156 minecraft:dark_oak_slab[type=bottom]
+setblock ~-46 ~4 ~158 minecraft:red_concrete
+setblock ~-91 ~4 ~159 minecraft:red_concrete
+fill ~-90 ~4 ~159 ~-84 ~4 ~159 minecraft:dark_oak_fence
+setblock ~-83 ~4 ~159 minecraft:white_concrete
+fill ~-82 ~4 ~159 ~-76 ~4 ~159 minecraft:dark_oak_fence
+setblock ~-75 ~4 ~159 minecraft:blue_concrete
+setblock ~-46 ~4 ~159 minecraft:yellow_concrete
+fill ~-91 ~4 ~160 ~-91 ~4 ~166 minecraft:dark_oak_fence
+fill ~-75 ~4 ~160 ~-75 ~4 ~166 minecraft:dark_oak_fence
+setblock ~-71 ~4 ~160 minecraft:ochre_froglight
+fill ~-69 ~4 ~160 ~-67 ~4 ~160 minecraft:black_concrete
+setblock ~-66 ~4 ~160 minecraft:yellow_concrete
+fill ~-65 ~4 ~160 ~-63 ~4 ~160 minecraft:black_concrete
+setblock ~-61 ~4 ~160 minecraft:ochre_froglight
+fill ~-71 ~4 ~161 ~-71 ~4 ~174 minecraft:dark_oak_fence
+fill ~-61 ~4 ~161 ~-61 ~4 ~174 minecraft:dark_oak_fence
+fill ~-52 ~4 ~165 ~-50 ~4 ~165 minecraft:waxed_cut_copper
+setblock ~-74 ~4 ~166 minecraft:dark_oak_fence
+fill ~-53 ~4 ~166 ~-53 ~4 ~168 minecraft:waxed_cut_copper
+fill ~-49 ~4 ~166 ~-49 ~4 ~168 minecraft:waxed_cut_copper
+setblock ~-91 ~4 ~167 minecraft:white_concrete
+setblock ~-75 ~4 ~167 minecraft:white_concrete
+fill ~-91 ~4 ~168 ~-91 ~4 ~174 minecraft:dark_oak_fence
+fill ~-75 ~4 ~168 ~-75 ~4 ~174 minecraft:dark_oak_fence
+fill ~-52 ~4 ~169 ~-50 ~4 ~169 minecraft:waxed_cut_copper
+setblock ~-53 ~4 ~170 minecraft:white_concrete
+fill ~-52 ~4 ~170 ~-52 ~4 ~172 minecraft:light_blue_concrete
+setblock ~-51 ~4 ~170 minecraft:white_concrete
+fill ~-50 ~4 ~170 ~-50 ~4 ~172 minecraft:light_blue_concrete
+setblock ~-49 ~4 ~170 minecraft:white_concrete
+setblock ~-53 ~4 ~171 minecraft:light_blue_concrete
+setblock ~-51 ~4 ~171 minecraft:light_blue_concrete
+setblock ~-49 ~4 ~171 minecraft:light_blue_concrete
+setblock ~-53 ~4 ~172 minecraft:white_concrete
+setblock ~-51 ~4 ~172 minecraft:white_concrete
+setblock ~-49 ~4 ~172 minecraft:white_concrete
+setblock ~-91 ~4 ~175 minecraft:yellow_concrete
+fill ~-90 ~4 ~175 ~-84 ~4 ~175 minecraft:dark_oak_fence
+setblock ~-83 ~4 ~175 minecraft:white_concrete
+fill ~-82 ~4 ~175 ~-76 ~4 ~175 minecraft:dark_oak_fence
+setblock ~-75 ~4 ~175 minecraft:lime_concrete
+fill ~-74 ~4 ~175 ~-72 ~4 ~175 minecraft:dark_oak_fence
+fill ~-70 ~4 ~175 ~-67 ~5 ~175 minecraft:light_blue_wool
+fill ~-66 ~4 ~175 ~-63 ~4 ~175 minecraft:white_wool
+fill ~-62 ~4 ~175 ~-62 ~7 ~175 minecraft:light_blue_wool
+setblock ~-58 ~4 ~175 minecraft:dark_oak_slab[type=bottom]
+setblock ~-44 ~4 ~175 minecraft:dark_oak_slab[type=bottom]
+fill ~-91 ~5 ~139 ~-90 ~5 ~140 minecraft:dark_oak_planks
+fill ~-89 ~5 ~139 ~-89 ~5 ~140 minecraft:ochre_froglight
+fill ~-88 ~5 ~139 ~-84 ~5 ~140 minecraft:dark_oak_planks
+fill ~-83 ~5 ~139 ~-83 ~5 ~140 minecraft:ochre_froglight
+fill ~-82 ~5 ~139 ~-81 ~5 ~140 minecraft:dark_oak_planks
+setblock ~-91 ~5 ~147 minecraft:dark_oak_slab[type=bottom]
+fill ~-91 ~5 ~148 ~-91 ~5 ~154 minecraft:waxed_cut_copper_slab[type=bottom]
+setblock ~-91 ~5 ~155 minecraft:dark_oak_slab[type=bottom]
+setblock ~-46 ~5 ~157 minecraft:ochre_froglight
+fill ~-46 ~5 ~158 ~-46 ~5 ~159 minecraft:waxed_cut_copper_slab[type=bottom]

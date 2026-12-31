@@ -1,60 +1,60 @@
-setblock ~53 ~-1 ~157 minecraft:stone_bricks
-fill ~54 ~-1 ~157 ~54 ~-1 ~158 minecraft:andesite
-setblock ~-91 ~-1 ~158 minecraft:andesite
-setblock ~-90 ~-1 ~158 minecraft:cobblestone
-setblock ~-89 ~-1 ~158 minecraft:cracked_stone_bricks
-setblock ~-88 ~-1 ~158 minecraft:cobblestone
-setblock ~-87 ~-1 ~158 minecraft:andesite
-fill ~-86 ~-1 ~158 ~-84 ~-1 ~158 minecraft:stone_bricks
-fill ~-83 ~-1 ~158 ~-83 ~-1 ~159 minecraft:polished_andesite
-setblock ~-82 ~-1 ~158 minecraft:stone_bricks
-setblock ~-81 ~-1 ~158 minecraft:andesite
-fill ~-80 ~-1 ~158 ~-80 ~-1 ~159 minecraft:polished_andesite
-fill ~-79 ~-1 ~158 ~-78 ~-1 ~158 minecraft:stone_bricks
-setblock ~-77 ~-1 ~158 minecraft:andesite
-fill ~-76 ~-1 ~158 ~-76 ~-1 ~159 minecraft:polished_andesite
-fill ~-75 ~-1 ~158 ~-74 ~-1 ~158 minecraft:stone_bricks
-setblock ~-73 ~-1 ~158 minecraft:cracked_stone_bricks
-fill ~-72 ~-1 ~158 ~-71 ~-1 ~158 minecraft:cobblestone
-setblock ~-70 ~-1 ~158 minecraft:polished_andesite
-setblock ~-69 ~-1 ~158 minecraft:cobblestone
-setblock ~-68 ~-1 ~158 minecraft:andesite
-setblock ~-67 ~-1 ~158 minecraft:cobblestone
-setblock ~-66 ~-1 ~158 minecraft:polished_andesite
-setblock ~-65 ~-1 ~158 minecraft:stone_bricks
-setblock ~-64 ~-1 ~158 minecraft:cracked_stone_bricks
-fill ~-63 ~-1 ~158 ~-62 ~-1 ~158 minecraft:stone_bricks
-setblock ~-61 ~-1 ~158 minecraft:andesite
-fill ~-60 ~-1 ~158 ~-55 ~-1 ~158 minecraft:stone_bricks
-setblock ~-54 ~-1 ~158 minecraft:andesite
-fill ~-53 ~-1 ~158 ~-53 ~-1 ~159 minecraft:stone_bricks
-setblock ~-52 ~-1 ~158 minecraft:cracked_stone_bricks
-setblock ~-51 ~-1 ~158 minecraft:cobblestone
-setblock ~-49 ~-1 ~158 minecraft:polished_andesite
-fill ~-48 ~-1 ~158 ~-48 ~-1 ~159 minecraft:stone_bricks
-fill ~-47 ~-1 ~158 ~-47 ~-1 ~159 minecraft:andesite
-setblock ~-46 ~-1 ~158 minecraft:stone_bricks
-setblock ~-44 ~-1 ~158 minecraft:stone_bricks
-setblock ~48 ~-1 ~158 minecraft:cracked_stone_bricks
-fill ~49 ~-1 ~158 ~49 ~-1 ~159 minecraft:smooth_stone
-setblock ~50 ~-1 ~158 minecraft:polished_andesite
-setblock ~51 ~-1 ~158 minecraft:stone_bricks
-setblock ~52 ~-1 ~158 minecraft:smooth_stone
-setblock ~53 ~-1 ~158 minecraft:cracked_stone_bricks
-setblock ~55 ~-1 ~158 minecraft:gold_block
-fill ~56 ~-1 ~158 ~61 ~-1 ~158 minecraft:stripped_mangrove_log[axis=x]
-setblock ~62 ~-1 ~158 minecraft:gold_block
-fill ~63 ~-1 ~158 ~68 ~-1 ~159 minecraft:grass_block
-fill ~69 ~-1 ~158 ~77 ~-1 ~161 minecraft:polished_andesite
-fill ~78 ~-1 ~158 ~81 ~-1 ~164 minecraft:grass_block
-fill ~82 ~-1 ~158 ~82 ~-1 ~162 minecraft:polished_andesite
-fill ~83 ~-1 ~158 ~84 ~-1 ~158 minecraft:yellow_concrete
-fill ~85 ~-1 ~158 ~87 ~-1 ~158 minecraft:polished_andesite
-fill ~88 ~-1 ~158 ~89 ~-1 ~158 minecraft:black_concrete
-fill ~90 ~-1 ~158 ~90 ~-1 ~162 minecraft:polished_andesite
-fill ~91 ~-1 ~158 ~91 ~-1 ~164 minecraft:grass_block
-fill ~-91 ~-1 ~159 ~-84 ~-1 ~159 minecraft:polished_andesite
-fill ~-82 ~-1 ~159 ~-81 ~-1 ~159 minecraft:polished_andesite
-fill ~-79 ~-1 ~159 ~-77 ~-1 ~159 minecraft:polished_andesite
-fill ~-75 ~-1 ~159 ~-74 ~-1 ~159 minecraft:polished_andesite
-fill ~-73 ~-1 ~159 ~-72 ~-1 ~175 minecraft:stone_bricks
+fill ~-86 ~ ~159 ~-84 ~ ~159 minecraft:dark_oak_fence
+fill ~-83 ~ ~159 ~-83 ~2 ~159 minecraft:stripped_dark_oak_log
+fill ~-82 ~ ~159 ~-80 ~ ~159 minecraft:dark_oak_fence
+fill ~-79 ~ ~159 ~-79 ~2 ~159 minecraft:stripped_dark_oak_log
+fill ~-78 ~ ~159 ~-76 ~ ~159 minecraft:dark_oak_fence
+fill ~-75 ~ ~159 ~-75 ~2 ~159 minecraft:stripped_dark_oak_log
+fill ~-91 ~ ~160 ~-91 ~ ~162 minecraft:dark_oak_fence
+fill ~-75 ~ ~160 ~-75 ~ ~162 minecraft:dark_oak_fence
+setblock ~-71 ~ ~160 minecraft:ochre_froglight
+fill ~-70 ~ ~160 ~-70 ~7 ~160 minecraft:red_concrete
+fill ~-69 ~ ~160 ~-69 ~3 ~160 minecraft:white_concrete
+fill ~-68 ~ ~160 ~-68 ~3 ~160 minecraft:red_concrete
+fill ~-67 ~ ~160 ~-67 ~3 ~160 minecraft:white_concrete
+fill ~-66 ~ ~160 ~-66 ~3 ~160 minecraft:red_concrete
+fill ~-65 ~ ~160 ~-65 ~3 ~160 minecraft:white_concrete
+fill ~-64 ~ ~160 ~-64 ~3 ~160 minecraft:red_concrete
+fill ~-63 ~ ~160 ~-63 ~3 ~160 minecraft:white_concrete
+fill ~-62 ~ ~160 ~-62 ~7 ~160 minecraft:red_concrete
+setblock ~-61 ~ ~160 minecraft:ochre_froglight
+setblock ~-59 ~ ~160 minecraft:polished_andesite
+setblock ~-57 ~ ~160 minecraft:oxeye_daisy
+fill ~-46 ~ ~160 ~-46 ~4 ~160 minecraft:stripped_dark_oak_log
+fill ~-71 ~ ~161 ~-71 ~ ~164 minecraft:dark_oak_fence
+fill ~-61 ~ ~161 ~-61 ~ ~164 minecraft:dark_oak_fence
+setblock ~-60 ~ ~161 minecraft:cornflower
+fill ~-44 ~ ~161 ~-44 ~ ~174 minecraft:dark_oak_fence
+fill ~-73 ~ ~162 ~-72 ~ ~162 minecraft:stone_brick_stairs[facing=south]
+setblock ~-45 ~ ~162 minecraft:allium
+fill ~-91 ~ ~163 ~-91 ~2 ~163 minecraft:stripped_dark_oak_log
+fill ~-75 ~ ~163 ~-75 ~2 ~163 minecraft:stripped_dark_oak_log
+fill ~-73 ~ ~163 ~-72 ~ ~165 minecraft:stone_bricks
+setblock ~-60 ~ ~163 minecraft:poppy
+setblock ~-57 ~ ~163 minecraft:cornflower
+fill ~-91 ~ ~164 ~-91 ~ ~166 minecraft:dark_oak_fence
+fill ~-75 ~ ~164 ~-75 ~ ~166 minecraft:dark_oak_fence
+setblock ~-59 ~ ~164 minecraft:oxeye_daisy
+fill ~-71 ~ ~165 ~-71 ~2 ~165 minecraft:stripped_dark_oak_log
+fill ~-61 ~ ~165 ~-61 ~2 ~165 minecraft:stripped_dark_oak_log
+fill ~-53 ~ ~165 ~-53 ~27 ~165 minecraft:stripped_dark_oak_log
+fill ~-52 ~ ~165 ~-51 ~ ~165 minecraft:stone_bricks
+setblock ~-50 ~ ~165 minecraft:andesite
+fill ~-49 ~ ~165 ~-49 ~27 ~165 minecraft:stripped_dark_oak_log
+fill ~-71 ~ ~166 ~-71 ~ ~169 minecraft:dark_oak_fence
+fill ~-61 ~ ~166 ~-61 ~ ~169 minecraft:dark_oak_fence
+setblock ~-59 ~ ~166 minecraft:allium
+fill ~-53 ~ ~166 ~-53 ~ ~168 minecraft:stone_bricks
+fill ~-52 ~ ~166 ~-50 ~1 ~168 minecraft:air
+fill ~-49 ~ ~166 ~-49 ~1 ~168 minecraft:stone_bricks
+fill ~-91 ~ ~167 ~-91 ~2 ~167 minecraft:stripped_dark_oak_log
+fill ~-75 ~ ~167 ~-75 ~2 ~167 minecraft:stripped_dark_oak_log
+fill ~-91 ~ ~168 ~-91 ~ ~170 minecraft:dark_oak_fence
+setblock ~-59 ~ ~168 minecraft:cornflower
+fill ~-67 ~ ~169 ~-67 ~2 ~169 minecraft:polished_deepslate
+fill ~-66 ~ ~169 ~-66 ~2 ~171 minecraft:red_concrete
+fill ~-65 ~ ~169 ~-65 ~2 ~169 minecraft:polished_deepslate
+setblock ~-60 ~ ~169 minecraft:poppy
+fill ~-53 ~ ~169 ~-53 ~27 ~169 minecraft:stripped_dark_oak_log
+fill ~-50 ~ ~169 ~-50 ~2 ~169 minecraft:stone_bricks
+fill ~-49 ~ ~169 ~-49 ~27 ~169 minecraft:stripped_dark_oak_log
+setblock ~-75 ~ ~170 minecraft:dark_oak_fence

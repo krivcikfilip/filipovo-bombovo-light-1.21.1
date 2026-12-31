@@ -77,3 +77,107 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.ModifyDefaultComponentsEvent'
   PLYS_PB.forEach(z => nastav('nos_pb_' + z[0], naTelo('BACK', 0, -0.55, -0.3, z[2], 0, 'plushie_buddies:plushie_' + z[0])))
   for (let k in AURY) { let a = AURY[k]; nastav('aura_' + k, { type: 'particle', unique_id: 'bombovo:aura_' + k, particle_data: { type: 'minecraft:' + a[0] }, delay: a[1], x: a[2], y: a[3], z: a[2], speed: 0.01, count: 1, force: false }) }
 })
+
+// >>> MODELY KASINA (vkládá assety.py) >>>
+// Kasino a pouť: vlastní modely (vygenerováno z gen_assets.py). Vložit do kubejs/startup_scripts/; musí mít server i hráči, po přidání restart.
+// [id, název, kolizní krabička]. Bloky mají čelo k hráči, který je pokládá; všechny jdou použít i jako item_display.
+const KAS_BLOKY = [["kas_automat", "Výherní automat", [0, 0, 1, 16, 16, 16]],
+  ["kas_stul", "Karetní stůl", [0, 0, 0, 16, 15, 16]],
+  ["kas_bedna", "Bedna s překvapením", [1, 0, 1, 15, 14, 15]],
+  ["kas_bedna_otevrena", "Otevřená bedna", [1, 0, 1, 15, 10, 15]]]
+// [id, název]
+const KAS_VECI = [["kas_kostka", "Hrací kostka"],
+  ["kas_kolo", "Kolo štěstí"],
+  ["kas_kolo_ukazatel", "Ukazatel kola"],
+  ["kas_raketa", "Pouťová raketa"],
+  ["kas_raketa_plamen1", "Plamen rakety 1"],
+  ["kas_raketa_plamen2", "Plamen rakety 2"],
+  ["kas_automat_valec", "Válec automatu"],
+  ["kas_automat_paka", "Páka automatu"],
+  ["kas_karta_rub", "Zakrytá karta"],
+  ["kas_karta_srdce_a", "Srdcové eso"],
+  ["kas_karta_srdce_2", "Srdcová 2"],
+  ["kas_karta_srdce_3", "Srdcová 3"],
+  ["kas_karta_srdce_4", "Srdcová 4"],
+  ["kas_karta_srdce_5", "Srdcová 5"],
+  ["kas_karta_srdce_6", "Srdcová 6"],
+  ["kas_karta_srdce_7", "Srdcová 7"],
+  ["kas_karta_srdce_8", "Srdcová 8"],
+  ["kas_karta_srdce_9", "Srdcová 9"],
+  ["kas_karta_srdce_10", "Srdcová 10"],
+  ["kas_karta_srdce_j", "Srdcový kluk"],
+  ["kas_karta_srdce_q", "Srdcová dáma"],
+  ["kas_karta_srdce_k", "Srdcový král"],
+  ["kas_karta_kary_a", "Kárové eso"],
+  ["kas_karta_kary_2", "Kárová 2"],
+  ["kas_karta_kary_3", "Kárová 3"],
+  ["kas_karta_kary_4", "Kárová 4"],
+  ["kas_karta_kary_5", "Kárová 5"],
+  ["kas_karta_kary_6", "Kárová 6"],
+  ["kas_karta_kary_7", "Kárová 7"],
+  ["kas_karta_kary_8", "Kárová 8"],
+  ["kas_karta_kary_9", "Kárová 9"],
+  ["kas_karta_kary_10", "Kárová 10"],
+  ["kas_karta_kary_j", "Kárový kluk"],
+  ["kas_karta_kary_q", "Kárová dáma"],
+  ["kas_karta_kary_k", "Kárový král"],
+  ["kas_karta_piky_a", "Pikové eso"],
+  ["kas_karta_piky_2", "Piková 2"],
+  ["kas_karta_piky_3", "Piková 3"],
+  ["kas_karta_piky_4", "Piková 4"],
+  ["kas_karta_piky_5", "Piková 5"],
+  ["kas_karta_piky_6", "Piková 6"],
+  ["kas_karta_piky_7", "Piková 7"],
+  ["kas_karta_piky_8", "Piková 8"],
+  ["kas_karta_piky_9", "Piková 9"],
+  ["kas_karta_piky_10", "Piková 10"],
+  ["kas_karta_piky_j", "Pikový kluk"],
+  ["kas_karta_piky_q", "Piková dáma"],
+  ["kas_karta_piky_k", "Pikový král"],
+  ["kas_karta_krize_a", "Křížové eso"],
+  ["kas_karta_krize_2", "Křížová 2"],
+  ["kas_karta_krize_3", "Křížová 3"],
+  ["kas_karta_krize_4", "Křížová 4"],
+  ["kas_karta_krize_5", "Křížová 5"],
+  ["kas_karta_krize_6", "Křížová 6"],
+  ["kas_karta_krize_7", "Křížová 7"],
+  ["kas_karta_krize_8", "Křížová 8"],
+  ["kas_karta_krize_9", "Křížová 9"],
+  ["kas_karta_krize_10", "Křížová 10"],
+  ["kas_karta_krize_j", "Křížový kluk"],
+  ["kas_karta_krize_q", "Křížová dáma"],
+  ["kas_karta_krize_k", "Křížový král"],
+  ["kas_mince", "Mince: panna, nebo orel"],
+  ["kas_prapor_1", "Praporek 1 (žlutý)"],
+  ["kas_cislo_1", "Startovní číslo 1"],
+  ["kas_prapor_2", "Praporek 2 (oranžový)"],
+  ["kas_cislo_2", "Startovní číslo 2"],
+  ["kas_prapor_3", "Praporek 3 (tyrkysový)"],
+  ["kas_cislo_3", "Startovní číslo 3"],
+  ["kas_prapor_4", "Praporek 4 (zelený)"],
+  ["kas_cislo_4", "Startovní číslo 4"],
+  ["kas_prapor_5", "Praporek 5 (fialový)"],
+  ["kas_cislo_5", "Startovní číslo 5"],
+  ["kas_prapor_6", "Praporek 6 (červený)"],
+  ["kas_cislo_6", "Startovní číslo 6"],
+  ["kas_cedule_cervena", "Červená vývěsní deska"],
+  ["kas_cedule_zelena", "Zelená vývěsní deska"],
+  ["kas_cedule_modra", "Modrá vývěsní deska"],
+  ["kas_cedule_fialova", "Fialová vývěsní deska"],
+  ["kas_cedule_hneda", "Hnědá vývěsní deska"],
+  ["kas_sklo", "Skleněný díl"],
+  ["kas_sklo_praskle", "Prasklé sklo"],
+  ["kas_sklo_bezpecne", "Bezpečné sklo"]]
+StartupEvents.registry('block', event => {
+  KAS_BLOKY.forEach(z => {
+    let k = z[2]
+    event.create('bombovo:' + z[0], 'cardinal').displayName(z[1]).parentModel('bombovo:block/kas/' + z[0].slice(4))
+      .hardness(0.6).resistance(1200).opaque(false).notSolid().suffocating(false).viewBlocking(false).redstoneConductor(false)
+      .item(i => i.maxStackSize(16)).soundType('wood').box(k[0], k[1], k[2], k[3], k[4], k[5])
+  })
+})
+StartupEvents.registry('item', event => {
+  KAS_VECI.forEach(z => event.create('bombovo:' + z[0]).displayName(z[1]).maxStackSize(16).parentModel('bombovo:block/kas/' + z[0].slice(4)))
+})
+global.bbKasModely = KAS_BLOKY.concat(KAS_VECI).map(z => z[0])   // klient je podle toho schová z JEI
+// <<< MODELY KASINA <<<

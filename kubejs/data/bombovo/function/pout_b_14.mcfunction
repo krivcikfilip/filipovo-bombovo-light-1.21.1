@@ -1,0 +1,60 @@
+setblock ~75 ~-1 ~193 minecraft:gravel
+setblock ~27 ~-1 ~194 minecraft:moss_block
+setblock ~39 ~-1 ~194 minecraft:smooth_stone
+setblock ~40 ~-1 ~194 minecraft:polished_andesite
+setblock ~41 ~-1 ~194 minecraft:smooth_stone
+setblock ~42 ~-1 ~194 minecraft:polished_andesite
+setblock ~43 ~-1 ~194 minecraft:smooth_stone
+setblock ~46 ~-1 ~194 minecraft:andesite
+setblock ~47 ~-1 ~194 minecraft:stone_bricks
+setblock ~48 ~-1 ~194 minecraft:polished_diorite
+setblock ~49 ~-1 ~194 minecraft:smooth_stone
+fill ~50 ~-1 ~194 ~53 ~-1 ~194 minecraft:stone_bricks
+setblock ~54 ~-1 ~194 minecraft:polished_diorite
+setblock ~55 ~-1 ~194 minecraft:smooth_stone
+setblock ~56 ~-1 ~194 minecraft:stone_bricks
+setblock ~59 ~-1 ~194 minecraft:smooth_stone
+setblock ~60 ~-1 ~194 minecraft:polished_andesite
+setblock ~61 ~-1 ~194 minecraft:smooth_stone
+setblock ~62 ~-1 ~194 minecraft:polished_andesite
+setblock ~63 ~-1 ~194 minecraft:smooth_stone
+setblock ~64 ~-1 ~194 minecraft:andesite
+setblock ~65 ~-1 ~194 minecraft:stone
+setblock ~66 ~-1 ~194 minecraft:polished_deepslate
+setblock ~67 ~-1 ~194 minecraft:black_concrete
+fill ~69 ~-1 ~194 ~71 ~-1 ~194 minecraft:smooth_stone
+fill ~73 ~-1 ~194 ~73 ~-1 ~195 minecraft:black_concrete
+setblock ~74 ~-1 ~194 minecraft:polished_deepslate
+setblock ~75 ~-1 ~194 minecraft:andesite
+fill ~27 ~-1 ~195 ~27 ~-1 ~196 minecraft:grass_block
+setblock ~39 ~-1 ~195 minecraft:polished_andesite
+setblock ~40 ~-1 ~195 minecraft:smooth_stone
+setblock ~41 ~-1 ~195 minecraft:polished_andesite
+setblock ~42 ~-1 ~195 minecraft:smooth_stone
+fill ~43 ~-1 ~195 ~44 ~-1 ~195 minecraft:polished_andesite
+fill ~45 ~-1 ~195 ~45 ~-1 ~199 minecraft:waxed_cut_copper
+fill ~46 ~-1 ~195 ~47 ~-1 ~195 minecraft:cracked_stone_bricks
+setblock ~48 ~-1 ~195 minecraft:andesite
+setblock ~49 ~-1 ~195 minecraft:moss_block
+setblock ~53 ~-1 ~195 minecraft:moss_block
+fill ~54 ~-1 ~195 ~54 ~-1 ~198 minecraft:stone_bricks
+fill ~55 ~-1 ~195 ~55 ~-1 ~196 minecraft:cracked_stone_bricks
+setblock ~56 ~-1 ~195 minecraft:polished_andesite
+fill ~57 ~-1 ~195 ~57 ~-1 ~199 minecraft:waxed_cut_copper
+fill ~58 ~-1 ~195 ~59 ~-1 ~195 minecraft:polished_andesite
+setblock ~60 ~-1 ~195 minecraft:smooth_stone
+setblock ~61 ~-1 ~195 minecraft:polished_andesite
+setblock ~62 ~-1 ~195 minecraft:smooth_stone
+setblock ~63 ~-1 ~195 minecraft:polished_andesite
+fill ~64 ~-1 ~195 ~64 ~-1 ~197 minecraft:gravel
+fill ~65 ~-1 ~195 ~65 ~-1 ~199 minecraft:polished_deepslate
+fill ~66 ~-1 ~195 ~67 ~-1 ~195 minecraft:yellow_concrete
+fill ~68 ~-1 ~195 ~72 ~-1 ~195 minecraft:polished_andesite
+setblock ~74 ~-1 ~195 minecraft:black_concrete
+fill ~75 ~-1 ~195 ~75 ~-1 ~199 minecraft:polished_deepslate
+setblock ~39 ~-1 ~196 minecraft:smooth_stone
+setblock ~40 ~-1 ~196 minecraft:polished_andesite
+setblock ~41 ~-1 ~196 minecraft:smooth_stone
+setblock ~42 ~-1 ~196 minecraft:polished_andesite
+setblock ~43 ~-1 ~196 minecraft:smooth_stone
+fill ~44 ~-1 ~196 ~44 ~-1 ~199 minecraft:polished_andesite

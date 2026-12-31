@@ -1,60 +1,60 @@
-setblock ~-83 ~-1 ~170 minecraft:white_wool
-setblock ~-82 ~-1 ~170 minecraft:light_blue_wool
-setblock ~-81 ~-1 ~170 minecraft:white_wool
-setblock ~-80 ~-1 ~170 minecraft:light_blue_wool
-setblock ~-79 ~-1 ~170 minecraft:white_wool
-setblock ~-78 ~-1 ~170 minecraft:light_blue_wool
-setblock ~-77 ~-1 ~170 minecraft:white_wool
-setblock ~-76 ~-1 ~170 minecraft:light_blue_wool
-setblock ~-70 ~-1 ~170 minecraft:red_wool
-setblock ~-69 ~-1 ~170 minecraft:yellow_wool
-setblock ~-68 ~-1 ~170 minecraft:orange_wool
-setblock ~-67 ~-1 ~170 minecraft:pink_wool
-setblock ~-66 ~-1 ~170 minecraft:light_blue_wool
-setblock ~-65 ~-1 ~170 minecraft:yellow_wool
-setblock ~-64 ~-1 ~170 minecraft:orange_wool
-setblock ~-63 ~-1 ~170 minecraft:yellow_wool
-setblock ~-62 ~-1 ~170 minecraft:light_blue_wool
-fill ~-57 ~-1 ~170 ~-57 ~-1 ~172 minecraft:grass_block
-fill ~-56 ~-1 ~170 ~-56 ~-1 ~171 minecraft:polished_andesite
-setblock ~-55 ~-1 ~170 minecraft:andesite
-setblock ~-54 ~-1 ~170 minecraft:polished_andesite
-fill ~-52 ~-1 ~170 ~-52 ~-1 ~172 minecraft:cobblestone
-setblock ~-51 ~-1 ~170 minecraft:andesite
-fill ~-50 ~-1 ~170 ~-49 ~-1 ~170 minecraft:stone_bricks
-setblock ~-48 ~-1 ~170 minecraft:cracked_stone_bricks
-setblock ~-47 ~-1 ~170 minecraft:cobblestone
-fill ~-46 ~-1 ~170 ~-46 ~-1 ~171 minecraft:polished_andesite
-fill ~-45 ~-1 ~170 ~-45 ~-1 ~172 minecraft:grass_block
-setblock ~69 ~-1 ~170 minecraft:orange_concrete
-setblock ~70 ~-1 ~170 minecraft:packed_mud
-fill ~72 ~-1 ~170 ~87 ~-1 ~170 minecraft:packed_mud
-setblock ~88 ~-1 ~170 minecraft:white_concrete
-setblock ~89 ~-1 ~170 minecraft:black_concrete
-fill ~90 ~-1 ~170 ~91 ~-1 ~170 minecraft:packed_mud
-setblock ~-90 ~-1 ~171 minecraft:white_wool
-setblock ~-89 ~-1 ~171 minecraft:light_blue_wool
-setblock ~-88 ~-1 ~171 minecraft:white_wool
-setblock ~-87 ~-1 ~171 minecraft:ochre_froglight
-setblock ~-86 ~-1 ~171 minecraft:white_wool
-setblock ~-85 ~-1 ~171 minecraft:light_blue_wool
-setblock ~-84 ~-1 ~171 minecraft:white_wool
-setblock ~-83 ~-1 ~171 minecraft:ochre_froglight
-setblock ~-82 ~-1 ~171 minecraft:white_wool
-setblock ~-81 ~-1 ~171 minecraft:light_blue_wool
-setblock ~-80 ~-1 ~171 minecraft:white_wool
-setblock ~-79 ~-1 ~171 minecraft:ochre_froglight
-setblock ~-78 ~-1 ~171 minecraft:white_wool
-setblock ~-77 ~-1 ~171 minecraft:light_blue_wool
-setblock ~-76 ~-1 ~171 minecraft:white_wool
-setblock ~-70 ~-1 ~171 minecraft:pink_wool
-setblock ~-69 ~-1 ~171 minecraft:orange_wool
-setblock ~-68 ~-1 ~171 minecraft:pink_wool
-setblock ~-67 ~-1 ~171 minecraft:orange_wool
-setblock ~-66 ~-1 ~171 minecraft:pink_wool
-setblock ~-65 ~-1 ~171 minecraft:orange_wool
-setblock ~-64 ~-1 ~171 minecraft:yellow_wool
-setblock ~-63 ~-1 ~171 minecraft:orange_wool
-setblock ~-62 ~-1 ~171 minecraft:yellow_wool
-fill ~-55 ~-1 ~171 ~-55 ~-1 ~172 minecraft:polished_andesite
-fill ~-54 ~-1 ~171 ~-53 ~-1 ~171 minecraft:andesite
+setblock ~-53 ~19 ~163 minecraft:magenta_concrete
+setblock ~-51 ~19 ~163 minecraft:magenta_concrete
+setblock ~-49 ~19 ~163 minecraft:magenta_concrete
+setblock ~-53 ~19 ~164 minecraft:white_concrete
+setblock ~-51 ~19 ~164 minecraft:white_concrete
+setblock ~-49 ~19 ~164 minecraft:white_concrete
+fill ~-52 ~19 ~165 ~-50 ~19 ~165 minecraft:waxed_cut_copper
+fill ~-53 ~19 ~166 ~-53 ~19 ~168 minecraft:waxed_cut_copper
+fill ~-49 ~19 ~166 ~-49 ~19 ~168 minecraft:waxed_cut_copper
+fill ~-52 ~19 ~169 ~-50 ~19 ~169 minecraft:waxed_cut_copper
+fill ~-52 ~20 ~165 ~-50 ~23 ~165 minecraft:stone_bricks
+fill ~-53 ~20 ~166 ~-53 ~21 ~168 minecraft:stone_bricks
+fill ~-49 ~20 ~166 ~-49 ~21 ~167 minecraft:stone_bricks
+setblock ~-49 ~20 ~168 minecraft:cracked_stone_bricks
+fill ~-52 ~20 ~169 ~-50 ~21 ~169 minecraft:stone_bricks
+fill ~-49 ~21 ~168 ~-49 ~23 ~168 minecraft:stone_bricks
+fill ~-53 ~22 ~166 ~-53 ~23 ~166 minecraft:stone_bricks
+fill ~-49 ~22 ~166 ~-49 ~23 ~166 minecraft:stone_bricks
+setblock ~-53 ~22 ~167 minecraft:yellow_stained_glass
+setblock ~-51 ~22 ~167 minecraft:ochre_froglight
+setblock ~-49 ~22 ~167 minecraft:yellow_stained_glass
+fill ~-53 ~22 ~168 ~-53 ~23 ~168 minecraft:stone_bricks
+fill ~-52 ~22 ~169 ~-51 ~23 ~169 minecraft:stone_bricks
+setblock ~-50 ~22 ~169 minecraft:cracked_stone_bricks
+setblock ~-53 ~23 ~167 minecraft:stone_bricks
+fill ~-51 ~23 ~167 ~-51 ~26 ~167 minecraft:air
+setblock ~-49 ~23 ~167 minecraft:stone_bricks
+setblock ~-50 ~23 ~169 minecraft:stone_bricks
+setblock ~-53 ~23 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
+setblock ~-49 ~23 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
+fill ~-52 ~24 ~165 ~-50 ~24 ~165 minecraft:waxed_cut_copper
+fill ~-53 ~24 ~166 ~-53 ~24 ~168 minecraft:waxed_cut_copper
+fill ~-49 ~24 ~166 ~-49 ~24 ~168 minecraft:waxed_cut_copper
+fill ~-52 ~24 ~169 ~-50 ~24 ~169 minecraft:waxed_cut_copper
+setblock ~-53 ~24 ~170 minecraft:white_concrete
+fill ~-52 ~24 ~170 ~-52 ~24 ~172 minecraft:red_concrete
+setblock ~-51 ~24 ~170 minecraft:white_concrete
+fill ~-50 ~24 ~170 ~-50 ~24 ~172 minecraft:red_concrete
+setblock ~-49 ~24 ~170 minecraft:white_concrete
+setblock ~-53 ~24 ~171 minecraft:red_concrete
+setblock ~-51 ~24 ~171 minecraft:red_concrete
+setblock ~-49 ~24 ~171 minecraft:red_concrete
+setblock ~-53 ~24 ~172 minecraft:white_concrete
+setblock ~-51 ~24 ~172 minecraft:white_concrete
+setblock ~-49 ~24 ~172 minecraft:white_concrete
+fill ~-52 ~25 ~165 ~-50 ~25 ~165 minecraft:stone_bricks
+fill ~-53 ~25 ~166 ~-53 ~26 ~168 minecraft:stone_bricks
+fill ~-49 ~25 ~166 ~-49 ~26 ~168 minecraft:stone_bricks
+fill ~-52 ~25 ~169 ~-50 ~27 ~169 minecraft:stone_bricks
+fill ~-52 ~26 ~165 ~-51 ~27 ~165 minecraft:stone_bricks
+setblock ~-50 ~26 ~165 minecraft:cracked_stone_bricks
+setblock ~-50 ~27 ~165 minecraft:stone_bricks
+setblock ~-53 ~27 ~166 minecraft:stone_bricks
+setblock ~-49 ~27 ~166 minecraft:stone_bricks
+setblock ~-53 ~27 ~167 minecraft:yellow_stained_glass
+fill ~-51 ~27 ~167 ~-51 ~28 ~167 minecraft:ochre_froglight
+setblock ~-49 ~27 ~167 minecraft:yellow_stained_glass
+setblock ~-53 ~27 ~168 minecraft:stone_bricks
+setblock ~-49 ~27 ~168 minecraft:stone_bricks
+fill ~-54 ~28 ~164 ~-48 ~28 ~166 minecraft:dark_oak_planks

@@ -1,60 +1,60 @@
-fill ~-47 ~5 ~170 ~-47 ~5 ~172 minecraft:air
-setblock ~46 ~5 ~170 minecraft:air
-fill ~58 ~5 ~170 ~59 ~5 ~170 minecraft:air
-setblock ~75 ~5 ~170 minecraft:air
-fill ~-88 ~5 ~171 ~-88 ~9 ~171 minecraft:air
-fill ~-86 ~5 ~171 ~-86 ~9 ~171 minecraft:air
-fill ~-56 ~5 ~171 ~-56 ~9 ~171 minecraft:air
-fill ~47 ~5 ~171 ~48 ~5 ~171 minecraft:air
-fill ~59 ~5 ~171 ~60 ~5 ~171 minecraft:air
-fill ~72 ~5 ~171 ~72 ~7 ~171 minecraft:air
-fill ~-87 ~5 ~172 ~-87 ~9 ~172 minecraft:air
-fill ~-57 ~5 ~172 ~-57 ~9 ~172 minecraft:air
-fill ~71 ~5 ~172 ~71 ~7 ~172 minecraft:air
-setblock ~-50 ~5 ~173 minecraft:air
-fill ~72 ~5 ~173 ~72 ~7 ~173 minecraft:air
-fill ~-84 ~5 ~174 ~-84 ~6 ~174 minecraft:air
-setblock ~70 ~5 ~174 minecraft:air
-setblock ~-82 ~6 ~137 minecraft:air
-fill ~-84 ~6 ~147 ~-84 ~7 ~147 minecraft:air
-setblock ~-87 ~6 ~148 minecraft:air
-fill ~-86 ~6 ~152 ~-86 ~6 ~153 minecraft:air
-setblock ~-85 ~6 ~153 minecraft:air
-setblock ~-89 ~6 ~155 minecraft:air
-setblock ~-88 ~6 ~156 minecraft:air
-fill ~58 ~6 ~156 ~59 ~6 ~156 minecraft:air
-fill ~-50 ~6 ~157 ~-50 ~8 ~157 minecraft:air
-fill ~-51 ~6 ~158 ~-51 ~8 ~158 minecraft:air
-fill ~-49 ~6 ~158 ~-49 ~7 ~159 minecraft:air
-setblock ~75 ~6 ~158 minecraft:air
-fill ~-50 ~6 ~159 ~-50 ~8 ~159 minecraft:air
-fill ~-89 ~6 ~160 ~-88 ~6 ~161 minecraft:air
-fill ~78 ~6 ~160 ~78 ~8 ~160 minecraft:air
-fill ~80 ~6 ~160 ~80 ~7 ~160 minecraft:air
-fill ~50 ~6 ~161 ~53 ~6 ~161 minecraft:air
-fill ~75 ~6 ~161 ~75 ~8 ~162 minecraft:air
-fill ~79 ~6 ~161 ~79 ~7 ~163 minecraft:air
-setblock ~-88 ~6 ~162 minecraft:air
-fill ~-75 ~6 ~162 ~-75 ~6 ~163 minecraft:air
-fill ~-73 ~6 ~162 ~-73 ~6 ~163 minecraft:air
-setblock ~-63 ~6 ~162 minecraft:air
-fill ~76 ~6 ~162 ~76 ~8 ~163 minecraft:air
-fill ~-54 ~6 ~163 ~-54 ~7 ~163 minecraft:air
-fill ~-52 ~6 ~163 ~-52 ~7 ~163 minecraft:air
-setblock ~48 ~6 ~163 minecraft:air
-fill ~50 ~6 ~163 ~50 ~7 ~165 minecraft:air
-setblock ~54 ~6 ~163 minecraft:air
-fill ~77 ~6 ~163 ~78 ~8 ~163 minecraft:air
-setblock ~-55 ~6 ~164 minecraft:air
-setblock ~-66 ~6 ~165 minecraft:air
-fill ~67 ~6 ~165 ~67 ~6 ~166 minecraft:air
-fill ~79 ~6 ~166 ~79 ~6 ~167 minecraft:air
-fill ~-81 ~6 ~167 ~-80 ~6 ~167 minecraft:air
-setblock ~-59 ~6 ~167 minecraft:air
-fill ~68 ~6 ~167 ~69 ~6 ~167 minecraft:air
-fill ~-90 ~6 ~168 ~-90 ~7 ~168 minecraft:air
-fill ~-82 ~6 ~168 ~-81 ~6 ~169 minecraft:air
-fill ~59 ~6 ~168 ~59 ~6 ~170 minecraft:air
-fill ~-87 ~6 ~169 ~-86 ~8 ~169 minecraft:air
-fill ~-57 ~6 ~169 ~-56 ~8 ~169 minecraft:air
-setblock ~47 ~6 ~169 minecraft:air
+setblock ~-73 ~-1 ~158 minecraft:cracked_stone_bricks
+fill ~-72 ~-1 ~158 ~-71 ~-1 ~158 minecraft:cobblestone
+setblock ~-70 ~-1 ~158 minecraft:polished_andesite
+setblock ~-69 ~-1 ~158 minecraft:cobblestone
+setblock ~-68 ~-1 ~158 minecraft:andesite
+setblock ~-67 ~-1 ~158 minecraft:cobblestone
+setblock ~-66 ~-1 ~158 minecraft:polished_andesite
+setblock ~-65 ~-1 ~158 minecraft:stone_bricks
+setblock ~-64 ~-1 ~158 minecraft:cracked_stone_bricks
+fill ~-63 ~-1 ~158 ~-62 ~-1 ~158 minecraft:stone_bricks
+setblock ~-61 ~-1 ~158 minecraft:andesite
+fill ~-60 ~-1 ~158 ~-55 ~-1 ~158 minecraft:stone_bricks
+setblock ~-54 ~-1 ~158 minecraft:andesite
+fill ~-53 ~-1 ~158 ~-53 ~-1 ~159 minecraft:stone_bricks
+setblock ~-52 ~-1 ~158 minecraft:cracked_stone_bricks
+setblock ~-51 ~-1 ~158 minecraft:cobblestone
+setblock ~-49 ~-1 ~158 minecraft:polished_andesite
+fill ~-48 ~-1 ~158 ~-48 ~-1 ~159 minecraft:stone_bricks
+fill ~-47 ~-1 ~158 ~-47 ~-1 ~159 minecraft:andesite
+setblock ~-46 ~-1 ~158 minecraft:stone_bricks
+setblock ~-44 ~-1 ~158 minecraft:stone_bricks
+fill ~-91 ~-1 ~159 ~-84 ~-1 ~159 minecraft:polished_andesite
+fill ~-82 ~-1 ~159 ~-81 ~-1 ~159 minecraft:polished_andesite
+fill ~-79 ~-1 ~159 ~-77 ~-1 ~159 minecraft:polished_andesite
+fill ~-75 ~-1 ~159 ~-74 ~-1 ~159 minecraft:polished_andesite
+fill ~-73 ~-1 ~159 ~-72 ~-1 ~175 minecraft:stone_bricks
+fill ~-71 ~-1 ~159 ~-71 ~-1 ~175 minecraft:polished_andesite
+setblock ~-70 ~-1 ~159 minecraft:rooted_dirt
+setblock ~-69 ~-1 ~159 minecraft:stone_bricks
+setblock ~-68 ~-1 ~159 minecraft:rooted_dirt
+setblock ~-67 ~-1 ~159 minecraft:andesite
+setblock ~-66 ~-1 ~159 minecraft:stone_bricks
+setblock ~-65 ~-1 ~159 minecraft:andesite
+setblock ~-64 ~-1 ~159 minecraft:rooted_dirt
+setblock ~-63 ~-1 ~159 minecraft:cracked_stone_bricks
+setblock ~-62 ~-1 ~159 minecraft:rooted_dirt
+setblock ~-61 ~-1 ~159 minecraft:cracked_stone_bricks
+setblock ~-60 ~-1 ~159 minecraft:andesite
+fill ~-59 ~-1 ~159 ~-58 ~-1 ~159 minecraft:cracked_stone_bricks
+setblock ~-57 ~-1 ~159 minecraft:polished_andesite
+setblock ~-56 ~-1 ~159 minecraft:stone_bricks
+setblock ~-55 ~-1 ~159 minecraft:polished_andesite
+setblock ~-54 ~-1 ~159 minecraft:stone_bricks
+fill ~-52 ~-1 ~159 ~-49 ~-1 ~159 minecraft:stone_bricks
+fill ~-46 ~-1 ~159 ~-44 ~-1 ~159 minecraft:andesite
+fill ~-91 ~-1 ~160 ~-91 ~-1 ~175 minecraft:polished_andesite
+setblock ~-90 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-89 ~-1 ~160 minecraft:white_wool
+setblock ~-88 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-87 ~-1 ~160 minecraft:white_wool
+setblock ~-86 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-85 ~-1 ~160 minecraft:white_wool
+setblock ~-84 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-83 ~-1 ~160 minecraft:white_wool
+setblock ~-82 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-81 ~-1 ~160 minecraft:white_wool
+setblock ~-80 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-79 ~-1 ~160 minecraft:white_wool
+setblock ~-78 ~-1 ~160 minecraft:light_blue_wool
+setblock ~-77 ~-1 ~160 minecraft:white_wool

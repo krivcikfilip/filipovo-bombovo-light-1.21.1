@@ -1,0 +1,1 @@
+summon text_display ~51 ~2.6 ~154 {Tags:["bb_npc2","bb_popisek","bb_pout_cedule"],billboard:"center",alignment:"center",view_range:0.8f,background:1610612736,text:'{"text":"Pouť se přestavuje","color":"gold","bold":true}',transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.2f,1.2f,1.2f]}}

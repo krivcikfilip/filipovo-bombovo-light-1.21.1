@@ -7,6 +7,8 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.ItemStackedOnOtherEvent', eve
 
 // Šicí stroj a látky z Plushie Buddies na nic nejsou: plyšáci se prodávají jen v Plyšárně. V prohlížeči receptů proto nestraší.
 RecipeViewerEvents.removeEntries('item', event => { ['workbench', 'thread', 'stuffing', 'fabric', 'sewing_needle'].forEach(x => event.remove('plushie_buddies:' + x)) })
+// Modely kasina a pouti jsou jen kulisy, v prohlížeči receptů taky nejsou.
+RecipeViewerEvents.removeEntries('item', event => { (global.bbKasModely || []).forEach(x => event.remove('bombovo:' + x)) })
 
 // ---------- JETPACKY ----------
 // Žádný jetpack nevyletí výš než JET_VYSKA bloků nad zem (nebo vodu) pod hráčem. Create Jetpack má stejný limit i ve vlastním nastavení
