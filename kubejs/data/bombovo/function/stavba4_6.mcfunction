@@ -1,8 +1,3 @@
-setblock ~-64 ~5 ~166 minecraft:air
-fill ~-83 ~5 ~167 ~-83 ~5 ~169 minecraft:air
-fill ~-79 ~5 ~167 ~-79 ~5 ~169 minecraft:air
-fill ~-89 ~5 ~168 ~-88 ~7 ~170 minecraft:air
-fill ~-58 ~5 ~168 ~-58 ~7 ~168 minecraft:air
 fill ~-90 ~5 ~169 ~-90 ~6 ~170 minecraft:air
 fill ~-48 ~5 ~169 ~-48 ~5 ~170 minecraft:air
 fill ~-87 ~5 ~170 ~-87 ~9 ~170 minecraft:air
@@ -23,6 +18,8 @@ fill ~-84 ~6 ~147 ~-84 ~7 ~147 minecraft:air
 setblock ~-87 ~6 ~148 minecraft:air
 fill ~-86 ~6 ~152 ~-86 ~6 ~153 minecraft:air
 setblock ~-85 ~6 ~153 minecraft:air
+fill ~-59 ~6 ~153 ~-58 ~6 ~153 minecraft:air
+setblock ~-57 ~6 ~154 minecraft:air
 setblock ~-89 ~6 ~155 minecraft:air
 setblock ~-88 ~6 ~156 minecraft:air
 fill ~-50 ~6 ~157 ~-50 ~8 ~157 minecraft:air
@@ -58,3 +55,6 @@ fill ~-58 ~6 ~173 ~-57 ~8 ~173 minecraft:air
 fill ~-88 ~7 ~133 ~-87 ~7 ~133 minecraft:air
 fill ~-83 ~7 ~138 ~-83 ~7 ~139 minecraft:air
 setblock ~-86 ~7 ~148 minecraft:air
+setblock ~-84 ~7 ~148 minecraft:air
+setblock ~-86 ~7 ~153 minecraft:air
+setblock ~-50 ~7 ~156 minecraft:air

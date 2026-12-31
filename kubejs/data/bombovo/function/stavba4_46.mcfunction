@@ -1,60 +1,60 @@
-setblock ~-49 ~17 ~167 minecraft:yellow_stained_glass
-fill ~-49 ~17 ~168 ~-49 ~18 ~168 minecraft:stone_bricks
-setblock ~106 ~18 ~-6 minecraft:air
-setblock ~105 ~18 ~-5 minecraft:air
-setblock ~108 ~18 ~-4 minecraft:air
-setblock ~-53 ~18 ~164 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-49 ~18 ~164 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-49 ~18 ~166 minecraft:cracked_stone_bricks
-setblock ~-53 ~18 ~167 minecraft:stone_bricks
-fill ~-51 ~18 ~167 ~-51 ~21 ~167 minecraft:air
-setblock ~-49 ~18 ~167 minecraft:stone_bricks
-fill ~107 ~19 ~-3 ~107 ~19 ~-1 minecraft:air
-fill ~105 ~19 ~-2 ~106 ~19 ~-2 minecraft:air
-setblock ~-53 ~19 ~162 minecraft:white_concrete
-fill ~-52 ~19 ~162 ~-52 ~19 ~164 minecraft:magenta_concrete
-setblock ~-51 ~19 ~162 minecraft:white_concrete
-fill ~-50 ~19 ~162 ~-50 ~19 ~164 minecraft:magenta_concrete
-setblock ~-49 ~19 ~162 minecraft:white_concrete
-setblock ~-53 ~19 ~163 minecraft:magenta_concrete
-setblock ~-51 ~19 ~163 minecraft:magenta_concrete
-setblock ~-49 ~19 ~163 minecraft:magenta_concrete
-setblock ~-53 ~19 ~164 minecraft:white_concrete
-setblock ~-51 ~19 ~164 minecraft:white_concrete
-setblock ~-49 ~19 ~164 minecraft:white_concrete
-fill ~-52 ~19 ~165 ~-50 ~19 ~165 minecraft:waxed_cut_copper
-fill ~-53 ~19 ~166 ~-53 ~19 ~168 minecraft:waxed_cut_copper
-fill ~-49 ~19 ~166 ~-49 ~19 ~168 minecraft:waxed_cut_copper
-fill ~-52 ~19 ~169 ~-50 ~19 ~169 minecraft:waxed_cut_copper
-setblock ~106 ~20 ~-1 minecraft:air
-setblock ~107 ~20 ~ minecraft:air
-fill ~-52 ~20 ~165 ~-50 ~23 ~165 minecraft:stone_bricks
-fill ~-53 ~20 ~166 ~-53 ~21 ~168 minecraft:stone_bricks
-fill ~-49 ~20 ~166 ~-49 ~21 ~167 minecraft:stone_bricks
-setblock ~-49 ~20 ~168 minecraft:cracked_stone_bricks
-fill ~-52 ~20 ~169 ~-50 ~21 ~169 minecraft:stone_bricks
-fill ~-49 ~21 ~168 ~-49 ~23 ~168 minecraft:stone_bricks
-fill ~-53 ~22 ~166 ~-53 ~23 ~166 minecraft:stone_bricks
-fill ~-49 ~22 ~166 ~-49 ~23 ~166 minecraft:stone_bricks
-setblock ~-53 ~22 ~167 minecraft:yellow_stained_glass
-setblock ~-51 ~22 ~167 minecraft:ochre_froglight
-setblock ~-49 ~22 ~167 minecraft:yellow_stained_glass
-fill ~-53 ~22 ~168 ~-53 ~23 ~168 minecraft:stone_bricks
-fill ~-52 ~22 ~169 ~-51 ~23 ~169 minecraft:stone_bricks
-setblock ~-50 ~22 ~169 minecraft:cracked_stone_bricks
-setblock ~-53 ~23 ~167 minecraft:stone_bricks
-fill ~-51 ~23 ~167 ~-51 ~26 ~167 minecraft:air
-setblock ~-49 ~23 ~167 minecraft:stone_bricks
-setblock ~-50 ~23 ~169 minecraft:stone_bricks
-setblock ~-53 ~23 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
-setblock ~-49 ~23 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
-fill ~-52 ~24 ~165 ~-50 ~24 ~165 minecraft:waxed_cut_copper
-fill ~-53 ~24 ~166 ~-53 ~24 ~168 minecraft:waxed_cut_copper
-fill ~-49 ~24 ~166 ~-49 ~24 ~168 minecraft:waxed_cut_copper
-fill ~-52 ~24 ~169 ~-50 ~24 ~169 minecraft:waxed_cut_copper
-setblock ~-53 ~24 ~170 minecraft:white_concrete
-fill ~-52 ~24 ~170 ~-52 ~24 ~172 minecraft:red_concrete
-setblock ~-51 ~24 ~170 minecraft:white_concrete
-fill ~-50 ~24 ~170 ~-50 ~24 ~172 minecraft:red_concrete
-setblock ~-49 ~24 ~170 minecraft:white_concrete
-setblock ~-53 ~24 ~171 minecraft:red_concrete
+fill ~116 ~4 ~-6 ~117 ~4 ~-5 minecraft:air
+fill ~108 ~4 ~-5 ~108 ~4 ~ minecraft:air
+fill ~111 ~4 ~-5 ~111 ~4 ~3 minecraft:air
+fill ~113 ~4 ~-5 ~115 ~4 ~-4 minecraft:air
+fill ~107 ~4 ~-4 ~107 ~4 ~-3 minecraft:air
+setblock ~110 ~4 ~-4 minecraft:polished_andesite
+fill ~117 ~4 ~-4 ~119 ~4 ~-4 minecraft:air
+setblock ~97 ~4 ~-3 minecraft:polished_andesite
+setblock ~101 ~4 ~-3 minecraft:air
+fill ~103 ~4 ~-3 ~105 ~4 ~-2 minecraft:air
+fill ~112 ~4 ~-3 ~114 ~4 ~-3 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
+fill ~115 ~4 ~-3 ~116 ~4 ~1 minecraft:air
+fill ~118 ~4 ~-3 ~119 ~4 ~-2 minecraft:air
+fill ~109 ~4 ~-2 ~109 ~4 ~1 minecraft:air
+fill ~113 ~4 ~-2 ~114 ~4 ~-2 minecraft:air
+setblock ~117 ~4 ~-2 minecraft:chiseled_stone_bricks
+fill ~120 ~4 ~-2 ~120 ~5 ~2 minecraft:air
+setblock ~107 ~4 ~-1 minecraft:air
+setblock ~112 ~4 ~-1 minecraft:air
+fill ~114 ~4 ~-1 ~114 ~4 ~ minecraft:air
+fill ~117 ~4 ~-1 ~117 ~4 ~ minecraft:barrel[facing=up]
+fill ~118 ~4 ~-1 ~118 ~4 ~1 minecraft:air
+fill ~96 ~4 ~ ~96 ~4 ~2 minecraft:air
+fill ~106 ~4 ~ ~106 ~20 ~ minecraft:air
+fill ~110 ~4 ~ ~110 ~4 ~1 minecraft:air
+setblock ~113 ~4 ~ minecraft:campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]
+fill ~119 ~4 ~ ~119 ~4 ~4 minecraft:air
+setblock ~95 ~4 ~1 minecraft:air
+setblock ~97 ~4 ~1 minecraft:air
+fill ~101 ~4 ~1 ~101 ~9 ~1 minecraft:air
+fill ~103 ~4 ~1 ~103 ~16 ~1 minecraft:air
+fill ~112 ~4 ~1 ~113 ~4 ~2 minecraft:air
+setblock ~117 ~4 ~1 minecraft:hay_block[axis=x]
+fill ~114 ~4 ~2 ~114 ~5 ~2 minecraft:air
+fill ~116 ~4 ~2 ~116 ~4 ~3 minecraft:air
+setblock ~117 ~4 ~2 minecraft:chiseled_stone_bricks
+fill ~97 ~4 ~3 ~97 ~5 ~3 minecraft:dark_oak_fence
+fill ~112 ~4 ~3 ~114 ~4 ~3 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight]
+fill ~117 ~4 ~3 ~118 ~4 ~4 minecraft:air
+fill ~109 ~4 ~4 ~109 ~4 ~5 minecraft:air
+setblock ~110 ~4 ~4 minecraft:polished_andesite
+fill ~112 ~4 ~4 ~115 ~4 ~5 minecraft:air
+setblock ~116 ~4 ~4 minecraft:polished_andesite
+setblock ~110 ~4 ~5 minecraft:air
+setblock ~118 ~4 ~5 minecraft:air
+fill ~111 ~4 ~6 ~111 ~4 ~7 minecraft:air
+fill ~113 ~4 ~6 ~117 ~4 ~6 minecraft:air
+setblock ~-76 ~4 ~7 minecraft:stripped_spruce_log[axis=y]
+setblock ~21 ~4 ~7 minecraft:stripped_spruce_log[axis=y]
+fill ~112 ~4 ~7 ~114 ~4 ~7 minecraft:air
+setblock ~-7 ~4 ~21 minecraft:stripped_spruce_log[axis=y]
+setblock ~4 ~4 ~76 minecraft:stripped_spruce_log[axis=y]
+setblock ~10 ~4 ~95 minecraft:stripped_spruce_log[axis=y]
+setblock ~-94 ~4 ~136 minecraft:dark_oak_slab[type=bottom]
+setblock ~-84 ~4 ~136 minecraft:dark_oak_slab[type=bottom]
+fill ~-89 ~4 ~138 ~-89 ~4 ~140 minecraft:dark_oak_slab[type=bottom]
+fill ~-94 ~4 ~141 ~-94 ~4 ~142 minecraft:white_concrete
+fill ~-92 ~4 ~141 ~-92 ~4 ~142 minecraft:white_concrete
+fill ~-90 ~4 ~141 ~-90 ~4 ~142 minecraft:white_concrete
+fill ~-88 ~4 ~141 ~-88 ~4 ~142 minecraft:white_concrete

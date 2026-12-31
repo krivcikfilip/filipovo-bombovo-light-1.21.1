@@ -1,60 +1,60 @@
-setblock ~-69 ~3 ~173 minecraft:black_concrete
-setblock ~-68 ~3 ~173 minecraft:yellow_concrete
-setblock ~-67 ~3 ~173 minecraft:black_concrete
-setblock ~-66 ~3 ~173 minecraft:yellow_concrete
-setblock ~-65 ~3 ~173 minecraft:black_concrete
-setblock ~-64 ~3 ~173 minecraft:yellow_concrete
-setblock ~-63 ~3 ~173 minecraft:black_concrete
-setblock ~-91 ~3 ~175 minecraft:waxed_copper_block
-fill ~-90 ~3 ~175 ~-88 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-87 ~3 ~175 minecraft:waxed_copper_block
-fill ~-86 ~3 ~175 ~-84 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-83 ~3 ~175 minecraft:waxed_copper_block
-fill ~-82 ~3 ~175 ~-80 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-79 ~3 ~175 minecraft:waxed_copper_block
-fill ~-78 ~3 ~175 ~-76 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-75 ~3 ~175 minecraft:waxed_copper_block
-setblock ~-73 ~3 ~175 minecraft:ochre_froglight
-setblock ~-58 ~3 ~175 minecraft:ochre_froglight
-setblock ~-44 ~3 ~175 minecraft:ochre_froglight
-fill ~111 ~4 ~-7 ~115 ~4 ~-6 minecraft:air
-fill ~110 ~4 ~-6 ~110 ~4 ~-5 minecraft:air
-fill ~116 ~4 ~-6 ~117 ~4 ~-5 minecraft:air
-fill ~108 ~4 ~-5 ~108 ~4 ~ minecraft:air
-fill ~111 ~4 ~-5 ~111 ~4 ~3 minecraft:air
-fill ~113 ~4 ~-5 ~115 ~4 ~-4 minecraft:air
-fill ~107 ~4 ~-4 ~107 ~4 ~-3 minecraft:air
-setblock ~110 ~4 ~-4 minecraft:polished_andesite
-fill ~117 ~4 ~-4 ~119 ~4 ~-4 minecraft:air
-setblock ~97 ~4 ~-3 minecraft:polished_andesite
-setblock ~101 ~4 ~-3 minecraft:air
-setblock ~102 ~4 ~-3 minecraft:polished_andesite
-fill ~103 ~4 ~-3 ~105 ~4 ~-2 minecraft:air
-fill ~112 ~4 ~-3 ~114 ~4 ~-3 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
-fill ~115 ~4 ~-3 ~116 ~4 ~1 minecraft:air
-fill ~118 ~4 ~-3 ~119 ~4 ~-2 minecraft:air
-fill ~109 ~4 ~-2 ~109 ~4 ~1 minecraft:air
-fill ~113 ~4 ~-2 ~114 ~4 ~-2 minecraft:air
-setblock ~117 ~4 ~-2 minecraft:chiseled_stone_bricks
-fill ~120 ~4 ~-2 ~120 ~5 ~2 minecraft:air
-setblock ~107 ~4 ~-1 minecraft:air
-setblock ~112 ~4 ~-1 minecraft:air
-fill ~114 ~4 ~-1 ~114 ~4 ~ minecraft:air
-fill ~117 ~4 ~-1 ~117 ~4 ~ minecraft:barrel[facing=up]
-fill ~118 ~4 ~-1 ~118 ~4 ~1 minecraft:air
-fill ~96 ~4 ~ ~96 ~4 ~2 minecraft:air
-fill ~106 ~4 ~ ~106 ~20 ~ minecraft:air
-fill ~110 ~4 ~ ~110 ~4 ~1 minecraft:air
-setblock ~113 ~4 ~ minecraft:campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]
-fill ~119 ~4 ~ ~119 ~4 ~4 minecraft:air
-setblock ~95 ~4 ~1 minecraft:air
-setblock ~97 ~4 ~1 minecraft:air
-fill ~101 ~4 ~1 ~101 ~9 ~1 minecraft:air
-fill ~103 ~4 ~1 ~103 ~16 ~1 minecraft:air
-fill ~112 ~4 ~1 ~113 ~4 ~2 minecraft:air
-setblock ~117 ~4 ~1 minecraft:hay_block[axis=x]
-fill ~114 ~4 ~2 ~114 ~5 ~2 minecraft:air
-fill ~116 ~4 ~2 ~116 ~4 ~3 minecraft:air
-setblock ~117 ~4 ~2 minecraft:chiseled_stone_bricks
-fill ~97 ~4 ~3 ~97 ~5 ~3 minecraft:dark_oak_fence
-fill ~102 ~4 ~3 ~102 ~5 ~3 minecraft:dark_oak_fence
+setblock ~-62 ~1 ~-82 minecraft:lilac[half=upper]
+setblock ~-61 ~1 ~-82 minecraft:rose_bush[half=upper]
+setblock ~-60 ~1 ~-82 minecraft:lilac[half=upper]
+setblock ~-59 ~1 ~-82 minecraft:rose_bush[half=upper]
+setblock ~-58 ~1 ~-82 minecraft:lilac[half=upper]
+fill ~-57 ~1 ~-82 ~-57 ~2 ~-82 minecraft:dark_oak_fence
+fill ~-25 ~1 ~-79 ~-25 ~2 ~-79 minecraft:dark_oak_fence
+fill ~56 ~1 ~-51 ~56 ~4 ~-51 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~55 ~1 ~-50 ~55 ~4 ~-50 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~57 ~1 ~-50 ~57 ~4 ~-50 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~56 ~1 ~-49 ~56 ~4 ~-49 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~7 ~1 ~-22 ~7 ~4 ~-22 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~6 ~1 ~-21 ~6 ~4 ~-21 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~8 ~1 ~-21 ~8 ~4 ~-21 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~7 ~1 ~-20 ~7 ~4 ~-20 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~-21 ~1 ~-8 ~-21 ~4 ~-8 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~76 ~1 ~-8 ~76 ~4 ~-8 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~-22 ~1 ~-7 ~-22 ~4 ~-7 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~-20 ~1 ~-7 ~-20 ~4 ~-7 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~75 ~1 ~-7 ~75 ~4 ~-7 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~77 ~1 ~-7 ~77 ~4 ~-7 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~-21 ~1 ~-6 ~-21 ~4 ~-6 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~76 ~1 ~-6 ~76 ~4 ~-6 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~112 ~1 ~-6 ~114 ~2 ~6 minecraft:dirt
+fill ~110 ~1 ~-5 ~111 ~2 ~5 minecraft:dirt
+fill ~115 ~1 ~-5 ~116 ~2 ~5 minecraft:dirt
+fill ~109 ~1 ~-4 ~109 ~2 ~4 minecraft:dirt
+fill ~117 ~1 ~-4 ~117 ~2 ~4 minecraft:dirt
+setblock ~94 ~1 ~-3 minecraft:mossy_stone_bricks
+fill ~96 ~1 ~-3 ~104 ~1 ~-3 minecraft:dirt
+fill ~108 ~1 ~-3 ~108 ~2 ~5 minecraft:dirt
+fill ~118 ~1 ~-3 ~118 ~2 ~3 minecraft:dirt
+fill ~93 ~1 ~-2 ~93 ~2 ~2 minecraft:air
+fill ~94 ~1 ~-2 ~94 ~1 ~-1 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~106 ~1 ~-2 ~107 ~2 ~3 minecraft:dirt
+fill ~119 ~1 ~-1 ~119 ~2 ~1 minecraft:dirt
+setblock ~94 ~1 ~ minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~94 ~1 ~1 ~94 ~1 ~2 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~96 ~1 ~3 ~105 ~1 ~3 minecraft:dirt
+fill ~107 ~1 ~4 ~107 ~2 ~4 minecraft:dirt
+fill ~-76 ~1 ~6 ~-76 ~4 ~6 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~21 ~1 ~6 ~21 ~4 ~6 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~-77 ~1 ~7 ~-77 ~4 ~7 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~-75 ~1 ~7 ~-75 ~4 ~7 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~20 ~1 ~7 ~20 ~4 ~7 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~22 ~1 ~7 ~22 ~4 ~7 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~-76 ~1 ~8 ~-76 ~4 ~8 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~21 ~1 ~8 ~21 ~4 ~8 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~-84 ~1 ~16 ~-84 ~2 ~16 minecraft:dark_oak_fence
+fill ~-7 ~1 ~20 ~-7 ~4 ~20 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~-8 ~1 ~21 ~-8 ~4 ~21 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~-6 ~1 ~21 ~-6 ~4 ~21 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~-7 ~1 ~22 ~-7 ~4 ~22 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~4 ~1 ~75 ~4 ~4 ~75 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~3 ~1 ~76 ~3 ~4 ~76 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~5 ~1 ~76 ~5 ~4 ~76 minecraft:spruce_wall_sign[facing=east,waterlogged=false]
+fill ~4 ~1 ~77 ~4 ~4 ~77 minecraft:spruce_wall_sign[facing=south,waterlogged=false]
+fill ~10 ~1 ~94 ~10 ~4 ~94 minecraft:spruce_wall_sign[facing=north,waterlogged=false]
+fill ~9 ~1 ~95 ~9 ~4 ~95 minecraft:spruce_wall_sign[facing=west,waterlogged=false]
+fill ~11 ~1 ~95 ~11 ~4 ~95 minecraft:spruce_wall_sign[facing=east,waterlogged=false]

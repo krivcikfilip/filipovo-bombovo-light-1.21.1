@@ -1,60 +1,60 @@
-fill ~94 ~-1 ~-3 ~95 ~-1 ~-3 minecraft:mossy_stone_bricks
-fill ~90 ~-1 ~-2 ~90 ~-1 ~-1 minecraft:andesite
-setblock ~91 ~-1 ~-2 minecraft:cracked_stone_bricks
-setblock ~92 ~-1 ~-2 minecraft:polished_andesite
-fill ~94 ~-1 ~-2 ~94 ~ ~2 minecraft:dirt
-setblock ~91 ~-1 ~-1 minecraft:cobblestone
-setblock ~92 ~-1 ~-1 minecraft:stone_bricks
-setblock ~90 ~-1 ~ minecraft:polished_andesite
-fill ~91 ~-1 ~ ~91 ~-1 ~1 minecraft:stone_bricks
-setblock ~92 ~-1 ~ minecraft:andesite
-setblock ~90 ~-1 ~1 minecraft:stone_bricks
-setblock ~92 ~-1 ~1 minecraft:cracked_stone_bricks
-setblock ~90 ~-1 ~2 minecraft:andesite
-setblock ~91 ~-1 ~2 minecraft:polished_andesite
-setblock ~92 ~-1 ~2 minecraft:cobblestone
-fill ~93 ~-1 ~3 ~95 ~-1 ~3 minecraft:stone_bricks
-fill ~-82 ~-1 ~9 ~-82 ~-1 ~11 minecraft:stone_bricks
-fill ~-84 ~-1 ~11 ~-83 ~-1 ~12 minecraft:grass_block
-setblock ~-82 ~-1 ~12 minecraft:cracked_stone_bricks
-setblock ~-84 ~-1 ~13 minecraft:rooted_dirt
-setblock ~-83 ~-1 ~13 minecraft:grass_block
-setblock ~-82 ~-1 ~13 minecraft:polished_andesite
-setblock ~-82 ~-1 ~14 minecraft:cobblestone
-setblock ~-82 ~-1 ~15 minecraft:cracked_stone_bricks
-setblock ~-82 ~-1 ~16 minecraft:cobblestone
-setblock ~-84 ~-1 ~17 minecraft:rooted_dirt
-setblock ~-83 ~-1 ~17 minecraft:grass_block
-setblock ~-82 ~-1 ~17 minecraft:cracked_stone_bricks
-fill ~-84 ~-1 ~18 ~-84 ~-1 ~19 minecraft:grass_block
-setblock ~-83 ~-1 ~18 minecraft:rooted_dirt
-setblock ~-82 ~-1 ~18 minecraft:stone_bricks
-setblock ~-83 ~-1 ~19 minecraft:grass_block
-setblock ~-82 ~-1 ~19 minecraft:cobblestone
-setblock ~-82 ~-1 ~20 minecraft:stone_bricks
-setblock ~-82 ~-1 ~21 minecraft:andesite
-setblock ~-82 ~-1 ~22 minecraft:polished_andesite
-setblock ~24 ~-1 ~22 minecraft:dirt
-fill ~25 ~-1 ~22 ~36 ~-1 ~23 minecraft:grass_block
-setblock ~37 ~-1 ~22 minecraft:dirt
-fill ~-84 ~-1 ~23 ~-83 ~-1 ~24 minecraft:grass_block
-setblock ~-82 ~-1 ~23 minecraft:cobblestone
-fill ~24 ~-1 ~23 ~24 ~-1 ~25 minecraft:grass_block
-fill ~37 ~-1 ~23 ~37 ~-1 ~25 minecraft:grass_block
-fill ~-82 ~-1 ~24 ~-82 ~-1 ~27 minecraft:stone_bricks
-setblock ~25 ~-1 ~24 minecraft:dirt
-fill ~26 ~-1 ~24 ~35 ~-1 ~26 minecraft:grass_block
-setblock ~36 ~-1 ~24 minecraft:dirt
-setblock ~-84 ~-1 ~25 minecraft:rooted_dirt
-setblock ~-83 ~-1 ~25 minecraft:grass_block
-fill ~25 ~-1 ~25 ~25 ~-1 ~26 minecraft:grass_block
-fill ~36 ~-1 ~25 ~36 ~-1 ~26 minecraft:grass_block
-setblock ~24 ~-1 ~26 minecraft:dirt
-setblock ~37 ~-1 ~26 minecraft:dirt
-setblock ~-82 ~-1 ~28 minecraft:cracked_stone_bricks
-setblock ~-82 ~-1 ~29 minecraft:stone_bricks
-setblock ~-91 ~-1 ~134 minecraft:polished_andesite
-setblock ~-90 ~-1 ~134 minecraft:smooth_stone
-setblock ~-89 ~-1 ~134 minecraft:polished_andesite
-setblock ~-88 ~-1 ~134 minecraft:smooth_stone
-setblock ~-87 ~-1 ~134 minecraft:polished_andesite
+fill ~24 ~3 ~103 ~24 ~6 ~103 minecraft:air
+fill ~34 ~3 ~103 ~34 ~5 ~103 minecraft:air
+fill ~44 ~3 ~103 ~44 ~5 ~103 minecraft:air
+setblock ~33 ~3 ~105 minecraft:air
+setblock ~43 ~3 ~105 minecraft:air
+fill ~52 ~3 ~110 ~52 ~6 ~110 minecraft:air
+fill ~54 ~3 ~110 ~54 ~6 ~110 minecraft:air
+setblock ~50 ~3 ~118 minecraft:air
+setblock ~57 ~3 ~118 minecraft:air
+fill ~52 ~3 ~119 ~52 ~5 ~119 minecraft:air
+fill ~55 ~3 ~119 ~55 ~5 ~119 minecraft:air
+setblock ~50 ~3 ~127 minecraft:air
+setblock ~57 ~3 ~127 minecraft:air
+fill ~52 ~3 ~128 ~52 ~5 ~128 minecraft:air
+fill ~55 ~3 ~128 ~55 ~5 ~128 minecraft:air
+setblock ~50 ~3 ~136 minecraft:air
+setblock ~57 ~3 ~136 minecraft:air
+fill ~52 ~3 ~137 ~52 ~5 ~137 minecraft:air
+fill ~55 ~3 ~137 ~55 ~5 ~137 minecraft:air
+setblock ~50 ~3 ~145 minecraft:air
+setblock ~57 ~3 ~145 minecraft:air
+fill ~52 ~3 ~146 ~52 ~5 ~146 minecraft:air
+fill ~55 ~3 ~146 ~55 ~5 ~146 minecraft:air
+fill ~-91 ~3 ~148 ~-91 ~5 ~154 minecraft:air
+fill ~-90 ~3 ~160 ~-86 ~3 ~164 minecraft:air
+fill ~-84 ~3 ~160 ~-76 ~3 ~164 minecraft:air
+fill ~-85 ~3 ~161 ~-85 ~3 ~164 minecraft:air
+fill ~-71 ~3 ~161 ~-71 ~4 ~164 minecraft:air
+fill ~-61 ~3 ~161 ~-61 ~4 ~164 minecraft:air
+fill ~-73 ~3 ~165 ~-72 ~3 ~170 minecraft:air
+fill ~-74 ~3 ~166 ~-74 ~3 ~171 minecraft:air
+fill ~-69 ~3 ~167 ~-63 ~3 ~168 minecraft:air
+fill ~-69 ~3 ~169 ~-68 ~3 ~172 minecraft:air
+fill ~-64 ~3 ~169 ~-63 ~3 ~172 minecraft:air
+fill ~-67 ~3 ~172 ~-65 ~3 ~172 minecraft:air
+fill ~-70 ~3 ~175 ~-70 ~9 ~175 minecraft:air
+fill ~-62 ~3 ~175 ~-62 ~9 ~175 minecraft:air
+fill ~102 ~4 ~-3 ~102 ~7 ~-3 minecraft:air
+fill ~24 ~4 ~98 ~24 ~6 ~98 minecraft:air
+fill ~24 ~4 ~100 ~24 ~6 ~102 minecraft:air
+setblock ~34 ~4 ~100 minecraft:air
+setblock ~44 ~4 ~100 minecraft:air
+setblock ~34 ~4 ~102 minecraft:air
+setblock ~44 ~4 ~102 minecraft:air
+fill ~24 ~4 ~104 ~24 ~6 ~104 minecraft:air
+fill ~51 ~4 ~110 ~51 ~6 ~110 minecraft:air
+fill ~53 ~4 ~110 ~53 ~6 ~110 minecraft:air
+fill ~55 ~4 ~110 ~55 ~6 ~110 minecraft:air
+fill ~53 ~4 ~119 ~54 ~4 ~119 minecraft:air
+fill ~53 ~4 ~128 ~54 ~4 ~128 minecraft:air
+fill ~53 ~4 ~137 ~54 ~4 ~137 minecraft:air
+fill ~53 ~4 ~146 ~54 ~4 ~146 minecraft:air
+setblock ~-74 ~4 ~166 minecraft:air
+fill ~-90 ~4 ~175 ~-76 ~4 ~175 minecraft:air
+fill ~-74 ~4 ~175 ~-72 ~4 ~175 minecraft:air
+fill ~-69 ~4 ~175 ~-63 ~9 ~175 minecraft:air
+setblock ~34 ~5 ~98 minecraft:air
+setblock ~44 ~5 ~98 minecraft:air
+setblock ~34 ~5 ~104 minecraft:air
+setblock ~44 ~5 ~104 minecraft:air

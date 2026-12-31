@@ -1,60 +1,60 @@
-setblock ~-65 ~-1 ~162 minecraft:lime_wool
-setblock ~-64 ~-1 ~162 minecraft:red_wool
-setblock ~-63 ~-1 ~162 minecraft:yellow_wool
-setblock ~-62 ~-1 ~162 minecraft:red_wool
-fill ~-57 ~-1 ~162 ~-56 ~-1 ~162 minecraft:grass_block
-fill ~-55 ~-1 ~162 ~-54 ~-1 ~163 minecraft:polished_andesite
-setblock ~-53 ~-1 ~162 minecraft:white_concrete
-fill ~-52 ~-1 ~162 ~-52 ~-1 ~164 minecraft:lime_concrete
-setblock ~-51 ~-1 ~162 minecraft:white_concrete
-fill ~-50 ~-1 ~162 ~-50 ~-1 ~164 minecraft:lime_concrete
-setblock ~-49 ~-1 ~162 minecraft:white_concrete
-fill ~-48 ~-1 ~162 ~-47 ~-1 ~162 minecraft:polished_andesite
-fill ~-46 ~-1 ~162 ~-45 ~-1 ~162 minecraft:grass_block
-setblock ~-90 ~-1 ~163 minecraft:white_wool
-setblock ~-89 ~-1 ~163 minecraft:light_blue_wool
-setblock ~-88 ~-1 ~163 minecraft:white_wool
-setblock ~-87 ~-1 ~163 minecraft:ochre_froglight
-setblock ~-86 ~-1 ~163 minecraft:white_wool
-setblock ~-85 ~-1 ~163 minecraft:light_blue_wool
-setblock ~-84 ~-1 ~163 minecraft:white_wool
-setblock ~-83 ~-1 ~163 minecraft:ochre_froglight
-setblock ~-82 ~-1 ~163 minecraft:white_wool
-setblock ~-81 ~-1 ~163 minecraft:light_blue_wool
-setblock ~-80 ~-1 ~163 minecraft:white_wool
-setblock ~-79 ~-1 ~163 minecraft:ochre_froglight
-setblock ~-78 ~-1 ~163 minecraft:white_wool
-setblock ~-77 ~-1 ~163 minecraft:light_blue_wool
-setblock ~-76 ~-1 ~163 minecraft:white_wool
-setblock ~-70 ~-1 ~163 minecraft:pink_wool
-setblock ~-69 ~-1 ~163 minecraft:orange_wool
-setblock ~-68 ~-1 ~163 minecraft:pink_wool
-setblock ~-67 ~-1 ~163 minecraft:orange_wool
-setblock ~-66 ~-1 ~163 minecraft:lime_wool
-setblock ~-65 ~-1 ~163 minecraft:red_wool
-setblock ~-64 ~-1 ~163 minecraft:yellow_wool
-setblock ~-63 ~-1 ~163 minecraft:light_blue_wool
-setblock ~-62 ~-1 ~163 minecraft:lime_wool
-fill ~-57 ~-1 ~163 ~-57 ~-1 ~164 minecraft:grass_block
-fill ~-56 ~-1 ~163 ~-56 ~-1 ~164 minecraft:polished_andesite
-setblock ~-53 ~-1 ~163 minecraft:lime_concrete
-setblock ~-51 ~-1 ~163 minecraft:lime_concrete
-setblock ~-49 ~-1 ~163 minecraft:lime_concrete
-setblock ~-48 ~-1 ~163 minecraft:cobblestone
-fill ~-47 ~-1 ~163 ~-46 ~-1 ~164 minecraft:polished_andesite
-fill ~-45 ~-1 ~163 ~-45 ~-1 ~164 minecraft:grass_block
-setblock ~-90 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-89 ~-1 ~164 minecraft:white_wool
-setblock ~-88 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-87 ~-1 ~164 minecraft:white_wool
-setblock ~-86 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-85 ~-1 ~164 minecraft:white_wool
-setblock ~-84 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-83 ~-1 ~164 minecraft:white_wool
-setblock ~-82 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-81 ~-1 ~164 minecraft:white_wool
-setblock ~-80 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-79 ~-1 ~164 minecraft:white_wool
-setblock ~-78 ~-1 ~164 minecraft:light_blue_wool
-setblock ~-77 ~-1 ~164 minecraft:white_wool
-setblock ~-76 ~-1 ~164 minecraft:light_blue_wool
+setblock ~-90 ~-1 ~144 minecraft:polished_andesite
+setblock ~-89 ~-1 ~144 minecraft:smooth_stone
+setblock ~-88 ~-1 ~144 minecraft:polished_andesite
+setblock ~-87 ~-1 ~144 minecraft:smooth_stone
+setblock ~-86 ~-1 ~144 minecraft:polished_andesite
+setblock ~-85 ~-1 ~144 minecraft:smooth_stone
+setblock ~-84 ~-1 ~144 minecraft:polished_andesite
+setblock ~-83 ~-1 ~144 minecraft:stone_bricks
+setblock ~-94 ~-1 ~145 minecraft:smooth_stone
+fill ~-93 ~-1 ~145 ~-91 ~-1 ~145 minecraft:orange_concrete
+setblock ~-90 ~-1 ~145 minecraft:smooth_stone
+setblock ~-89 ~-1 ~145 minecraft:polished_andesite
+setblock ~-88 ~-1 ~145 minecraft:smooth_stone
+fill ~-87 ~-1 ~145 ~-85 ~-1 ~145 minecraft:orange_concrete
+setblock ~-84 ~-1 ~145 minecraft:smooth_stone
+setblock ~-83 ~-1 ~145 minecraft:cracked_stone_bricks
+setblock ~-82 ~-1 ~145 minecraft:stone_bricks
+setblock ~-81 ~-1 ~145 minecraft:polished_andesite
+setblock ~-94 ~-1 ~146 minecraft:polished_andesite
+setblock ~-93 ~-1 ~146 minecraft:smooth_stone
+setblock ~-92 ~-1 ~146 minecraft:polished_andesite
+setblock ~-91 ~-1 ~146 minecraft:smooth_stone
+setblock ~-90 ~-1 ~146 minecraft:polished_andesite
+setblock ~-89 ~-1 ~146 minecraft:smooth_stone
+setblock ~-88 ~-1 ~146 minecraft:polished_andesite
+setblock ~-87 ~-1 ~146 minecraft:smooth_stone
+fill ~-86 ~-1 ~146 ~-86 ~-1 ~147 minecraft:polished_andesite
+setblock ~-85 ~-1 ~146 minecraft:smooth_stone
+setblock ~-84 ~-1 ~146 minecraft:polished_andesite
+setblock ~-83 ~-1 ~146 minecraft:stone_bricks
+setblock ~-82 ~-1 ~146 minecraft:andesite
+setblock ~-81 ~-1 ~146 minecraft:stone_bricks
+fill ~-94 ~-1 ~147 ~-93 ~-1 ~147 minecraft:stone_bricks
+setblock ~-92 ~-1 ~147 minecraft:andesite
+fill ~-91 ~-1 ~147 ~-90 ~-1 ~147 minecraft:cobblestone
+setblock ~-89 ~-1 ~147 minecraft:andesite
+setblock ~-88 ~-1 ~147 minecraft:stone_bricks
+fill ~-87 ~-1 ~147 ~-87 ~-1 ~148 minecraft:andesite
+setblock ~-85 ~-1 ~147 minecraft:stone_bricks
+setblock ~-84 ~-1 ~147 minecraft:cracked_stone_bricks
+setblock ~-83 ~-1 ~147 minecraft:cobblestone
+setblock ~-82 ~-1 ~147 minecraft:cracked_stone_bricks
+setblock ~-81 ~-1 ~147 minecraft:cobblestone
+setblock ~-94 ~-1 ~148 minecraft:cobblestone
+fill ~-93 ~-1 ~148 ~-92 ~-1 ~148 minecraft:stone_bricks
+setblock ~-91 ~-1 ~148 minecraft:cracked_stone_bricks
+setblock ~-90 ~-1 ~148 minecraft:andesite
+fill ~-89 ~-1 ~148 ~-88 ~-1 ~148 minecraft:cobblestone
+fill ~-86 ~-1 ~148 ~-86 ~-1 ~149 minecraft:andesite
+setblock ~-85 ~-1 ~148 minecraft:cracked_stone_bricks
+fill ~-84 ~-1 ~148 ~-81 ~-1 ~149 minecraft:stone_bricks
+setblock ~-94 ~-1 ~149 minecraft:andesite
+setblock ~-93 ~-1 ~149 minecraft:rooted_dirt
+fill ~-92 ~-1 ~149 ~-92 ~-1 ~150 minecraft:stone_bricks
+setblock ~-91 ~-1 ~149 minecraft:cobblestone
+setblock ~-90 ~-1 ~149 minecraft:cracked_stone_bricks
+setblock ~-89 ~-1 ~149 minecraft:andesite
+fill ~-88 ~-1 ~149 ~-88 ~-1 ~150 minecraft:polished_andesite
+setblock ~-87 ~-1 ~149 minecraft:cracked_stone_bricks
+setblock ~-85 ~-1 ~149 minecraft:polished_andesite

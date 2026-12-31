@@ -1,60 +1,60 @@
-setblock ~-82 ~3 ~156 minecraft:ochre_froglight
-setblock ~-91 ~3 ~159 minecraft:waxed_copper_block
-fill ~-90 ~3 ~159 ~-88 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-87 ~3 ~159 minecraft:waxed_copper_block
-fill ~-86 ~3 ~159 ~-84 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-83 ~3 ~159 minecraft:waxed_copper_block
-fill ~-82 ~3 ~159 ~-80 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-79 ~3 ~159 minecraft:waxed_copper_block
-fill ~-78 ~3 ~159 ~-76 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-75 ~3 ~159 minecraft:waxed_copper_block
-fill ~-91 ~3 ~160 ~-91 ~3 ~162 minecraft:waxed_cut_copper
-fill ~-90 ~3 ~160 ~-88 ~3 ~162 minecraft:red_concrete
-fill ~-87 ~3 ~160 ~-85 ~3 ~162 minecraft:yellow_concrete
-fill ~-84 ~3 ~160 ~-82 ~3 ~162 minecraft:white_concrete
-fill ~-81 ~3 ~160 ~-79 ~3 ~162 minecraft:blue_concrete
-fill ~-78 ~3 ~160 ~-76 ~3 ~162 minecraft:lime_concrete
-fill ~-75 ~3 ~160 ~-75 ~3 ~162 minecraft:waxed_cut_copper
-setblock ~-71 ~3 ~160 minecraft:dark_oak_planks
-setblock ~-61 ~3 ~160 minecraft:dark_oak_planks
-fill ~-71 ~3 ~161 ~-71 ~3 ~164 minecraft:waxed_cut_copper
-fill ~-61 ~3 ~161 ~-61 ~3 ~164 minecraft:waxed_cut_copper
-setblock ~-91 ~3 ~163 minecraft:waxed_copper_block
-fill ~-90 ~3 ~163 ~-88 ~3 ~165 minecraft:blue_concrete
-fill ~-87 ~3 ~163 ~-85 ~3 ~165 minecraft:lime_concrete
-fill ~-84 ~3 ~163 ~-82 ~3 ~165 minecraft:red_concrete
-fill ~-81 ~3 ~163 ~-79 ~3 ~165 minecraft:yellow_concrete
-fill ~-78 ~3 ~163 ~-76 ~3 ~165 minecraft:white_concrete
-setblock ~-75 ~3 ~163 minecraft:waxed_copper_block
-fill ~-91 ~3 ~164 ~-91 ~3 ~166 minecraft:waxed_cut_copper
-fill ~-75 ~3 ~164 ~-75 ~3 ~166 minecraft:waxed_cut_copper
-fill ~-73 ~3 ~165 ~-72 ~3 ~165 minecraft:stone_brick_stairs[facing=south]
-setblock ~-71 ~3 ~165 minecraft:waxed_copper_block
-setblock ~-61 ~3 ~165 minecraft:waxed_copper_block
-fill ~-90 ~3 ~166 ~-88 ~3 ~168 minecraft:yellow_concrete
-fill ~-87 ~3 ~166 ~-85 ~3 ~168 minecraft:white_concrete
-fill ~-84 ~3 ~166 ~-82 ~3 ~168 minecraft:blue_concrete
-fill ~-81 ~3 ~166 ~-79 ~3 ~168 minecraft:lime_concrete
-fill ~-78 ~3 ~166 ~-76 ~3 ~168 minecraft:red_concrete
-fill ~-74 ~3 ~166 ~-74 ~3 ~175 minecraft:spruce_planks
-setblock ~-73 ~3 ~166 minecraft:ochre_froglight
-fill ~-72 ~3 ~166 ~-72 ~3 ~175 minecraft:spruce_planks
-fill ~-71 ~3 ~166 ~-71 ~3 ~169 minecraft:waxed_cut_copper
-fill ~-61 ~3 ~166 ~-61 ~3 ~169 minecraft:waxed_cut_copper
-setblock ~-91 ~3 ~167 minecraft:waxed_copper_block
-setblock ~-75 ~3 ~167 minecraft:waxed_copper_block
-fill ~-73 ~3 ~167 ~-73 ~3 ~168 minecraft:spruce_planks
-setblock ~-69 ~3 ~167 minecraft:black_concrete
-setblock ~-68 ~3 ~167 minecraft:yellow_concrete
-setblock ~-67 ~3 ~167 minecraft:black_concrete
-setblock ~-66 ~3 ~167 minecraft:yellow_concrete
-setblock ~-65 ~3 ~167 minecraft:black_concrete
-setblock ~-64 ~3 ~167 minecraft:yellow_concrete
-setblock ~-63 ~3 ~167 minecraft:black_concrete
-setblock ~-53 ~3 ~167 minecraft:stone_bricks
-fill ~-51 ~3 ~167 ~-51 ~6 ~167 minecraft:air
-setblock ~-49 ~3 ~167 minecraft:stone_bricks
-fill ~-91 ~3 ~168 ~-91 ~3 ~170 minecraft:waxed_cut_copper
-fill ~-75 ~3 ~168 ~-75 ~3 ~170 minecraft:waxed_cut_copper
-setblock ~-69 ~3 ~168 minecraft:yellow_concrete
-setblock ~-68 ~3 ~168 minecraft:light_gray_concrete
+fill ~-66 ~ ~166 ~-66 ~3 ~166 minecraft:red_concrete
+fill ~-65 ~ ~166 ~-65 ~3 ~166 minecraft:white_concrete
+fill ~-64 ~ ~166 ~-64 ~3 ~166 minecraft:red_concrete
+fill ~-63 ~ ~166 ~-63 ~3 ~166 minecraft:white_concrete
+fill ~-62 ~ ~166 ~-62 ~7 ~166 minecraft:red_concrete
+setblock ~-61 ~ ~166 minecraft:ochre_froglight
+setblock ~-59 ~ ~166 minecraft:polished_andesite
+fill ~-53 ~ ~166 ~-53 ~ ~168 minecraft:stone_bricks
+fill ~-52 ~ ~166 ~-50 ~1 ~168 minecraft:air
+fill ~-49 ~ ~166 ~-49 ~1 ~168 minecraft:stone_bricks
+fill ~-71 ~ ~167 ~-71 ~ ~170 minecraft:dark_oak_fence
+fill ~-61 ~ ~167 ~-61 ~ ~170 minecraft:dark_oak_fence
+setblock ~-60 ~ ~167 minecraft:cornflower
+fill ~-73 ~ ~168 ~-72 ~ ~168 minecraft:stone_brick_stairs[facing=south]
+fill ~-91 ~ ~169 ~-91 ~2 ~169 minecraft:stripped_dark_oak_log
+fill ~-75 ~ ~169 ~-75 ~2 ~169 minecraft:stripped_dark_oak_log
+fill ~-73 ~ ~169 ~-72 ~ ~171 minecraft:stone_bricks
+setblock ~-60 ~ ~169 minecraft:poppy
+fill ~-53 ~ ~169 ~-53 ~27 ~169 minecraft:stripped_dark_oak_log
+fill ~-50 ~ ~169 ~-50 ~2 ~169 minecraft:stone_bricks
+fill ~-49 ~ ~169 ~-49 ~27 ~169 minecraft:stripped_dark_oak_log
+fill ~-91 ~ ~170 ~-91 ~ ~172 minecraft:dark_oak_fence
+fill ~-75 ~ ~170 ~-75 ~ ~172 minecraft:dark_oak_fence
+setblock ~-59 ~ ~170 minecraft:oxeye_daisy
+fill ~-71 ~ ~171 ~-71 ~2 ~171 minecraft:stripped_dark_oak_log
+fill ~-61 ~ ~171 ~-61 ~2 ~171 minecraft:stripped_dark_oak_log
+setblock ~-57 ~ ~171 minecraft:allium
+fill ~-71 ~ ~172 ~-71 ~ ~175 minecraft:dark_oak_fence
+fill ~-61 ~ ~172 ~-61 ~ ~175 minecraft:dark_oak_fence
+setblock ~-59 ~ ~172 minecraft:allium
+fill ~-91 ~ ~173 ~-91 ~2 ~173 minecraft:stripped_dark_oak_log
+fill ~-75 ~ ~173 ~-75 ~2 ~173 minecraft:stripped_dark_oak_log
+setblock ~-56 ~ ~173 minecraft:poppy
+setblock ~-46 ~ ~173 minecraft:cornflower
+fill ~-91 ~ ~174 ~-91 ~ ~176 minecraft:dark_oak_fence
+setblock ~-59 ~ ~174 minecraft:cornflower
+fill ~-67 ~ ~175 ~-67 ~2 ~175 minecraft:polished_deepslate
+fill ~-66 ~ ~175 ~-66 ~2 ~177 minecraft:red_concrete
+fill ~-65 ~ ~175 ~-65 ~2 ~175 minecraft:polished_deepslate
+setblock ~-60 ~ ~175 minecraft:poppy
+setblock ~-58 ~ ~175 minecraft:blue_concrete
+fill ~-57 ~ ~175 ~-45 ~ ~175 minecraft:dark_oak_fence
+setblock ~-44 ~ ~175 minecraft:red_concrete
+fill ~-88 ~ ~176 ~-88 ~ ~179 minecraft:air
+fill ~-86 ~ ~176 ~-86 ~ ~177 minecraft:air
+setblock ~-79 ~ ~176 minecraft:air
+fill ~-76 ~ ~176 ~-76 ~ ~180 minecraft:air
+setblock ~-75 ~ ~176 minecraft:dark_oak_fence
+fill ~-74 ~ ~176 ~-72 ~ ~176 minecraft:air
+fill ~-71 ~ ~176 ~-71 ~2 ~176 minecraft:stripped_dark_oak_log
+setblock ~-70 ~ ~176 minecraft:air
+fill ~-67 ~ ~176 ~-67 ~2 ~176 minecraft:red_concrete
+fill ~-65 ~ ~176 ~-65 ~2 ~176 minecraft:red_concrete
+setblock ~-63 ~ ~176 minecraft:air
+fill ~-61 ~ ~176 ~-61 ~2 ~176 minecraft:stripped_dark_oak_log
+fill ~-91 ~ ~177 ~-91 ~2 ~177 minecraft:stripped_dark_oak_log
+fill ~-90 ~ ~177 ~-90 ~ ~178 minecraft:air
+fill ~-87 ~ ~177 ~-87 ~ ~179 minecraft:air
+fill ~-85 ~ ~177 ~-83 ~ ~177 minecraft:air
+fill ~-77 ~ ~177 ~-77 ~ ~178 minecraft:air

@@ -43,3 +43,4 @@ fill ~-68 ~7 ~129 ~-67 ~8 ~129 minecraft:air
 fill ~-67 ~7 ~130 ~-67 ~8 ~130 minecraft:air
 fill ~-67 ~9 ~127 ~-66 ~9 ~127 minecraft:air
 setblock ~-65 ~9 ~129 minecraft:air
+fill ~-75 ~1 ~131 ~-71 ~1 ~131 minecraft:air

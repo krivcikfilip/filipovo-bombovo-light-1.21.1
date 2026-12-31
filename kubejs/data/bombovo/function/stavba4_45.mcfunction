@@ -1,60 +1,60 @@
-setblock ~101 ~14 ~-4 minecraft:air
-fill ~104 ~14 ~-3 ~105 ~15 ~-3 minecraft:air
-setblock ~101 ~14 ~-2 minecraft:air
-fill ~105 ~14 ~-1 ~106 ~19 ~-1 minecraft:air
-fill ~107 ~14 ~ ~107 ~19 ~2 minecraft:air
-fill ~119 ~14 ~1 ~119 ~15 ~1 minecraft:air
-fill ~103 ~14 ~2 ~104 ~16 ~2 minecraft:air
-fill ~106 ~14 ~2 ~106 ~16 ~3 minecraft:air
-fill ~118 ~14 ~2 ~118 ~15 ~2 minecraft:air
-fill ~120 ~14 ~2 ~120 ~14 ~3 minecraft:air
-fill ~104 ~14 ~3 ~105 ~16 ~3 minecraft:air
-fill ~119 ~14 ~3 ~119 ~15 ~3 minecraft:air
-fill ~-52 ~14 ~165 ~-50 ~14 ~165 minecraft:waxed_cut_copper
-fill ~-53 ~14 ~166 ~-53 ~14 ~168 minecraft:waxed_cut_copper
-fill ~-49 ~14 ~166 ~-49 ~14 ~168 minecraft:waxed_cut_copper
-fill ~-52 ~14 ~169 ~-50 ~14 ~169 minecraft:waxed_cut_copper
-setblock ~-53 ~14 ~170 minecraft:white_concrete
-fill ~-52 ~14 ~170 ~-52 ~14 ~172 minecraft:orange_concrete
-setblock ~-51 ~14 ~170 minecraft:white_concrete
-fill ~-50 ~14 ~170 ~-50 ~14 ~172 minecraft:orange_concrete
-setblock ~-49 ~14 ~170 minecraft:white_concrete
-setblock ~-53 ~14 ~171 minecraft:orange_concrete
-setblock ~-51 ~14 ~171 minecraft:orange_concrete
-setblock ~-49 ~14 ~171 minecraft:orange_concrete
-setblock ~-53 ~14 ~172 minecraft:white_concrete
-setblock ~-51 ~14 ~172 minecraft:white_concrete
-setblock ~-49 ~14 ~172 minecraft:white_concrete
-fill ~106 ~15 ~-7 ~107 ~17 ~-7 minecraft:air
-fill ~107 ~15 ~-6 ~108 ~17 ~-6 minecraft:air
-fill ~108 ~15 ~-5 ~108 ~17 ~-4 minecraft:air
-fill ~102 ~15 ~-4 ~102 ~15 ~-3 minecraft:air
-fill ~107 ~15 ~-4 ~107 ~18 ~-1 minecraft:air
-fill ~106 ~15 ~-3 ~106 ~18 ~-2 minecraft:air
-fill ~108 ~15 ~-2 ~108 ~19 ~-2 minecraft:air
-fill ~104 ~15 ~-1 ~104 ~19 ~ minecraft:air
-setblock ~120 ~15 ~2 minecraft:air
-fill ~-52 ~15 ~165 ~-52 ~18 ~165 minecraft:stone_bricks
-setblock ~-51 ~15 ~165 minecraft:andesite
-fill ~-50 ~15 ~165 ~-50 ~18 ~165 minecraft:stone_bricks
-fill ~-53 ~15 ~166 ~-53 ~18 ~166 minecraft:stone_bricks
-fill ~-49 ~15 ~166 ~-49 ~15 ~168 minecraft:stone_bricks
-setblock ~-53 ~15 ~167 minecraft:andesite
-fill ~-53 ~15 ~168 ~-53 ~18 ~168 minecraft:stone_bricks
-fill ~-52 ~15 ~169 ~-50 ~18 ~169 minecraft:stone_bricks
-fill ~105 ~16 ~-7 ~105 ~17 ~-7 minecraft:air
-setblock ~103 ~16 ~-5 minecraft:air
-fill ~104 ~16 ~-4 ~104 ~17 ~-4 minecraft:air
-fill ~105 ~16 ~-3 ~105 ~18 ~-2 minecraft:air
-fill ~108 ~16 ~-3 ~109 ~18 ~-3 minecraft:air
-fill ~109 ~16 ~-2 ~109 ~18 ~-1 minecraft:air
-fill ~108 ~16 ~-1 ~108 ~19 ~ minecraft:air
-fill ~-51 ~16 ~165 ~-51 ~18 ~165 minecraft:stone_bricks
-setblock ~-49 ~16 ~166 minecraft:andesite
-setblock ~-53 ~16 ~167 minecraft:stone_bricks
-fill ~-49 ~16 ~167 ~-49 ~16 ~168 minecraft:stone_bricks
-fill ~108 ~17 ~1 ~108 ~19 ~1 minecraft:air
-fill ~106 ~17 ~2 ~106 ~19 ~2 minecraft:air
-setblock ~-49 ~17 ~166 minecraft:stone_bricks
-setblock ~-53 ~17 ~167 minecraft:yellow_stained_glass
-setblock ~-51 ~17 ~167 minecraft:ochre_froglight
+fill ~-73 ~3 ~176 ~-73 ~3 ~177 minecraft:spruce_planks
+setblock ~-71 ~3 ~176 minecraft:waxed_copper_block
+setblock ~-69 ~3 ~176 minecraft:yellow_concrete
+setblock ~-68 ~3 ~176 minecraft:light_gray_concrete
+setblock ~-67 ~3 ~176 minecraft:white_concrete
+setblock ~-66 ~3 ~176 minecraft:ochre_froglight
+setblock ~-65 ~3 ~176 minecraft:white_concrete
+setblock ~-64 ~3 ~176 minecraft:light_gray_concrete
+setblock ~-63 ~3 ~176 minecraft:yellow_concrete
+setblock ~-61 ~3 ~176 minecraft:waxed_copper_block
+setblock ~-91 ~3 ~177 minecraft:waxed_copper_block
+setblock ~-75 ~3 ~177 minecraft:waxed_copper_block
+fill ~-71 ~3 ~177 ~-71 ~3 ~180 minecraft:waxed_cut_copper
+setblock ~-69 ~3 ~177 minecraft:black_concrete
+setblock ~-68 ~3 ~177 minecraft:white_concrete
+setblock ~-67 ~3 ~177 minecraft:light_gray_concrete
+setblock ~-66 ~3 ~177 minecraft:white_concrete
+setblock ~-65 ~3 ~177 minecraft:light_gray_concrete
+setblock ~-64 ~3 ~177 minecraft:white_concrete
+setblock ~-63 ~3 ~177 minecraft:black_concrete
+fill ~-61 ~3 ~177 ~-61 ~3 ~180 minecraft:waxed_cut_copper
+fill ~-91 ~3 ~178 ~-91 ~3 ~180 minecraft:waxed_cut_copper
+fill ~-90 ~3 ~178 ~-88 ~3 ~180 minecraft:white_concrete
+fill ~-87 ~3 ~178 ~-85 ~3 ~180 minecraft:blue_concrete
+fill ~-84 ~3 ~178 ~-82 ~3 ~180 minecraft:lime_concrete
+fill ~-81 ~3 ~178 ~-79 ~3 ~180 minecraft:red_concrete
+fill ~-78 ~3 ~178 ~-76 ~3 ~180 minecraft:yellow_concrete
+fill ~-75 ~3 ~178 ~-75 ~3 ~180 minecraft:waxed_cut_copper
+setblock ~-73 ~3 ~178 minecraft:ochre_froglight
+setblock ~-69 ~3 ~178 minecraft:yellow_concrete
+setblock ~-68 ~3 ~178 minecraft:light_gray_concrete
+setblock ~-67 ~3 ~178 minecraft:white_concrete
+setblock ~-66 ~3 ~178 minecraft:light_gray_concrete
+setblock ~-65 ~3 ~178 minecraft:white_concrete
+setblock ~-64 ~3 ~178 minecraft:light_gray_concrete
+setblock ~-63 ~3 ~178 minecraft:yellow_concrete
+fill ~-73 ~3 ~179 ~-73 ~3 ~180 minecraft:spruce_planks
+setblock ~-69 ~3 ~179 minecraft:black_concrete
+setblock ~-68 ~3 ~179 minecraft:yellow_concrete
+setblock ~-67 ~3 ~179 minecraft:black_concrete
+setblock ~-66 ~3 ~179 minecraft:yellow_concrete
+setblock ~-65 ~3 ~179 minecraft:black_concrete
+setblock ~-64 ~3 ~179 minecraft:yellow_concrete
+setblock ~-63 ~3 ~179 minecraft:black_concrete
+setblock ~-91 ~3 ~181 minecraft:waxed_copper_block
+fill ~-90 ~3 ~181 ~-88 ~3 ~181 minecraft:waxed_cut_copper
+setblock ~-87 ~3 ~181 minecraft:waxed_copper_block
+fill ~-86 ~3 ~181 ~-84 ~3 ~181 minecraft:waxed_cut_copper
+setblock ~-83 ~3 ~181 minecraft:waxed_copper_block
+fill ~-82 ~3 ~181 ~-80 ~3 ~181 minecraft:waxed_cut_copper
+setblock ~-79 ~3 ~181 minecraft:waxed_copper_block
+fill ~-78 ~3 ~181 ~-76 ~3 ~181 minecraft:waxed_cut_copper
+setblock ~-75 ~3 ~181 minecraft:waxed_copper_block
+setblock ~-73 ~3 ~181 minecraft:ochre_froglight
+setblock ~56 ~4 ~-50 minecraft:stripped_spruce_log[axis=y]
+setblock ~7 ~4 ~-21 minecraft:stripped_spruce_log[axis=y]
+setblock ~-21 ~4 ~-7 minecraft:stripped_spruce_log[axis=y]
+setblock ~76 ~4 ~-7 minecraft:stripped_spruce_log[axis=y]
+fill ~111 ~4 ~-7 ~115 ~4 ~-6 minecraft:air
+fill ~110 ~4 ~-6 ~110 ~4 ~-5 minecraft:air
