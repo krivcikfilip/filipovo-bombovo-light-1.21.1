@@ -1,60 +1,60 @@
-setblock ~-86 ~-1 ~142 minecraft:smooth_stone
-setblock ~-85 ~-1 ~142 minecraft:polished_andesite
-setblock ~-84 ~-1 ~142 minecraft:smooth_stone
-setblock ~-83 ~-1 ~142 minecraft:polished_andesite
-setblock ~-82 ~-1 ~142 minecraft:smooth_stone
-setblock ~-81 ~-1 ~142 minecraft:polished_andesite
-setblock ~-91 ~-1 ~143 minecraft:smooth_stone
-fill ~-90 ~-1 ~143 ~-88 ~-1 ~143 minecraft:orange_concrete
-setblock ~-87 ~-1 ~143 minecraft:smooth_stone
-setblock ~-86 ~-1 ~143 minecraft:polished_andesite
-setblock ~-85 ~-1 ~143 minecraft:smooth_stone
-fill ~-84 ~-1 ~143 ~-82 ~-1 ~143 minecraft:orange_concrete
-setblock ~-81 ~-1 ~143 minecraft:smooth_stone
-setblock ~-91 ~-1 ~144 minecraft:polished_andesite
-setblock ~-90 ~-1 ~144 minecraft:smooth_stone
-setblock ~-89 ~-1 ~144 minecraft:polished_andesite
-setblock ~-88 ~-1 ~144 minecraft:smooth_stone
-fill ~-87 ~-1 ~144 ~-87 ~-1 ~145 minecraft:polished_andesite
-setblock ~-86 ~-1 ~144 minecraft:smooth_stone
-setblock ~-85 ~-1 ~144 minecraft:polished_andesite
-setblock ~-84 ~-1 ~144 minecraft:smooth_stone
-setblock ~-83 ~-1 ~144 minecraft:polished_andesite
-setblock ~-82 ~-1 ~144 minecraft:smooth_stone
-fill ~-81 ~-1 ~144 ~-81 ~-1 ~145 minecraft:polished_andesite
-setblock ~-91 ~-1 ~145 minecraft:stone_bricks
-setblock ~-90 ~-1 ~145 minecraft:rooted_dirt
-setblock ~-89 ~-1 ~145 minecraft:cobblestone
-setblock ~-88 ~-1 ~145 minecraft:stone_bricks
-setblock ~-86 ~-1 ~145 minecraft:cracked_stone_bricks
-setblock ~-85 ~-1 ~145 minecraft:andesite
-setblock ~-84 ~-1 ~145 minecraft:polished_andesite
-setblock ~-83 ~-1 ~145 minecraft:cracked_stone_bricks
-setblock ~-82 ~-1 ~145 minecraft:stone_bricks
-setblock ~-91 ~-1 ~146 minecraft:cracked_stone_bricks
-fill ~-90 ~-1 ~146 ~-89 ~-1 ~146 minecraft:stone_bricks
-setblock ~-88 ~-1 ~146 minecraft:cracked_stone_bricks
-fill ~-87 ~-1 ~146 ~-86 ~-1 ~146 minecraft:cobblestone
-setblock ~-85 ~-1 ~146 minecraft:polished_andesite
-fill ~-84 ~-1 ~146 ~-83 ~-1 ~146 minecraft:stone_bricks
-setblock ~-82 ~-1 ~146 minecraft:andesite
-setblock ~-81 ~-1 ~146 minecraft:stone_bricks
-setblock ~-91 ~-1 ~147 minecraft:cobblestone
-setblock ~-90 ~-1 ~147 minecraft:black_concrete
-setblock ~-89 ~-1 ~147 minecraft:packed_mud
-setblock ~-88 ~-1 ~147 minecraft:black_concrete
-setblock ~-87 ~-1 ~147 minecraft:packed_mud
-setblock ~-86 ~-1 ~147 minecraft:black_concrete
-setblock ~-85 ~-1 ~147 minecraft:packed_mud
-setblock ~-84 ~-1 ~147 minecraft:black_concrete
-setblock ~-83 ~-1 ~147 minecraft:packed_mud
-setblock ~-82 ~-1 ~147 minecraft:black_concrete
-setblock ~-81 ~-1 ~147 minecraft:cobblestone
-setblock ~-91 ~-1 ~148 minecraft:cracked_stone_bricks
-setblock ~-90 ~-1 ~148 minecraft:packed_mud
-setblock ~-89 ~-1 ~148 minecraft:moss_block
-setblock ~-88 ~-1 ~148 minecraft:packed_mud
-setblock ~-87 ~-1 ~148 minecraft:moss_block
-setblock ~-86 ~-1 ~148 minecraft:packed_mud
-setblock ~-85 ~-1 ~148 minecraft:moss_block
-setblock ~-84 ~-1 ~148 minecraft:packed_mud
+fill ~-23 ~-1 ~-81 ~-23 ~-1 ~-80 minecraft:stone_bricks
+fill ~-19 ~-1 ~-81 ~-19 ~-1 ~-80 minecraft:grass_block
+setblock ~-69 ~-1 ~-80 minecraft:cracked_stone_bricks
+setblock ~-68 ~-1 ~-80 minecraft:stone_bricks
+setblock ~-67 ~-1 ~-80 minecraft:polished_andesite
+setblock ~-66 ~-1 ~-80 minecraft:cobblestone
+setblock ~-65 ~-1 ~-80 minecraft:polished_andesite
+setblock ~-64 ~-1 ~-80 minecraft:cobblestone
+fill ~-63 ~-1 ~-80 ~-63 ~-1 ~-79 minecraft:polished_andesite
+setblock ~-62 ~-1 ~-80 minecraft:andesite
+setblock ~-61 ~-1 ~-80 minecraft:polished_andesite
+setblock ~-60 ~-1 ~-80 minecraft:cobblestone
+fill ~-59 ~-1 ~-80 ~-57 ~-1 ~-80 minecraft:stone_bricks
+setblock ~-26 ~-1 ~-80 minecraft:grass_block
+setblock ~-24 ~-1 ~-80 minecraft:cobblestone
+setblock ~-21 ~-1 ~-80 minecraft:rooted_dirt
+setblock ~-69 ~-1 ~-79 minecraft:andesite
+setblock ~-68 ~-1 ~-79 minecraft:cobblestone
+setblock ~-67 ~-1 ~-79 minecraft:cracked_stone_bricks
+setblock ~-66 ~-1 ~-79 minecraft:polished_andesite
+fill ~-65 ~-1 ~-79 ~-64 ~-1 ~-79 minecraft:stone_bricks
+setblock ~-62 ~-1 ~-79 minecraft:stone_bricks
+fill ~-61 ~-1 ~-79 ~-60 ~-1 ~-79 minecraft:andesite
+setblock ~-59 ~-1 ~-79 minecraft:cobblestone
+setblock ~-58 ~-1 ~-79 minecraft:stone_bricks
+setblock ~-57 ~-1 ~-79 minecraft:polished_andesite
+setblock ~-24 ~-1 ~-79 minecraft:stone_bricks
+setblock ~-23 ~-1 ~-79 minecraft:cobblestone
+setblock ~-28 ~-1 ~-78 minecraft:polished_andesite
+setblock ~-27 ~-1 ~-78 minecraft:cobblestone
+setblock ~-26 ~-1 ~-78 minecraft:stone_bricks
+setblock ~-25 ~-1 ~-78 minecraft:cobblestone
+setblock ~-24 ~-1 ~-78 minecraft:cracked_stone_bricks
+fill ~-23 ~-1 ~-78 ~-23 ~-1 ~-77 minecraft:stone_bricks
+fill ~-22 ~-1 ~-78 ~-21 ~-1 ~-78 minecraft:polished_andesite
+setblock ~-20 ~-1 ~-78 minecraft:andesite
+setblock ~-19 ~-1 ~-78 minecraft:stone_bricks
+fill ~-68 ~-1 ~-77 ~-67 ~-1 ~-77 minecraft:grass_block
+setblock ~-66 ~-1 ~-77 minecraft:rooted_dirt
+setblock ~-65 ~-1 ~-77 minecraft:grass_block
+fill ~-28 ~-1 ~-77 ~-27 ~-1 ~-77 minecraft:stone_bricks
+setblock ~-26 ~-1 ~-77 minecraft:andesite
+fill ~-25 ~-1 ~-77 ~-24 ~-1 ~-77 minecraft:stone_bricks
+setblock ~-22 ~-1 ~-77 minecraft:polished_andesite
+fill ~-21 ~-1 ~-77 ~-20 ~-1 ~-77 minecraft:stone_bricks
+setblock ~-19 ~-1 ~-77 minecraft:polished_andesite
+setblock ~-24 ~-1 ~-76 minecraft:stone_bricks
+setblock ~-23 ~-1 ~-76 minecraft:cobblestone
+setblock ~-28 ~-1 ~-75 minecraft:rooted_dirt
+fill ~-27 ~-1 ~-75 ~-26 ~-1 ~-75 minecraft:grass_block
+fill ~-24 ~-1 ~-75 ~-23 ~-1 ~-75 minecraft:cracked_stone_bricks
+fill ~-21 ~-1 ~-75 ~-21 ~-1 ~-73 minecraft:grass_block
+setblock ~-20 ~-1 ~-75 minecraft:rooted_dirt
+setblock ~-19 ~-1 ~-75 minecraft:grass_block
+fill ~-28 ~-1 ~-74 ~-28 ~-1 ~-72 minecraft:grass_block
+setblock ~-27 ~-1 ~-74 minecraft:rooted_dirt
+setblock ~-26 ~-1 ~-74 minecraft:grass_block
+setblock ~-24 ~-1 ~-74 minecraft:polished_andesite
+setblock ~-23 ~-1 ~-74 minecraft:stone_bricks
+fill ~-20 ~-1 ~-74 ~-20 ~-1 ~-72 minecraft:grass_block

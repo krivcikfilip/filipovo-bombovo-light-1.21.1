@@ -1,60 +1,60 @@
-fill ~17 ~1 ~207 ~19 ~1 ~207 minecraft:spruce_planks
-fill ~20 ~1 ~207 ~20 ~2 ~207 minecraft:stripped_dark_oak_log[axis=y]
-fill ~21 ~1 ~207 ~27 ~1 ~207 minecraft:spruce_planks
-fill ~28 ~1 ~207 ~29 ~2 ~207 minecraft:stripped_dark_oak_log[axis=y]
-fill ~30 ~1 ~207 ~35 ~1 ~207 minecraft:spruce_planks
-fill ~36 ~1 ~207 ~36 ~2 ~207 minecraft:stripped_dark_oak_log[axis=y]
-setblock ~37 ~1 ~207 minecraft:spruce_planks
-fill ~38 ~1 ~207 ~38 ~6 ~207 minecraft:stripped_dark_oak_log[axis=y]
-fill ~40 ~1 ~207 ~40 ~4 ~207 minecraft:stripped_dark_oak_log[axis=y]
-setblock ~68 ~1 ~207 minecraft:tuff
-setblock ~73 ~1 ~207 minecraft:cobblestone
-fill ~16 ~1 ~208 ~16 ~1 ~209 minecraft:spruce_planks
-setblock ~37 ~1 ~208 minecraft:barrel[facing=south]
-fill ~38 ~1 ~208 ~38 ~1 ~209 minecraft:spruce_planks
-setblock ~39 ~1 ~208 minecraft:stone_bricks
-fill ~45 ~1 ~208 ~45 ~4 ~208 minecraft:dark_oak_fence
-fill ~57 ~1 ~208 ~57 ~4 ~208 minecraft:dark_oak_fence
-fill ~16 ~1 ~210 ~16 ~2 ~210 minecraft:stripped_dark_oak_log[axis=y]
-fill ~38 ~1 ~210 ~38 ~6 ~210 minecraft:stripped_dark_oak_log[axis=y]
-fill ~40 ~1 ~210 ~40 ~4 ~210 minecraft:stripped_dark_oak_log[axis=y]
-setblock ~59 ~1 ~210 minecraft:dark_oak_pressure_plate[powered=false]
-fill ~16 ~1 ~211 ~16 ~1 ~217 minecraft:spruce_planks
-setblock ~38 ~1 ~211 minecraft:spruce_planks
-fill ~41 ~1 ~211 ~41 ~4 ~211 minecraft:dark_oak_fence
-setblock ~17 ~1 ~212 minecraft:gold_block
-setblock ~17 ~1 ~216 minecraft:gold_block
-setblock ~38 ~1 ~217 minecraft:spruce_planks
-fill ~41 ~1 ~217 ~41 ~4 ~217 minecraft:dark_oak_fence
-fill ~16 ~1 ~218 ~16 ~2 ~218 minecraft:stripped_dark_oak_log[axis=y]
-fill ~38 ~1 ~218 ~38 ~6 ~218 minecraft:stripped_dark_oak_log[axis=y]
-fill ~40 ~1 ~218 ~40 ~4 ~218 minecraft:stripped_dark_oak_log[axis=y]
-fill ~64 ~1 ~218 ~64 ~1 ~220 minecraft:mossy_cobblestone
-fill ~16 ~1 ~219 ~16 ~1 ~220 minecraft:spruce_planks
-fill ~38 ~1 ~219 ~38 ~1 ~220 minecraft:spruce_planks
-setblock ~39 ~1 ~219 minecraft:cracked_stone_bricks
-setblock ~39 ~1 ~220 minecraft:stone_bricks
-setblock ~58 ~1 ~220 minecraft:gold_block
-setblock ~62 ~1 ~220 minecraft:gold_block
-fill ~16 ~1 ~221 ~16 ~6 ~221 minecraft:stripped_dark_oak_log[axis=y]
-fill ~17 ~1 ~221 ~19 ~1 ~221 minecraft:spruce_planks
-fill ~20 ~1 ~221 ~20 ~2 ~221 minecraft:stripped_dark_oak_log[axis=y]
-fill ~21 ~1 ~221 ~27 ~1 ~221 minecraft:spruce_planks
-fill ~28 ~1 ~221 ~29 ~2 ~221 minecraft:stripped_dark_oak_log[axis=y]
-fill ~30 ~1 ~221 ~35 ~1 ~221 minecraft:spruce_planks
-fill ~36 ~1 ~221 ~36 ~2 ~221 minecraft:stripped_dark_oak_log[axis=y]
-setblock ~37 ~1 ~221 minecraft:spruce_planks
-fill ~38 ~1 ~221 ~38 ~6 ~221 minecraft:stripped_dark_oak_log[axis=y]
-fill ~40 ~1 ~221 ~40 ~4 ~221 minecraft:stripped_dark_oak_log[axis=y]
-setblock ~43 ~1 ~221 minecraft:gold_block
-setblock ~46 ~1 ~221 minecraft:polished_blackstone_brick_stairs[facing=east,half=bottom]
-fill ~47 ~1 ~221 ~50 ~1 ~221 minecraft:polished_blackstone_bricks
-fill ~52 ~1 ~221 ~55 ~1 ~221 minecraft:polished_blackstone_bricks
-setblock ~56 ~1 ~221 minecraft:polished_blackstone_brick_stairs[facing=west,half=bottom]
-setblock ~59 ~1 ~221 minecraft:gold_block
-setblock ~64 ~1 ~221 minecraft:cobblestone
-fill ~40 ~1 ~222 ~40 ~1 ~223 minecraft:stone
-fill ~46 ~1 ~222 ~46 ~3 ~222 minecraft:red_wool
-fill ~47 ~1 ~222 ~48 ~1 ~222 minecraft:yellow_wool
-fill ~54 ~1 ~222 ~55 ~1 ~222 minecraft:yellow_wool
-fill ~56 ~1 ~222 ~56 ~3 ~222 minecraft:red_wool
+setblock ~40 ~ ~183 minecraft:mossy_stone_bricks
+setblock ~43 ~ ~183 minecraft:polished_andesite
+fill ~27 ~ ~184 ~33 ~ ~184 minecraft:dark_prismarine
+fill ~36 ~ ~184 ~37 ~ ~184 minecraft:andesite
+setblock ~39 ~ ~184 minecraft:stone
+setblock ~46 ~ ~184 minecraft:azure_bluet
+setblock ~47 ~ ~184 minecraft:pink_tulip
+setblock ~55 ~ ~184 minecraft:pink_tulip
+setblock ~63 ~ ~184 minecraft:stone_brick_wall
+setblock ~30 ~ ~185 minecraft:dark_prismarine
+setblock ~31 ~ ~185 minecraft:short_grass
+setblock ~32 ~ ~185 minecraft:fern
+setblock ~35 ~ ~185 minecraft:cobblestone
+setblock ~36 ~ ~185 minecraft:stone
+setblock ~37 ~ ~185 minecraft:mossy_cobblestone
+setblock ~38 ~ ~185 minecraft:andesite
+setblock ~45 ~ ~185 minecraft:short_grass
+setblock ~46 ~ ~185 minecraft:cornflower
+setblock ~55 ~ ~185 minecraft:azure_bluet
+setblock ~56 ~ ~185 minecraft:allium
+setblock ~16 ~ ~186 minecraft:short_grass
+setblock ~31 ~ ~186 minecraft:fern
+setblock ~34 ~ ~186 minecraft:dark_oak_stairs[facing=south]
+setblock ~35 ~ ~186 minecraft:moss_block
+setblock ~36 ~ ~186 minecraft:mossy_cobblestone
+setblock ~37 ~ ~186 minecraft:stone
+setblock ~38 ~ ~186 minecraft:moss_block
+setblock ~42 ~ ~186 minecraft:short_grass
+setblock ~45 ~ ~186 minecraft:cornflower
+setblock ~47 ~ ~186 minecraft:cornflower
+setblock ~55 ~ ~186 minecraft:pink_tulip
+setblock ~59 ~ ~186 minecraft:oxeye_daisy
+fill ~21 ~ ~187 ~21 ~3 ~187 minecraft:cherry_log[axis=y]
+setblock ~24 ~ ~187 minecraft:stone_brick_wall
+setblock ~30 ~ ~187 minecraft:cornflower
+fill ~31 ~ ~187 ~31 ~3 ~187 minecraft:oak_log[axis=y]
+setblock ~33 ~ ~187 minecraft:allium
+setblock ~35 ~ ~187 minecraft:allium
+fill ~39 ~ ~187 ~39 ~3 ~187 minecraft:cherry_log[axis=y]
+setblock ~40 ~ ~187 minecraft:allium
+setblock ~41 ~ ~187 minecraft:short_grass
+setblock ~43 ~ ~187 minecraft:short_grass
+setblock ~46 ~ ~187 minecraft:allium
+setblock ~55 ~ ~187 minecraft:azure_bluet
+setblock ~56 ~ ~187 minecraft:cornflower
+setblock ~58 ~ ~187 minecraft:fern
+setblock ~28 ~ ~188 minecraft:cornflower
+setblock ~39 ~ ~188 minecraft:short_grass
+setblock ~57 ~ ~188 minecraft:oxeye_daisy
+setblock ~59 ~ ~188 minecraft:azure_bluet
+fill ~65 ~ ~188 ~82 ~ ~188 minecraft:dark_oak_fence
+setblock ~23 ~ ~189 minecraft:short_grass
+setblock ~27 ~ ~189 minecraft:short_grass
+setblock ~31 ~ ~189 minecraft:short_grass
+setblock ~34 ~ ~189 minecraft:short_grass
+setblock ~38 ~ ~189 minecraft:short_grass
+fill ~76 ~ ~189 ~79 ~ ~189 minecraft:waxed_cut_copper
+fill ~80 ~ ~189 ~81 ~1 ~189 minecraft:waxed_copper_grate
+fill ~82 ~ ~189 ~82 ~ ~196 minecraft:dark_oak_fence
+setblock ~26 ~ ~190 minecraft:polished_andesite

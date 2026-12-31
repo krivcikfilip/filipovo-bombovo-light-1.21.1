@@ -1,60 +1,60 @@
-fill ~78 ~10 ~177 ~79 ~10 ~177 minecraft:mossy_cobblestone
-fill ~81 ~10 ~177 ~83 ~10 ~177 minecraft:andesite
-fill ~62 ~10 ~179 ~62 ~10 ~180 minecraft:andesite
-fill ~62 ~10 ~181 ~62 ~10 ~182 minecraft:stone
-fill ~35 ~10 ~183 ~35 ~10 ~184 minecraft:andesite
-fill ~38 ~10 ~183 ~38 ~10 ~184 minecraft:andesite
-fill ~36 ~10 ~184 ~37 ~10 ~185 minecraft:andesite
-fill ~17 ~10 ~185 ~18 ~10 ~185 minecraft:cobblestone
-setblock ~19 ~10 ~185 minecraft:andesite
-setblock ~21 ~10 ~185 minecraft:andesite
-setblock ~27 ~10 ~185 minecraft:andesite
-fill ~29 ~10 ~185 ~34 ~10 ~185 minecraft:andesite
-setblock ~35 ~10 ~185 minecraft:moss_block
-setblock ~38 ~10 ~185 minecraft:moss_block
-setblock ~40 ~10 ~185 minecraft:mossy_cobblestone
-setblock ~61 ~10 ~185 minecraft:andesite
-fill ~20 ~10 ~186 ~20 ~11 ~186 minecraft:andesite
-fill ~62 ~10 ~186 ~62 ~10 ~187 minecraft:andesite
-fill ~67 ~10 ~187 ~68 ~10 ~187 minecraft:andesite
-setblock ~72 ~10 ~187 minecraft:andesite
-setblock ~31 ~10 ~188 minecraft:andesite
-fill ~36 ~10 ~188 ~37 ~10 ~188 minecraft:mossy_cobblestone
-setblock ~38 ~10 ~188 minecraft:andesite
-fill ~64 ~10 ~188 ~65 ~10 ~188 minecraft:andesite
-setblock ~69 ~10 ~188 minecraft:andesite
-setblock ~76 ~10 ~188 minecraft:andesite
-fill ~28 ~10 ~189 ~29 ~10 ~189 minecraft:andesite
-fill ~33 ~10 ~189 ~34 ~10 ~205 minecraft:dark_oak_slab[type=bottom]
-fill ~27 ~10 ~190 ~27 ~10 ~191 minecraft:andesite
-setblock ~77 ~10 ~190 minecraft:black_concrete
-fill ~78 ~10 ~190 ~78 ~10 ~191 minecraft:cobblestone
-setblock ~32 ~10 ~191 minecraft:light[level=14]
-setblock ~26 ~10 ~192 minecraft:andesite
-setblock ~77 ~10 ~192 minecraft:black_concrete
-fill ~78 ~10 ~192 ~78 ~11 ~196 minecraft:stone
-setblock ~79 ~10 ~192 minecraft:cobblestone
-fill ~26 ~10 ~193 ~26 ~10 ~194 minecraft:moss_block
-setblock ~77 ~10 ~193 minecraft:smooth_quartz
-fill ~79 ~10 ~193 ~79 ~13 ~194 minecraft:stone
-setblock ~25 ~10 ~195 minecraft:andesite
-setblock ~26 ~10 ~196 minecraft:short_grass
-setblock ~77 ~10 ~196 minecraft:smooth_quartz
-setblock ~25 ~10 ~197 minecraft:cobblestone
-setblock ~32 ~10 ~197 minecraft:light[level=14]
-fill ~78 ~10 ~197 ~78 ~10 ~198 minecraft:cobblestone
-fill ~25 ~10 ~198 ~25 ~10 ~200 minecraft:andesite
-fill ~77 ~10 ~198 ~77 ~10 ~200 minecraft:black_concrete
-fill ~79 ~10 ~198 ~80 ~10 ~198 minecraft:andesite
-fill ~78 ~10 ~199 ~78 ~10 ~202 minecraft:andesite
-fill ~79 ~10 ~199 ~79 ~12 ~199 minecraft:stone
-fill ~80 ~10 ~199 ~80 ~10 ~202 minecraft:andesite
-fill ~79 ~10 ~200 ~79 ~10 ~202 minecraft:andesite
-fill ~77 ~10 ~202 ~77 ~10 ~204 minecraft:black_concrete
-setblock ~32 ~10 ~203 minecraft:light[level=14]
-fill ~78 ~10 ~203 ~79 ~10 ~203 minecraft:stone
-setblock ~29 ~10 ~206 minecraft:light[level=14]
-setblock ~35 ~10 ~206 minecraft:light[level=14]
-fill ~40 ~10 ~206 ~40 ~10 ~222 minecraft:dark_oak_slab[type=bottom]
-fill ~30 ~10 ~207 ~32 ~10 ~207 minecraft:moss_block
-fill ~36 ~10 ~207 ~37 ~10 ~207 minecraft:moss_block
+fill ~36 ~8 ~201 ~37 ~8 ~202 minecraft:green_wool
+setblock ~39 ~8 ~201 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~39 ~8 ~202 minecraft:green_wool
+fill ~75 ~8 ~202 ~76 ~8 ~203 minecraft:waxed_cut_copper
+fill ~30 ~8 ~203 ~31 ~8 ~204 minecraft:white_wool
+fill ~36 ~8 ~203 ~37 ~8 ~204 minecraft:white_wool
+setblock ~39 ~8 ~203 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~39 ~8 ~204 minecraft:gold_block
+fill ~14 ~8 ~205 ~29 ~8 ~205 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~30 ~8 ~205 ~31 ~8 ~205 minecraft:green_wool
+fill ~32 ~8 ~205 ~35 ~8 ~205 minecraft:dark_oak_planks
+fill ~36 ~8 ~205 ~37 ~8 ~205 minecraft:green_wool
+fill ~38 ~8 ~205 ~39 ~8 ~205 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~77 ~8 ~205 ~77 ~10 ~205 minecraft:waxed_cut_copper
+fill ~14 ~8 ~206 ~14 ~8 ~223 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~15 ~8 ~206 ~19 ~8 ~206 minecraft:waxed_oxidized_cut_copper_stairs[facing=south,half=bottom]
+setblock ~20 ~8 ~206 minecraft:dark_oak_stairs[facing=south,half=top]
+fill ~21 ~8 ~206 ~26 ~8 ~206 minecraft:waxed_oxidized_cut_copper_stairs[facing=south,half=bottom]
+setblock ~27 ~8 ~206 minecraft:dark_oak_stairs[facing=south,half=top]
+fill ~28 ~8 ~206 ~33 ~8 ~206 minecraft:waxed_oxidized_cut_copper_stairs[facing=south,half=bottom]
+setblock ~34 ~8 ~206 minecraft:dark_oak_stairs[facing=south,half=top]
+fill ~35 ~8 ~206 ~38 ~8 ~206 minecraft:waxed_oxidized_cut_copper_stairs[facing=south,half=bottom]
+fill ~39 ~8 ~206 ~39 ~8 ~222 minecraft:dark_oak_planks
+fill ~15 ~8 ~207 ~15 ~8 ~221 minecraft:waxed_oxidized_cut_copper_stairs[facing=east,half=bottom]
+setblock ~20 ~8 ~207 minecraft:dark_oak_planks
+fill ~28 ~8 ~207 ~29 ~8 ~207 minecraft:dark_oak_planks
+setblock ~36 ~8 ~207 minecraft:dark_oak_planks
+fill ~69 ~8 ~218 ~71 ~9 ~218 minecraft:smooth_quartz
+fill ~68 ~8 ~219 ~68 ~10 ~219 minecraft:smooth_quartz
+fill ~72 ~8 ~219 ~72 ~10 ~219 minecraft:smooth_quartz
+fill ~67 ~8 ~220 ~67 ~10 ~222 minecraft:smooth_quartz
+fill ~73 ~8 ~220 ~73 ~10 ~222 minecraft:smooth_quartz
+setblock ~20 ~8 ~221 minecraft:dark_oak_planks
+fill ~28 ~8 ~221 ~29 ~8 ~221 minecraft:dark_oak_planks
+setblock ~36 ~8 ~221 minecraft:dark_oak_planks
+setblock ~45 ~8 ~221 minecraft:mangrove_planks
+setblock ~57 ~8 ~221 minecraft:mangrove_planks
+fill ~15 ~8 ~222 ~19 ~8 ~222 minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom]
+setblock ~20 ~8 ~222 minecraft:dark_oak_stairs[facing=north,half=top]
+fill ~21 ~8 ~222 ~26 ~8 ~222 minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom]
+setblock ~27 ~8 ~222 minecraft:dark_oak_stairs[facing=north,half=top]
+fill ~28 ~8 ~222 ~33 ~8 ~222 minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom]
+setblock ~34 ~8 ~222 minecraft:dark_oak_stairs[facing=north,half=top]
+fill ~35 ~8 ~222 ~38 ~8 ~222 minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom]
+fill ~45 ~8 ~222 ~45 ~9 ~222 minecraft:red_wool
+fill ~57 ~8 ~222 ~57 ~9 ~222 minecraft:red_wool
+fill ~15 ~8 ~223 ~39 ~8 ~223 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~47 ~8 ~223 ~49 ~8 ~223 minecraft:red_wool
+setblock ~50 ~8 ~223 minecraft:white_wool
+setblock ~52 ~8 ~223 minecraft:white_wool
+fill ~53 ~8 ~223 ~55 ~8 ~223 minecraft:red_wool
+fill ~68 ~8 ~223 ~68 ~10 ~223 minecraft:smooth_quartz
+fill ~72 ~8 ~223 ~72 ~10 ~223 minecraft:smooth_quartz
+fill ~44 ~8 ~224 ~44 ~12 ~224 minecraft:stripped_dark_oak_log[axis=y]
+fill ~58 ~8 ~224 ~58 ~12 ~224 minecraft:stripped_dark_oak_log[axis=y]
+fill ~69 ~8 ~224 ~71 ~9 ~224 minecraft:smooth_quartz
+setblock ~44 ~8 ~225 minecraft:dark_oak_stairs[facing=north,half=bottom]
+setblock ~58 ~8 ~225 minecraft:dark_oak_stairs[facing=north,half=bottom]
+fill ~47 ~9 ~155 ~55 ~10 ~156 minecraft:polished_blackstone_bricks
+setblock ~46 ~9 ~164 minecraft:stripped_dark_oak_log[axis=y]

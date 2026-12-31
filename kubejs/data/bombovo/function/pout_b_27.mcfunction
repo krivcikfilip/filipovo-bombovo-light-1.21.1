@@ -1,60 +1,60 @@
-fill ~42 ~ ~186 ~42 ~ ~187 minecraft:mossy_cobblestone
-setblock ~45 ~ ~186 minecraft:cornflower
-setblock ~56 ~ ~186 minecraft:short_grass
-setblock ~59 ~ ~186 minecraft:oxeye_daisy
-setblock ~61 ~ ~186 minecraft:cobblestone
-setblock ~43 ~ ~187 minecraft:short_grass
-setblock ~58 ~ ~187 minecraft:fern
-fill ~61 ~ ~187 ~61 ~1 ~188 minecraft:mossy_cobblestone
-setblock ~32 ~ ~188 minecraft:mossy_cobblestone
-fill ~33 ~ ~188 ~33 ~1 ~188 minecraft:cobblestone
-fill ~35 ~ ~188 ~36 ~ ~188 minecraft:cobblestone
-setblock ~38 ~ ~188 minecraft:cobblestone
-fill ~39 ~ ~188 ~41 ~ ~188 minecraft:mossy_cobblestone
-setblock ~57 ~ ~188 minecraft:oxeye_daisy
-setblock ~59 ~ ~188 minecraft:azure_bluet
-fill ~62 ~ ~188 ~64 ~ ~188 minecraft:mossy_cobblestone
-fill ~65 ~ ~188 ~65 ~1 ~188 minecraft:cobblestone
-setblock ~66 ~ ~188 minecraft:mossy_cobblestone
-fill ~67 ~ ~188 ~68 ~4 ~188 minecraft:stone
-setblock ~69 ~ ~188 minecraft:cobblestone
-setblock ~70 ~ ~188 minecraft:mossy_cobblestone
-fill ~71 ~ ~188 ~72 ~2 ~188 minecraft:stone
-setblock ~73 ~ ~188 minecraft:cobblestone
-fill ~29 ~ ~189 ~31 ~ ~189 minecraft:cobblestone
-setblock ~34 ~ ~189 minecraft:short_grass
-setblock ~38 ~ ~189 minecraft:short_grass
-setblock ~64 ~ ~189 minecraft:fern
-setblock ~71 ~ ~189 minecraft:short_grass
-setblock ~74 ~ ~189 minecraft:cobblestone
-fill ~75 ~ ~189 ~75 ~1 ~189 minecraft:stone
-fill ~76 ~ ~189 ~77 ~ ~189 minecraft:waxed_cut_copper
-fill ~28 ~ ~190 ~29 ~ ~190 minecraft:dark_oak_planks
-fill ~30 ~ ~190 ~32 ~ ~190 minecraft:dark_oak_fence
-setblock ~33 ~ ~190 minecraft:stone_brick_wall
-setblock ~38 ~ ~190 minecraft:polished_andesite
-setblock ~64 ~ ~190 minecraft:waxed_cut_copper
-fill ~77 ~ ~190 ~77 ~ ~197 minecraft:andesite
-setblock ~29 ~ ~191 minecraft:barrel[facing=up]
-setblock ~40 ~ ~191 minecraft:short_grass
-setblock ~44 ~ ~191 minecraft:stone_brick_wall
-setblock ~58 ~ ~191 minecraft:stone_brick_wall
-setblock ~62 ~ ~191 minecraft:fern
-fill ~64 ~ ~191 ~64 ~ ~203 minecraft:waxed_cut_copper_slab[type=bottom]
-setblock ~66 ~ ~191 minecraft:waxed_copper_block
-setblock ~29 ~ ~192 minecraft:dark_oak_slab[type=top]
-setblock ~45 ~ ~192 minecraft:fern
-fill ~29 ~ ~193 ~29 ~ ~201 minecraft:dark_oak_stairs[facing=west,half=top]
-fill ~26 ~ ~194 ~27 ~ ~196 minecraft:mossy_cobblestone
-fill ~50 ~ ~194 ~52 ~ ~194 minecraft:stone_brick_slab[type=bottom]
-setblock ~58 ~ ~194 minecraft:short_grass
-setblock ~78 ~ ~194 minecraft:mossy_cobblestone
-setblock ~51 ~ ~195 minecraft:lily_pad
-fill ~78 ~ ~195 ~78 ~2 ~197 minecraft:stone
-fill ~48 ~ ~196 ~48 ~ ~198 minecraft:stone_brick_slab[type=bottom]
-setblock ~50 ~ ~196 minecraft:lily_pad
-fill ~54 ~ ~196 ~54 ~ ~198 minecraft:stone_brick_slab[type=bottom]
-fill ~69 ~ ~196 ~71 ~2 ~198 minecraft:barrier
-setblock ~26 ~ ~197 minecraft:cobblestone
-setblock ~27 ~ ~197 minecraft:mossy_cobblestone
-setblock ~26 ~ ~198 minecraft:mossy_cobblestone
+setblock ~53 ~-1 ~216 minecraft:polished_andesite
+setblock ~54 ~-1 ~216 minecraft:smooth_stone
+setblock ~55 ~-1 ~216 minecraft:polished_andesite
+setblock ~56 ~-1 ~216 minecraft:smooth_stone
+setblock ~57 ~-1 ~216 minecraft:polished_andesite
+setblock ~58 ~-1 ~216 minecraft:smooth_stone
+setblock ~59 ~-1 ~216 minecraft:polished_andesite
+setblock ~60 ~-1 ~216 minecraft:smooth_stone
+setblock ~61 ~-1 ~216 minecraft:dark_oak_planks
+fill ~62 ~-1 ~216 ~63 ~-1 ~219 minecraft:spruce_planks
+fill ~67 ~-1 ~216 ~73 ~-1 ~216 minecraft:spruce_planks
+fill ~17 ~-1 ~217 ~17 ~-1 ~221 minecraft:dark_oak_planks
+fill ~18 ~-1 ~217 ~19 ~-1 ~217 minecraft:spruce_planks
+fill ~20 ~-1 ~217 ~21 ~-1 ~217 minecraft:dark_oak_planks
+fill ~22 ~-1 ~217 ~23 ~-1 ~217 minecraft:spruce_planks
+fill ~24 ~-1 ~217 ~25 ~-1 ~217 minecraft:dark_oak_planks
+fill ~26 ~-1 ~217 ~27 ~-1 ~217 minecraft:spruce_planks
+fill ~28 ~-1 ~217 ~29 ~-1 ~217 minecraft:dark_oak_planks
+fill ~30 ~-1 ~217 ~31 ~-1 ~217 minecraft:spruce_planks
+fill ~32 ~-1 ~217 ~33 ~-1 ~217 minecraft:dark_oak_planks
+fill ~34 ~-1 ~217 ~35 ~-1 ~217 minecraft:spruce_planks
+fill ~36 ~-1 ~217 ~38 ~-1 ~217 minecraft:dark_oak_planks
+fill ~41 ~-1 ~217 ~42 ~-1 ~221 minecraft:spruce_planks
+setblock ~43 ~-1 ~217 minecraft:smooth_stone
+setblock ~44 ~-1 ~217 minecraft:polished_andesite
+setblock ~45 ~-1 ~217 minecraft:smooth_stone
+setblock ~46 ~-1 ~217 minecraft:polished_andesite
+setblock ~47 ~-1 ~217 minecraft:smooth_stone
+setblock ~48 ~-1 ~217 minecraft:polished_andesite
+setblock ~49 ~-1 ~217 minecraft:smooth_stone
+setblock ~50 ~-1 ~217 minecraft:polished_andesite
+setblock ~51 ~-1 ~217 minecraft:smooth_stone
+setblock ~52 ~-1 ~217 minecraft:polished_andesite
+setblock ~53 ~-1 ~217 minecraft:smooth_stone
+setblock ~54 ~-1 ~217 minecraft:polished_andesite
+setblock ~55 ~-1 ~217 minecraft:smooth_stone
+setblock ~56 ~-1 ~217 minecraft:polished_andesite
+setblock ~57 ~-1 ~217 minecraft:smooth_stone
+setblock ~58 ~-1 ~217 minecraft:polished_andesite
+setblock ~59 ~-1 ~217 minecraft:smooth_stone
+setblock ~60 ~-1 ~217 minecraft:polished_andesite
+fill ~61 ~-1 ~217 ~61 ~-1 ~221 minecraft:spruce_planks
+fill ~66 ~-1 ~217 ~68 ~-1 ~217 minecraft:spruce_planks
+fill ~69 ~-1 ~217 ~71 ~-1 ~217 minecraft:stone_bricks
+fill ~72 ~-1 ~217 ~74 ~-1 ~217 minecraft:spruce_planks
+fill ~18 ~-1 ~218 ~19 ~-1 ~221 minecraft:dark_oak_planks
+fill ~20 ~-1 ~218 ~21 ~-1 ~219 minecraft:spruce_planks
+fill ~22 ~-1 ~218 ~23 ~-1 ~221 minecraft:dark_oak_planks
+fill ~24 ~-1 ~218 ~25 ~-1 ~219 minecraft:spruce_planks
+fill ~26 ~-1 ~218 ~27 ~-1 ~221 minecraft:dark_oak_planks
+fill ~28 ~-1 ~218 ~29 ~-1 ~219 minecraft:spruce_planks
+fill ~30 ~-1 ~218 ~31 ~-1 ~221 minecraft:dark_oak_planks
+fill ~32 ~-1 ~218 ~33 ~-1 ~219 minecraft:spruce_planks
+fill ~34 ~-1 ~218 ~35 ~-1 ~221 minecraft:dark_oak_planks
+fill ~36 ~-1 ~218 ~36 ~-1 ~219 minecraft:spruce_planks
+fill ~37 ~-1 ~218 ~38 ~-1 ~221 minecraft:dark_oak_planks
+setblock ~43 ~-1 ~218 minecraft:polished_andesite
+setblock ~44 ~-1 ~218 minecraft:smooth_stone
+setblock ~45 ~-1 ~218 minecraft:polished_andesite
+setblock ~46 ~-1 ~218 minecraft:smooth_stone

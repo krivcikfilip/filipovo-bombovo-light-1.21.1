@@ -1,60 +1,60 @@
-setblock ~86 ~-1 ~160 minecraft:polished_andesite
-setblock ~87 ~-1 ~160 minecraft:cracked_stone_bricks
-fill ~88 ~-1 ~160 ~88 ~-1 ~161 minecraft:smooth_stone
-fill ~89 ~-1 ~160 ~89 ~-1 ~161 minecraft:stone_bricks
-setblock ~90 ~-1 ~160 minecraft:polished_andesite
-setblock ~49 ~-1 ~161 minecraft:smooth_stone
-setblock ~50 ~-1 ~161 minecraft:polished_andesite
-setblock ~52 ~-1 ~161 minecraft:stone_bricks
-setblock ~53 ~-1 ~161 minecraft:andesite
-fill ~54 ~-1 ~161 ~55 ~-1 ~161 minecraft:stone_bricks
-fill ~56 ~-1 ~161 ~57 ~-1 ~161 minecraft:cracked_stone_bricks
-fill ~58 ~-1 ~161 ~62 ~-1 ~161 minecraft:stone_bricks
-setblock ~63 ~-1 ~161 minecraft:andesite
-fill ~64 ~-1 ~161 ~64 ~-1 ~162 minecraft:polished_andesite
-setblock ~66 ~-1 ~161 minecraft:cracked_stone_bricks
-fill ~67 ~-1 ~161 ~68 ~-1 ~161 minecraft:stone_bricks
-fill ~69 ~-1 ~161 ~70 ~-1 ~161 minecraft:smooth_stone
-setblock ~71 ~-1 ~161 minecraft:andesite
-fill ~72 ~-1 ~161 ~73 ~-1 ~161 minecraft:cracked_stone_bricks
-setblock ~78 ~-1 ~161 minecraft:cracked_stone_bricks
-setblock ~79 ~-1 ~161 minecraft:smooth_stone
-fill ~80 ~-1 ~161 ~81 ~-1 ~161 minecraft:stone_bricks
-fill ~82 ~-1 ~161 ~82 ~-1 ~162 minecraft:polished_andesite
-fill ~83 ~-1 ~161 ~85 ~-1 ~161 minecraft:stone_bricks
-setblock ~86 ~-1 ~161 minecraft:smooth_stone
-setblock ~87 ~-1 ~161 minecraft:andesite
-setblock ~90 ~-1 ~161 minecraft:stone_bricks
-setblock ~45 ~-1 ~162 minecraft:grass_block
-setblock ~48 ~-1 ~162 minecraft:stone_bricks
-fill ~49 ~-1 ~162 ~51 ~-1 ~162 minecraft:andesite
-setblock ~52 ~-1 ~162 minecraft:smooth_stone
-fill ~53 ~-1 ~162 ~54 ~-1 ~162 minecraft:stone_bricks
-fill ~55 ~-1 ~162 ~60 ~-1 ~162 minecraft:polished_andesite
-setblock ~61 ~-1 ~162 minecraft:stone_bricks
-fill ~62 ~-1 ~162 ~63 ~-1 ~162 minecraft:polished_andesite
-fill ~65 ~-1 ~162 ~68 ~-1 ~162 minecraft:polished_andesite
-setblock ~69 ~-1 ~162 minecraft:stone_bricks
-fill ~70 ~-1 ~162 ~73 ~-1 ~162 minecraft:polished_andesite
-fill ~75 ~-1 ~162 ~76 ~-1 ~162 minecraft:polished_andesite
-setblock ~77 ~-1 ~162 minecraft:stone_bricks
-fill ~78 ~-1 ~162 ~81 ~-1 ~162 minecraft:polished_andesite
-setblock ~83 ~-1 ~162 minecraft:stone_bricks
-fill ~84 ~-1 ~162 ~90 ~-1 ~162 minecraft:polished_andesite
-fill ~48 ~-1 ~163 ~48 ~-1 ~166 minecraft:polished_andesite
-fill ~49 ~-1 ~163 ~49 ~-1 ~164 minecraft:stone_bricks
-setblock ~50 ~-1 ~163 minecraft:smooth_stone
-setblock ~51 ~-1 ~163 minecraft:polished_andesite
-setblock ~52 ~-1 ~163 minecraft:stone_bricks
-setblock ~53 ~-1 ~163 minecraft:polished_andesite
-setblock ~54 ~-1 ~163 minecraft:stone_bricks
-fill ~55 ~-1 ~163 ~61 ~-1 ~176 minecraft:grass_block
-setblock ~62 ~-1 ~163 minecraft:smooth_stone
-setblock ~63 ~-1 ~163 minecraft:polished_andesite
-setblock ~64 ~-1 ~163 minecraft:smooth_stone
-setblock ~65 ~-1 ~163 minecraft:polished_andesite
-setblock ~66 ~-1 ~163 minecraft:smooth_stone
-setblock ~67 ~-1 ~163 minecraft:polished_andesite
-setblock ~68 ~-1 ~163 minecraft:smooth_stone
-setblock ~69 ~-1 ~163 minecraft:polished_andesite
-setblock ~70 ~-1 ~163 minecraft:smooth_stone
+setblock ~68 ~-4 ~212 minecraft:dark_oak_fence
+setblock ~83 ~-4 ~214 minecraft:dark_oak_slab[type=bottom]
+setblock ~26 ~-4 ~217 minecraft:light[level=14]
+setblock ~39 ~-4 ~217 minecraft:grass_block
+fill ~40 ~-4 ~217 ~40 ~-3 ~217 minecraft:dirt
+fill ~24 ~-4 ~224 ~24 ~-3 ~224 minecraft:dark_oak_log[axis=y]
+fill ~17 ~-4 ~227 ~17 ~-3 ~227 minecraft:dark_oak_log[axis=y]
+fill ~20 ~-3 ~173 ~23 ~-3 ~173 minecraft:stone_bricks
+fill ~25 ~-3 ~173 ~35 ~-2 ~173 minecraft:stone_bricks
+fill ~37 ~-3 ~173 ~40 ~-3 ~173 minecraft:stone_bricks
+fill ~65 ~-3 ~188 ~68 ~-2 ~188 minecraft:stone_bricks
+fill ~62 ~-3 ~189 ~62 ~-2 ~189 minecraft:dirt
+fill ~63 ~-3 ~189 ~64 ~-2 ~189 minecraft:stone_bricks
+fill ~62 ~-3 ~190 ~63 ~-2 ~191 minecraft:stone_bricks
+fill ~31 ~-3 ~192 ~38 ~-3 ~192 minecraft:dark_oak_planks
+fill ~62 ~-3 ~192 ~62 ~-2 ~194 minecraft:stone_bricks
+fill ~31 ~-3 ~193 ~31 ~-3 ~202 minecraft:dark_oak_planks
+setblock ~32 ~-3 ~193 minecraft:lime_wool
+fill ~33 ~-3 ~193 ~36 ~-3 ~201 minecraft:green_wool
+setblock ~37 ~-3 ~193 minecraft:lime_wool
+fill ~38 ~-3 ~193 ~38 ~-3 ~202 minecraft:dark_oak_planks
+fill ~32 ~-3 ~194 ~32 ~-3 ~200 minecraft:green_wool
+fill ~37 ~-3 ~194 ~37 ~-3 ~200 minecraft:green_wool
+fill ~61 ~-3 ~198 ~61 ~-2 ~201 minecraft:stone_bricks
+setblock ~32 ~-3 ~201 minecraft:lime_wool
+setblock ~37 ~-3 ~201 minecraft:lime_wool
+fill ~32 ~-3 ~202 ~37 ~-3 ~202 minecraft:dark_oak_planks
+fill ~60 ~-3 ~202 ~60 ~-2 ~203 minecraft:dirt
+fill ~59 ~-3 ~203 ~59 ~-2 ~204 minecraft:dirt
+fill ~42 ~-3 ~204 ~47 ~-2 ~204 minecraft:dirt
+fill ~48 ~-3 ~204 ~48 ~-2 ~205 minecraft:stone_bricks
+fill ~56 ~-3 ~204 ~58 ~-2 ~204 minecraft:dirt
+setblock ~38 ~-3 ~205 minecraft:light[level=14]
+fill ~49 ~-3 ~205 ~56 ~-1 ~205 minecraft:stone_bricks
+fill ~37 ~-3 ~206 ~38 ~1 ~206 minecraft:stone_bricks
+setblock ~41 ~-3 ~206 minecraft:stone_brick_stairs[facing=south,half=top]
+fill ~35 ~-3 ~207 ~36 ~-2 ~207 minecraft:stone_bricks
+setblock ~39 ~-3 ~207 minecraft:grass_block
+fill ~32 ~-3 ~208 ~33 ~-2 ~208 minecraft:stone_bricks
+setblock ~39 ~-3 ~208 minecraft:dirt
+fill ~65 ~-3 ~208 ~65 ~-3 ~212 minecraft:spruce_planks
+setblock ~66 ~-3 ~208 minecraft:stripped_dark_oak_log[axis=x]
+setblock ~67 ~-3 ~208 minecraft:dark_oak_fence
+fill ~31 ~-3 ~209 ~32 ~-2 ~209 minecraft:stone_bricks
+setblock ~38 ~-3 ~209 minecraft:stone_brick_stairs[facing=south,half=top]
+setblock ~40 ~-3 ~209 minecraft:stone_brick_stairs[facing=north,half=top]
+fill ~66 ~-3 ~209 ~66 ~-3 ~211 minecraft:dark_oak_stairs[facing=west,half=bottom]
+fill ~30 ~-3 ~210 ~30 ~-2 ~210 minecraft:stone_bricks
+fill ~29 ~-3 ~211 ~29 ~-2 ~211 minecraft:stone_bricks
+setblock ~38 ~-3 ~211 minecraft:stone_brick_stairs[facing=north,half=top]
+setblock ~39 ~-3 ~211 minecraft:dirt
+setblock ~40 ~-3 ~211 minecraft:grass_block
+fill ~28 ~-3 ~212 ~28 ~-2 ~212 minecraft:stone_bricks
+setblock ~39 ~-3 ~212 minecraft:stone_brick_stairs[facing=east,half=top]
+setblock ~66 ~-3 ~212 minecraft:stripped_dark_oak_log[axis=x]
+setblock ~67 ~-3 ~212 minecraft:dark_oak_fence
+fill ~27 ~-3 ~213 ~27 ~-2 ~214 minecraft:stone_bricks
+fill ~75 ~-3 ~214 ~78 ~-3 ~214 minecraft:white_wool
+fill ~26 ~-3 ~215 ~26 ~-2 ~216 minecraft:stone_bricks
+setblock ~39 ~-3 ~216 minecraft:stone_brick_stairs[facing=east,half=top]

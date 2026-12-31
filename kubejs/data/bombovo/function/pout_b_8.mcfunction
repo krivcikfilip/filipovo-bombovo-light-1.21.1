@@ -1,60 +1,60 @@
-fill ~50 ~-1 ~167 ~51 ~-1 ~167 minecraft:stone_bricks
-setblock ~52 ~-1 ~167 minecraft:cracked_stone_bricks
-fill ~53 ~-1 ~167 ~54 ~-1 ~167 minecraft:stone_bricks
-fill ~62 ~-1 ~167 ~89 ~-1 ~167 minecraft:stripped_mangrove_log[axis=x]
-fill ~30 ~-1 ~168 ~36 ~-1 ~168 minecraft:polished_andesite
-setblock ~37 ~-1 ~168 minecraft:stone_bricks
-fill ~38 ~-1 ~168 ~49 ~-1 ~168 minecraft:polished_andesite
-setblock ~50 ~-1 ~168 minecraft:cracked_stone_bricks
-setblock ~51 ~-1 ~168 minecraft:polished_andesite
-fill ~52 ~-1 ~168 ~52 ~-1 ~169 minecraft:andesite
-fill ~53 ~-1 ~168 ~53 ~-1 ~169 minecraft:stone_bricks
-setblock ~54 ~-1 ~168 minecraft:polished_andesite
-fill ~62 ~-1 ~168 ~63 ~-1 ~168 minecraft:packed_mud
-fill ~64 ~-1 ~168 ~64 ~-1 ~173 minecraft:white_concrete
-fill ~65 ~-1 ~168 ~85 ~-1 ~168 minecraft:packed_mud
-setblock ~86 ~-1 ~168 minecraft:black_concrete
-setblock ~87 ~-1 ~168 minecraft:white_concrete
-fill ~88 ~-1 ~168 ~89 ~-1 ~168 minecraft:packed_mud
-fill ~29 ~-1 ~169 ~30 ~-1 ~169 minecraft:smooth_stone
-setblock ~31 ~-1 ~169 minecraft:stone_bricks
-setblock ~32 ~-1 ~169 minecraft:andesite
-setblock ~33 ~-1 ~169 minecraft:stone_bricks
-setblock ~34 ~-1 ~169 minecraft:polished_andesite
-setblock ~35 ~-1 ~169 minecraft:stone_bricks
-fill ~36 ~-1 ~169 ~37 ~-1 ~169 minecraft:cracked_stone_bricks
-setblock ~38 ~-1 ~169 minecraft:stone_bricks
-setblock ~39 ~-1 ~169 minecraft:polished_andesite
-fill ~40 ~-1 ~169 ~41 ~-1 ~169 minecraft:stone_bricks
-fill ~42 ~-1 ~169 ~44 ~-1 ~169 minecraft:smooth_stone
-setblock ~45 ~-1 ~169 minecraft:stone_bricks
-setblock ~46 ~-1 ~169 minecraft:smooth_stone
-fill ~47 ~-1 ~169 ~48 ~-1 ~169 minecraft:stone_bricks
-setblock ~49 ~-1 ~169 minecraft:smooth_stone
-setblock ~50 ~-1 ~169 minecraft:stone_bricks
-setblock ~51 ~-1 ~169 minecraft:andesite
-setblock ~54 ~-1 ~169 minecraft:stone_bricks
-fill ~62 ~-1 ~169 ~63 ~-1 ~169 minecraft:coarse_dirt
-fill ~65 ~-1 ~169 ~85 ~-1 ~169 minecraft:coarse_dirt
-setblock ~86 ~-1 ~169 minecraft:white_concrete
-setblock ~87 ~-1 ~169 minecraft:black_concrete
-fill ~88 ~-1 ~169 ~89 ~-1 ~169 minecraft:coarse_dirt
-setblock ~24 ~-1 ~170 minecraft:waxed_chiseled_copper
-fill ~26 ~-1 ~170 ~27 ~-1 ~170 minecraft:stone_bricks
-fill ~28 ~-1 ~170 ~29 ~-1 ~170 minecraft:polished_andesite
-setblock ~30 ~-1 ~170 minecraft:waxed_chiseled_copper
-setblock ~31 ~-1 ~170 minecraft:cracked_stone_bricks
-setblock ~32 ~-1 ~170 minecraft:stone_bricks
-fill ~33 ~-1 ~170 ~33 ~-1 ~171 minecraft:smooth_stone
-setblock ~34 ~-1 ~170 minecraft:andesite
-setblock ~35 ~-1 ~170 minecraft:smooth_stone
-setblock ~36 ~-1 ~170 minecraft:waxed_chiseled_copper
-setblock ~37 ~-1 ~170 minecraft:stone_bricks
-setblock ~38 ~-1 ~170 minecraft:cracked_stone_bricks
-setblock ~39 ~-1 ~170 minecraft:stone_bricks
-setblock ~40 ~-1 ~170 minecraft:andesite
-setblock ~41 ~-1 ~170 minecraft:smooth_stone
-setblock ~42 ~-1 ~170 minecraft:waxed_chiseled_copper
-setblock ~43 ~-1 ~170 minecraft:polished_andesite
-fill ~44 ~-1 ~170 ~44 ~-1 ~171 minecraft:stone_bricks
-setblock ~45 ~-1 ~170 minecraft:cracked_stone_bricks
+fill ~34 ~-2 ~208 ~36 ~-2 ~209 minecraft:stone_bricks
+fill ~39 ~-2 ~208 ~39 ~-2 ~211 minecraft:grass_block
+fill ~41 ~-2 ~208 ~62 ~-2 ~208 minecraft:spruce_log[axis=x]
+fill ~64 ~-2 ~208 ~64 ~-2 ~212 minecraft:spruce_planks
+setblock ~65 ~-2 ~208 minecraft:stripped_dark_oak_log[axis=x]
+setblock ~66 ~-2 ~208 minecraft:dark_oak_fence
+fill ~29 ~-2 ~209 ~30 ~-2 ~209 minecraft:stone_bricks
+fill ~33 ~-2 ~209 ~33 ~-2 ~222 minecraft:stone_bricks
+setblock ~40 ~-2 ~209 minecraft:stone_bricks
+setblock ~50 ~-2 ~209 minecraft:stone_bricks
+setblock ~52 ~-2 ~209 minecraft:stone_bricks
+fill ~65 ~-2 ~209 ~65 ~-2 ~211 minecraft:dark_oak_stairs[facing=west,half=bottom]
+fill ~28 ~-2 ~210 ~29 ~-2 ~210 minecraft:stone_bricks
+fill ~31 ~-2 ~210 ~32 ~-2 ~222 minecraft:stone_bricks
+fill ~34 ~-2 ~210 ~34 ~-2 ~222 minecraft:stone_bricks
+fill ~36 ~-2 ~210 ~37 ~-2 ~222 minecraft:stone_bricks
+setblock ~40 ~-2 ~210 minecraft:grass_block
+fill ~41 ~-2 ~210 ~41 ~-2 ~211 minecraft:dark_oak_planks
+fill ~27 ~-2 ~211 ~28 ~-2 ~211 minecraft:stone_bricks
+fill ~30 ~-2 ~211 ~30 ~-2 ~214 minecraft:stone_bricks
+fill ~35 ~-2 ~211 ~35 ~-2 ~214 minecraft:stone_bricks
+fill ~38 ~-2 ~211 ~38 ~-2 ~217 minecraft:stone_bricks
+fill ~13 ~-2 ~212 ~14 ~-2 ~212 minecraft:spruce_log[axis=x]
+fill ~26 ~-2 ~212 ~27 ~-2 ~212 minecraft:stone_bricks
+fill ~29 ~-2 ~212 ~29 ~-2 ~222 minecraft:stone_bricks
+fill ~39 ~-2 ~212 ~39 ~-2 ~216 minecraft:stone_bricks
+fill ~41 ~-2 ~212 ~62 ~-2 ~212 minecraft:spruce_log[axis=x]
+setblock ~65 ~-2 ~212 minecraft:stripped_dark_oak_log[axis=x]
+setblock ~66 ~-2 ~212 minecraft:dark_oak_fence
+fill ~25 ~-2 ~213 ~26 ~-2 ~214 minecraft:stone_bricks
+fill ~28 ~-2 ~213 ~28 ~-2 ~222 minecraft:stone_bricks
+fill ~40 ~-2 ~213 ~40 ~-2 ~214 minecraft:stone_bricks
+setblock ~50 ~-2 ~213 minecraft:stone_bricks
+setblock ~52 ~-2 ~213 minecraft:stone_bricks
+fill ~76 ~-2 ~214 ~78 ~-2 ~214 minecraft:red_wool
+fill ~24 ~-2 ~215 ~25 ~-2 ~216 minecraft:stone_bricks
+fill ~27 ~-2 ~215 ~27 ~-2 ~222 minecraft:stone_bricks
+fill ~68 ~-2 ~215 ~72 ~-1 ~215 minecraft:dark_oak_planks
+fill ~13 ~-2 ~216 ~14 ~-2 ~216 minecraft:spruce_log[axis=x]
+fill ~30 ~-2 ~216 ~30 ~-2 ~219 minecraft:stone_bricks
+fill ~35 ~-2 ~216 ~35 ~-2 ~219 minecraft:stone_bricks
+fill ~41 ~-2 ~216 ~42 ~-2 ~216 minecraft:spruce_log[axis=x]
+fill ~43 ~-2 ~216 ~60 ~-2 ~219 minecraft:stone_bricks
+fill ~61 ~-2 ~216 ~62 ~-2 ~216 minecraft:spruce_log[axis=x]
+setblock ~67 ~-2 ~216 minecraft:dark_oak_planks
+fill ~68 ~-2 ~216 ~72 ~-2 ~216 minecraft:spruce_log[axis=x]
+setblock ~73 ~-2 ~216 minecraft:dark_oak_planks
+fill ~24 ~-2 ~217 ~24 ~-2 ~220 minecraft:stone_bricks
+fill ~26 ~-2 ~217 ~26 ~-2 ~222 minecraft:stone_bricks
+fill ~40 ~-2 ~217 ~40 ~-2 ~218 minecraft:grass_block
+fill ~41 ~-2 ~217 ~41 ~-2 ~218 minecraft:dark_oak_planks
+setblock ~66 ~-2 ~217 minecraft:dark_oak_planks
+fill ~69 ~-2 ~217 ~71 ~-2 ~219 minecraft:stone_bricks
+setblock ~74 ~-2 ~217 minecraft:dark_oak_planks
+setblock ~39 ~-2 ~218 minecraft:poppy
+fill ~64 ~-2 ~218 ~65 ~-2 ~218 minecraft:dark_oak_planks
+fill ~67 ~-2 ~218 ~68 ~-2 ~224 minecraft:stone_bricks
+fill ~72 ~-2 ~218 ~73 ~-2 ~224 minecraft:stone_bricks
+setblock ~75 ~-2 ~218 minecraft:dark_oak_planks
+fill ~23 ~-2 ~219 ~23 ~-2 ~222 minecraft:stone_bricks

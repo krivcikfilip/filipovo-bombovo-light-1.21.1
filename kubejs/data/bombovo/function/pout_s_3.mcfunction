@@ -1,7 +1,6 @@
 fill ~74 ~ ~170 ~74 ~ ~171 minecraft:air
 setblock ~78 ~ ~170 minecraft:air
 fill ~88 ~ ~170 ~88 ~ ~171 minecraft:air
-fill ~92 ~ ~170 ~92 ~ ~171 minecraft:air
 fill ~27 ~ ~171 ~28 ~ ~171 minecraft:air
 fill ~33 ~ ~171 ~36 ~ ~171 minecraft:air
 setblock ~40 ~ ~171 minecraft:air
@@ -58,3 +57,4 @@ fill ~35 ~ ~175 ~36 ~ ~175 minecraft:air
 fill ~39 ~ ~175 ~40 ~ ~175 minecraft:air
 setblock ~44 ~ ~175 minecraft:air
 fill ~51 ~ ~175 ~53 ~ ~175 minecraft:air
+setblock ~63 ~ ~175 minecraft:air

@@ -1,60 +1,60 @@
-setblock ~-61 ~3 ~170 minecraft:waxed_copper_block
-setblock ~-53 ~3 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
-setblock ~-49 ~3 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
-setblock ~-91 ~3 ~171 minecraft:waxed_copper_block
-setblock ~-75 ~3 ~171 minecraft:waxed_copper_block
-fill ~-71 ~3 ~171 ~-71 ~3 ~174 minecraft:waxed_cut_copper
-setblock ~-69 ~3 ~171 minecraft:black_concrete
-setblock ~-68 ~3 ~171 minecraft:white_concrete
-setblock ~-67 ~3 ~171 minecraft:light_gray_concrete
-setblock ~-66 ~3 ~171 minecraft:white_concrete
-setblock ~-65 ~3 ~171 minecraft:light_gray_concrete
-setblock ~-64 ~3 ~171 minecraft:white_concrete
-setblock ~-63 ~3 ~171 minecraft:black_concrete
-fill ~-61 ~3 ~171 ~-61 ~3 ~174 minecraft:waxed_cut_copper
-fill ~-91 ~3 ~172 ~-91 ~3 ~174 minecraft:waxed_cut_copper
-fill ~-90 ~3 ~172 ~-88 ~3 ~174 minecraft:white_concrete
-fill ~-87 ~3 ~172 ~-85 ~3 ~174 minecraft:blue_concrete
-fill ~-84 ~3 ~172 ~-82 ~3 ~174 minecraft:lime_concrete
-fill ~-81 ~3 ~172 ~-79 ~3 ~174 minecraft:red_concrete
-fill ~-78 ~3 ~172 ~-76 ~3 ~174 minecraft:yellow_concrete
-fill ~-75 ~3 ~172 ~-75 ~3 ~174 minecraft:waxed_cut_copper
-setblock ~-73 ~3 ~172 minecraft:ochre_froglight
-setblock ~-69 ~3 ~172 minecraft:yellow_concrete
-setblock ~-68 ~3 ~172 minecraft:light_gray_concrete
-setblock ~-67 ~3 ~172 minecraft:white_concrete
-setblock ~-66 ~3 ~172 minecraft:light_gray_concrete
-setblock ~-65 ~3 ~172 minecraft:white_concrete
-setblock ~-64 ~3 ~172 minecraft:light_gray_concrete
-setblock ~-63 ~3 ~172 minecraft:yellow_concrete
-fill ~-73 ~3 ~173 ~-73 ~3 ~174 minecraft:spruce_planks
-setblock ~-69 ~3 ~173 minecraft:black_concrete
-setblock ~-68 ~3 ~173 minecraft:yellow_concrete
-setblock ~-67 ~3 ~173 minecraft:black_concrete
-setblock ~-66 ~3 ~173 minecraft:yellow_concrete
-setblock ~-65 ~3 ~173 minecraft:black_concrete
-setblock ~-64 ~3 ~173 minecraft:yellow_concrete
-setblock ~-63 ~3 ~173 minecraft:black_concrete
-setblock ~-91 ~3 ~175 minecraft:waxed_copper_block
-fill ~-90 ~3 ~175 ~-88 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-87 ~3 ~175 minecraft:waxed_copper_block
-fill ~-86 ~3 ~175 ~-84 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-83 ~3 ~175 minecraft:waxed_copper_block
-fill ~-82 ~3 ~175 ~-80 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-79 ~3 ~175 minecraft:waxed_copper_block
-fill ~-78 ~3 ~175 ~-76 ~3 ~175 minecraft:waxed_cut_copper
-setblock ~-75 ~3 ~175 minecraft:waxed_copper_block
-setblock ~-73 ~3 ~175 minecraft:ochre_froglight
-setblock ~-58 ~3 ~175 minecraft:ochre_froglight
-setblock ~-44 ~3 ~175 minecraft:ochre_froglight
-setblock ~-91 ~4 ~134 minecraft:dark_oak_slab[type=bottom]
-setblock ~-81 ~4 ~134 minecraft:dark_oak_slab[type=bottom]
-fill ~-86 ~4 ~136 ~-86 ~4 ~138 minecraft:dark_oak_slab[type=bottom]
-fill ~-91 ~4 ~139 ~-91 ~4 ~140 minecraft:white_concrete
-fill ~-89 ~4 ~139 ~-89 ~4 ~140 minecraft:white_concrete
-fill ~-87 ~4 ~139 ~-87 ~4 ~140 minecraft:white_concrete
-fill ~-85 ~4 ~139 ~-85 ~4 ~140 minecraft:white_concrete
-fill ~-83 ~4 ~139 ~-83 ~4 ~140 minecraft:white_concrete
-fill ~-81 ~4 ~139 ~-81 ~4 ~140 minecraft:white_concrete
-fill ~-86 ~4 ~141 ~-86 ~4 ~143 minecraft:dark_oak_slab[type=bottom]
-setblock ~-91 ~4 ~146 minecraft:dark_oak_slab[type=bottom]
+setblock ~31 ~ ~-27 minecraft:orange_tulip
+setblock ~32 ~ ~-27 minecraft:dandelion
+setblock ~33 ~ ~-27 minecraft:polished_andesite
+fill ~34 ~ ~-27 ~35 ~ ~-27 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
+setblock ~36 ~ ~-27 minecraft:polished_andesite
+setblock ~37 ~ ~-27 minecraft:blue_orchid
+setblock ~38 ~ ~-27 minecraft:cornflower
+setblock ~39 ~ ~-27 minecraft:blue_orchid
+setblock ~40 ~ ~-27 minecraft:cornflower
+fill ~28 ~ ~-25 ~41 ~ ~-24 minecraft:air
+setblock ~29 ~ ~-22 minecraft:poppy
+setblock ~30 ~ ~-22 minecraft:oxeye_daisy
+setblock ~31 ~ ~-22 minecraft:poppy
+setblock ~38 ~ ~-22 minecraft:allium
+setblock ~39 ~ ~-22 minecraft:pink_tulip
+setblock ~40 ~ ~-22 minecraft:allium
+setblock ~94 ~ ~-3 minecraft:stone_bricks
+fill ~95 ~ ~-3 ~95 ~1 ~-3 minecraft:mossy_stone_bricks
+setblock ~92 ~ ~-2 minecraft:air
+fill ~93 ~ ~-2 ~93 ~ ~ minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~95 ~ ~-2 ~105 ~1 ~2 minecraft:dirt
+setblock ~93 ~ ~1 minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight]
+setblock ~93 ~ ~2 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~93 ~ ~3 ~93 ~1 ~3 minecraft:mossy_stone_bricks
+fill ~94 ~ ~3 ~95 ~1 ~3 minecraft:stone_bricks
+fill ~-82 ~ ~9 ~-82 ~ ~29 minecraft:air
+setblock ~-84 ~ ~10 minecraft:chiseled_stone_bricks
+setblock ~-84 ~ ~11 minecraft:cornflower
+setblock ~-83 ~ ~11 minecraft:oxeye_daisy
+setblock ~-84 ~ ~12 minecraft:red_tulip
+setblock ~-83 ~ ~12 minecraft:cornflower
+setblock ~-84 ~ ~13 minecraft:oxeye_daisy
+setblock ~-83 ~ ~13 minecraft:red_tulip
+fill ~-84 ~ ~14 ~-84 ~ ~15 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-84 ~ ~16 minecraft:polished_andesite
+setblock ~-84 ~ ~17 minecraft:cornflower
+setblock ~-83 ~ ~17 minecraft:oxeye_daisy
+setblock ~-84 ~ ~18 minecraft:red_tulip
+setblock ~-83 ~ ~18 minecraft:cornflower
+setblock ~-84 ~ ~19 minecraft:oxeye_daisy
+setblock ~-83 ~ ~19 minecraft:red_tulip
+fill ~-84 ~ ~20 ~-84 ~ ~21 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+setblock ~-84 ~ ~22 minecraft:chiseled_stone_bricks
+setblock ~24 ~ ~22 minecraft:polished_andesite
+fill ~26 ~ ~22 ~27 ~ ~22 minecraft:pink_tulip
+fill ~29 ~ ~22 ~32 ~ ~22 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
+fill ~34 ~ ~22 ~35 ~ ~22 minecraft:pink_tulip
+setblock ~37 ~ ~22 minecraft:polished_andesite
+setblock ~-84 ~ ~23 minecraft:cornflower
+setblock ~-83 ~ ~23 minecraft:oxeye_daisy
+setblock ~-84 ~ ~24 minecraft:red_tulip
+setblock ~-83 ~ ~24 minecraft:cornflower
+setblock ~25 ~ ~24 minecraft:pink_concrete
+fill ~30 ~ ~24 ~31 ~ ~24 minecraft:dark_oak_slab[type=bottom]
+setblock ~36 ~ ~24 minecraft:pink_concrete
+setblock ~-84 ~ ~25 minecraft:oxeye_daisy
+setblock ~-83 ~ ~25 minecraft:red_tulip
+fill ~-84 ~ ~26 ~-84 ~ ~27 minecraft:spruce_stairs[facing=west,half=bottom,shape=straight]
+setblock ~24 ~ ~26 minecraft:polished_andesite
+setblock ~26 ~ ~26 minecraft:pink_tulip

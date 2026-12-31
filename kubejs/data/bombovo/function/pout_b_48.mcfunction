@@ -1,60 +1,60 @@
-fill ~79 ~6 ~200 ~79 ~6 ~201 minecraft:andesite
-fill ~26 ~6 ~201 ~27 ~6 ~204 minecraft:tuff
-fill ~29 ~6 ~201 ~29 ~6 ~204 minecraft:dark_oak_planks
-fill ~78 ~6 ~201 ~78 ~9 ~201 minecraft:stone
-fill ~78 ~6 ~202 ~80 ~6 ~202 minecraft:tuff
-fill ~78 ~6 ~203 ~78 ~6 ~204 minecraft:tuff
-fill ~30 ~6 ~204 ~38 ~6 ~204 minecraft:dark_oak_planks
-fill ~39 ~6 ~204 ~39 ~7 ~204 minecraft:green_wool
-setblock ~27 ~6 ~205 minecraft:tuff
-fill ~28 ~6 ~205 ~28 ~7 ~205 minecraft:green_wool
-setblock ~29 ~6 ~205 minecraft:white_wool
-setblock ~30 ~6 ~205 minecraft:green_wool
-setblock ~31 ~6 ~205 minecraft:white_wool
-setblock ~32 ~6 ~205 minecraft:green_wool
-setblock ~33 ~6 ~205 minecraft:white_wool
-setblock ~34 ~6 ~205 minecraft:green_wool
-setblock ~35 ~6 ~205 minecraft:white_wool
-setblock ~36 ~6 ~205 minecraft:green_wool
-setblock ~37 ~6 ~205 minecraft:white_wool
-fill ~38 ~6 ~205 ~38 ~7 ~205 minecraft:green_wool
-fill ~29 ~6 ~206 ~31 ~6 ~206 minecraft:tuff
-fill ~32 ~6 ~206 ~38 ~6 ~206 minecraft:stone
-fill ~17 ~6 ~207 ~19 ~7 ~207 minecraft:dark_oak_planks
-fill ~21 ~6 ~207 ~27 ~7 ~207 minecraft:dark_oak_planks
-fill ~30 ~6 ~207 ~35 ~7 ~207 minecraft:dark_oak_planks
-fill ~37 ~6 ~207 ~37 ~7 ~207 minecraft:dark_oak_planks
-fill ~65 ~6 ~207 ~66 ~6 ~207 minecraft:andesite
-fill ~67 ~6 ~207 ~67 ~7 ~207 minecraft:stone
-fill ~69 ~6 ~207 ~70 ~6 ~207 minecraft:stone
-fill ~71 ~6 ~207 ~73 ~6 ~207 minecraft:tuff
-setblock ~74 ~6 ~207 minecraft:moss_block
-fill ~75 ~6 ~207 ~76 ~6 ~207 minecraft:tuff
-fill ~16 ~6 ~208 ~16 ~7 ~209 minecraft:dark_oak_planks
-fill ~20 ~6 ~208 ~20 ~6 ~220 minecraft:stripped_dark_oak_log[axis=z]
-fill ~24 ~6 ~208 ~24 ~6 ~220 minecraft:stripped_dark_oak_log[axis=z]
-fill ~28 ~6 ~208 ~28 ~6 ~220 minecraft:stripped_dark_oak_log[axis=z]
-fill ~32 ~6 ~208 ~32 ~6 ~220 minecraft:stripped_dark_oak_log[axis=z]
-fill ~36 ~6 ~208 ~36 ~6 ~220 minecraft:stripped_dark_oak_log[axis=z]
-fill ~38 ~6 ~208 ~38 ~7 ~209 minecraft:dark_oak_planks
-setblock ~40 ~6 ~208 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~64 ~6 ~208 minecraft:andesite
-setblock ~40 ~6 ~209 minecraft:waxed_cut_copper
-setblock ~65 ~6 ~209 minecraft:stone
-setblock ~40 ~6 ~210 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~64 ~6 ~210 minecraft:andesite
-fill ~16 ~6 ~211 ~16 ~7 ~217 minecraft:dark_oak_planks
-setblock ~17 ~6 ~211 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~18 ~6 ~211 ~19 ~6 ~211 minecraft:dark_oak_slab[type=top]
-fill ~21 ~6 ~211 ~23 ~6 ~211 minecraft:dark_oak_slab[type=top]
-fill ~25 ~6 ~211 ~27 ~6 ~211 minecraft:dark_oak_slab[type=top]
-fill ~29 ~6 ~211 ~31 ~6 ~211 minecraft:dark_oak_slab[type=top]
-fill ~33 ~6 ~211 ~35 ~6 ~211 minecraft:dark_oak_slab[type=top]
-setblock ~37 ~6 ~211 minecraft:dark_oak_slab[type=top]
-fill ~38 ~6 ~211 ~38 ~7 ~217 minecraft:dark_oak_planks
-setblock ~40 ~6 ~211 minecraft:waxed_cut_copper
-setblock ~64 ~6 ~211 minecraft:moss_block
-setblock ~17 ~6 ~212 minecraft:gold_block
-fill ~39 ~6 ~212 ~39 ~6 ~213 minecraft:stone_bricks
-setblock ~40 ~6 ~212 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~17 ~6 ~213 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~45 ~4 ~182 minecraft:dark_oak_fence
+setblock ~47 ~4 ~182 minecraft:dark_oak_fence
+setblock ~55 ~4 ~182 minecraft:dark_oak_fence
+setblock ~57 ~4 ~182 minecraft:dark_oak_fence
+setblock ~26 ~4 ~183 minecraft:dark_prismarine
+fill ~27 ~4 ~183 ~33 ~4 ~183 minecraft:prismarine_bricks
+setblock ~34 ~4 ~183 minecraft:dark_prismarine
+fill ~35 ~4 ~183 ~38 ~4 ~184 minecraft:moss_block
+setblock ~63 ~4 ~183 minecraft:dark_oak_fence
+fill ~27 ~4 ~184 ~29 ~4 ~184 minecraft:dark_prismarine
+fill ~31 ~4 ~184 ~33 ~4 ~184 minecraft:dark_prismarine
+setblock ~20 ~4 ~185 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~31 ~4 ~185 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~39 ~4 ~185 ~40 ~4 ~185 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~63 ~4 ~185 minecraft:dark_oak_fence
+setblock ~19 ~4 ~186 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~21 ~4 ~186 ~21 ~5 ~187 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~24 ~4 ~186 minecraft:dark_oak_fence
+fill ~30 ~4 ~186 ~30 ~5 ~186 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~32 ~4 ~186 ~33 ~4 ~186 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~37 ~4 ~186 ~38 ~4 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~40 ~4 ~186 ~41 ~4 ~186 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~31 ~4 ~187 ~31 ~5 ~187 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~33 ~4 ~187 ~33 ~4 ~188 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~39 ~4 ~187 ~39 ~5 ~187 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~41 ~4 ~187 ~41 ~4 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~22 ~4 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~24 ~4 ~188 minecraft:dark_oak_fence
+fill ~30 ~4 ~188 ~30 ~5 ~188 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~32 ~4 ~188 ~32 ~4 ~189 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~31 ~4 ~189 ~31 ~5 ~189 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~38 ~4 ~189 ~40 ~4 ~189 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~26 ~4 ~190 minecraft:dark_oak_stairs[facing=east,half=top]
+setblock ~29 ~4 ~190 minecraft:dark_oak_stairs[facing=west,half=top]
+setblock ~37 ~4 ~190 minecraft:dark_oak_stairs[facing=east,half=top]
+setblock ~43 ~4 ~191 minecraft:dark_oak_fence
+setblock ~45 ~4 ~191 minecraft:dark_oak_fence
+setblock ~57 ~4 ~191 minecraft:dark_oak_fence
+setblock ~59 ~4 ~191 minecraft:dark_oak_fence
+fill ~27 ~4 ~193 ~27 ~5 ~193 minecraft:white_wool
+setblock ~26 ~4 ~197 minecraft:dark_oak_stairs[facing=east,half=top]
+fill ~77 ~4 ~198 ~77 ~6 ~201 minecraft:blue_concrete
+fill ~27 ~4 ~201 ~27 ~5 ~201 minecraft:white_wool
+fill ~75 ~4 ~202 ~76 ~6 ~203 minecraft:iron_bars
+setblock ~77 ~4 ~202 minecraft:blue_terracotta
+setblock ~26 ~4 ~204 minecraft:dark_oak_stairs[facing=east,half=top]
+setblock ~29 ~4 ~204 minecraft:dark_oak_stairs[facing=west,half=top]
+setblock ~37 ~4 ~204 minecraft:dark_oak_stairs[facing=east,half=top]
+setblock ~43 ~4 ~204 minecraft:dark_oak_fence
+setblock ~45 ~4 ~204 minecraft:dark_oak_fence
+setblock ~57 ~4 ~204 minecraft:dark_oak_fence
+setblock ~59 ~4 ~204 minecraft:dark_oak_fence
+setblock ~77 ~4 ~204 minecraft:blue_terracotta
+fill ~77 ~4 ~205 ~77 ~6 ~205 minecraft:waxed_cut_copper
+fill ~20 ~4 ~207 ~20 ~6 ~207 minecraft:stripped_dark_oak_log[axis=y]
+fill ~28 ~4 ~207 ~29 ~6 ~207 minecraft:stripped_dark_oak_log[axis=y]
+fill ~36 ~4 ~207 ~36 ~6 ~207 minecraft:stripped_dark_oak_log[axis=y]
+setblock ~45 ~4 ~207 minecraft:dark_oak_fence
+setblock ~57 ~4 ~207 minecraft:dark_oak_fence
+setblock ~39 ~4 ~208 minecraft:cracked_stone_bricks

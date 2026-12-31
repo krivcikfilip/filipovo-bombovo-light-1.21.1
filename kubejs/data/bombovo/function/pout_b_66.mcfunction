@@ -1,60 +1,60 @@
+setblock ~33 ~12 ~212 minecraft:waxed_oxidized_copper
+fill ~34 ~12 ~212 ~34 ~12 ~217 minecraft:waxed_oxidized_cut_copper
+fill ~19 ~12 ~213 ~24 ~12 ~213 minecraft:waxed_oxidized_cut_copper
+setblock ~25 ~12 ~213 minecraft:waxed_oxidized_copper
+fill ~26 ~12 ~213 ~31 ~12 ~213 minecraft:waxed_oxidized_cut_copper
+setblock ~32 ~12 ~213 minecraft:waxed_oxidized_copper
+fill ~33 ~12 ~213 ~33 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+fill ~19 ~12 ~214 ~23 ~12 ~214 minecraft:waxed_oxidized_cut_copper
+setblock ~24 ~12 ~214 minecraft:waxed_oxidized_copper
+fill ~25 ~12 ~214 ~30 ~12 ~214 minecraft:waxed_oxidized_cut_copper
+setblock ~31 ~12 ~214 minecraft:waxed_oxidized_copper
+fill ~32 ~12 ~214 ~32 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+fill ~36 ~12 ~214 ~37 ~12 ~214 minecraft:waxed_oxidized_cut_copper
+setblock ~38 ~12 ~214 minecraft:waxed_oxidized_copper
+fill ~19 ~12 ~215 ~22 ~12 ~215 minecraft:waxed_oxidized_cut_copper
+setblock ~23 ~12 ~215 minecraft:waxed_oxidized_copper
+fill ~24 ~12 ~215 ~29 ~12 ~215 minecraft:waxed_oxidized_cut_copper
+setblock ~30 ~12 ~215 minecraft:waxed_oxidized_copper
+fill ~31 ~12 ~215 ~31 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~36 ~12 ~215 minecraft:waxed_oxidized_cut_copper
+setblock ~37 ~12 ~215 minecraft:waxed_oxidized_copper
+fill ~38 ~12 ~215 ~38 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+fill ~19 ~12 ~216 ~21 ~12 ~216 minecraft:waxed_oxidized_cut_copper
+setblock ~22 ~12 ~216 minecraft:waxed_oxidized_copper
+fill ~23 ~12 ~216 ~28 ~12 ~216 minecraft:waxed_oxidized_cut_copper
+setblock ~29 ~12 ~216 minecraft:waxed_oxidized_copper
+fill ~30 ~12 ~216 ~30 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~36 ~12 ~216 minecraft:waxed_oxidized_copper
+fill ~37 ~12 ~216 ~37 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+fill ~19 ~12 ~217 ~20 ~12 ~217 minecraft:waxed_oxidized_cut_copper
+setblock ~21 ~12 ~217 minecraft:waxed_oxidized_copper
+fill ~22 ~12 ~217 ~27 ~12 ~217 minecraft:waxed_oxidized_cut_copper
+setblock ~28 ~12 ~217 minecraft:waxed_oxidized_copper
+fill ~29 ~12 ~217 ~29 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~35 ~12 ~217 minecraft:waxed_oxidized_copper
+fill ~36 ~12 ~217 ~36 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+fill ~19 ~12 ~218 ~19 ~13 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~20 ~12 ~218 minecraft:waxed_oxidized_copper
+fill ~21 ~12 ~218 ~26 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~27 ~12 ~218 minecraft:waxed_oxidized_copper
+setblock ~28 ~12 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~34 ~12 ~218 minecraft:waxed_oxidized_copper
+fill ~35 ~12 ~218 ~35 ~13 ~218 minecraft:waxed_oxidized_cut_copper
+setblock ~39 ~12 ~218 minecraft:calcite
+fill ~20 ~12 ~219 ~20 ~12 ~221 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~27 ~12 ~219 ~27 ~12 ~221 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~34 ~12 ~219 ~34 ~12 ~221 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+setblock ~39 ~12 ~219 minecraft:stripped_dark_oak_log[axis=z]
+setblock ~39 ~12 ~220 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+setblock ~47 ~12 ~221 minecraft:mangrove_planks
+setblock ~48 ~12 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~54 ~12 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~55 ~12 ~221 minecraft:mangrove_planks
+fill ~45 ~12 ~222 ~45 ~13 ~222 minecraft:red_wool
+fill ~48 ~12 ~222 ~48 ~13 ~222 minecraft:yellow_wool
+setblock ~49 ~12 ~222 minecraft:polished_blackstone_bricks
+setblock ~53 ~12 ~222 minecraft:polished_blackstone_bricks
+fill ~54 ~12 ~222 ~54 ~13 ~222 minecraft:yellow_wool
 fill ~57 ~12 ~222 ~57 ~13 ~222 minecraft:red_wool
-fill ~41 ~12 ~223 ~47 ~12 ~223 minecraft:stone
-setblock ~48 ~12 ~223 minecraft:mossy_cobblestone
-fill ~49 ~12 ~223 ~52 ~12 ~223 minecraft:stone
-fill ~54 ~12 ~223 ~61 ~13 ~223 minecraft:stone
-setblock ~62 ~12 ~223 minecraft:andesite
-fill ~41 ~12 ~224 ~44 ~14 ~224 minecraft:stone
-fill ~45 ~12 ~224 ~45 ~12 ~225 minecraft:mossy_cobblestone
-fill ~46 ~12 ~224 ~46 ~15 ~224 minecraft:stone
-fill ~52 ~12 ~224 ~57 ~12 ~225 minecraft:stone
-setblock ~58 ~12 ~224 minecraft:andesite
-fill ~59 ~12 ~224 ~61 ~12 ~224 minecraft:stone
-fill ~41 ~12 ~225 ~41 ~15 ~225 minecraft:stone
-setblock ~42 ~12 ~225 minecraft:mossy_cobblestone
-fill ~43 ~12 ~225 ~44 ~16 ~225 minecraft:stone
-fill ~46 ~12 ~225 ~46 ~12 ~226 minecraft:mossy_cobblestone
-fill ~47 ~12 ~225 ~47 ~14 ~226 minecraft:stone
-fill ~58 ~12 ~225 ~58 ~13 ~225 minecraft:stone
-setblock ~59 ~12 ~225 minecraft:andesite
-fill ~60 ~12 ~225 ~61 ~12 ~225 minecraft:stone
-fill ~42 ~12 ~226 ~42 ~13 ~226 minecraft:stone
-fill ~43 ~12 ~226 ~43 ~12 ~227 minecraft:mossy_cobblestone
-setblock ~44 ~12 ~226 minecraft:cobblestone
-fill ~45 ~12 ~226 ~45 ~14 ~226 minecraft:stone
-fill ~48 ~12 ~226 ~48 ~14 ~226 minecraft:stone
-fill ~52 ~12 ~226 ~56 ~13 ~226 minecraft:stone
-setblock ~44 ~12 ~227 minecraft:mossy_cobblestone
-setblock ~45 ~12 ~227 minecraft:cobblestone
-fill ~63 ~13 ~175 ~65 ~13 ~175 minecraft:stone
-setblock ~66 ~13 ~175 minecraft:andesite
-setblock ~67 ~13 ~175 minecraft:stone
-fill ~68 ~13 ~175 ~69 ~13 ~176 minecraft:moss_block
-setblock ~72 ~13 ~175 minecraft:fern
-fill ~65 ~13 ~176 ~66 ~13 ~177 minecraft:stone
-setblock ~67 ~13 ~176 minecraft:andesite
-setblock ~70 ~13 ~176 minecraft:moss_block
-fill ~71 ~13 ~176 ~71 ~15 ~176 minecraft:stone
-fill ~72 ~13 ~176 ~73 ~13 ~176 minecraft:tuff
-fill ~74 ~13 ~176 ~75 ~13 ~176 minecraft:moss_block
-setblock ~82 ~13 ~176 minecraft:moss_block
-fill ~83 ~13 ~176 ~83 ~13 ~177 minecraft:stone
-fill ~89 ~13 ~176 ~90 ~13 ~176 minecraft:andesite
-setblock ~60 ~13 ~177 minecraft:andesite
-fill ~61 ~13 ~177 ~61 ~14 ~177 minecraft:stone
-setblock ~67 ~13 ~177 minecraft:stone
-fill ~73 ~13 ~177 ~74 ~13 ~177 minecraft:tuff
-setblock ~79 ~13 ~177 minecraft:andesite
-setblock ~84 ~13 ~177 minecraft:stone
-setblock ~61 ~13 ~178 minecraft:andesite
-fill ~61 ~13 ~179 ~61 ~13 ~181 minecraft:stone
-fill ~60 ~13 ~182 ~61 ~13 ~182 minecraft:moss_block
-setblock ~36 ~13 ~183 minecraft:light[level=14]
-fill ~59 ~13 ~183 ~59 ~13 ~184 minecraft:stone
-setblock ~60 ~13 ~183 minecraft:tuff
-setblock ~36 ~13 ~184 minecraft:stone
-setblock ~37 ~13 ~184 minecraft:tuff
-setblock ~44 ~13 ~184 minecraft:light[level=14]
-fill ~60 ~13 ~184 ~60 ~13 ~188 minecraft:stone
-fill ~20 ~13 ~185 ~21 ~13 ~185 minecraft:stone
-fill ~22 ~13 ~185 ~23 ~13 ~185 minecraft:moss_block
+setblock ~48 ~12 ~223 minecraft:yellow_terracotta

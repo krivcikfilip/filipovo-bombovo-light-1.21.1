@@ -1,5 +1,3 @@
-fill ~67 ~1 ~175 ~67 ~7 ~175 minecraft:air
-fill ~73 ~1 ~175 ~73 ~7 ~175 minecraft:air
 fill ~88 ~1 ~175 ~88 ~7 ~175 minecraft:air
 fill ~56 ~2 ~158 ~61 ~6 ~158 minecraft:air
 fill ~70 ~2 ~159 ~76 ~8 ~159 minecraft:air
@@ -30,6 +28,7 @@ fill ~47 ~4 ~168 ~48 ~4 ~169 minecraft:air
 fill ~50 ~4 ~168 ~51 ~4 ~169 minecraft:air
 fill ~53 ~4 ~168 ~54 ~4 ~169 minecraft:air
 fill ~56 ~4 ~168 ~57 ~4 ~169 minecraft:air
+fill ~59 ~4 ~168 ~60 ~4 ~169 minecraft:air
 fill ~62 ~4 ~168 ~63 ~4 ~169 minecraft:air
 fill ~43 ~4 ~169 ~43 ~5 ~170 minecraft:air
 fill ~45 ~4 ~169 ~45 ~4 ~170 minecraft:air
@@ -58,3 +57,4 @@ fill ~65 ~5 ~161 ~66 ~6 ~161 minecraft:air
 fill ~67 ~5 ~169 ~67 ~5 ~170 minecraft:air
 fill ~73 ~5 ~169 ~73 ~6 ~174 minecraft:air
 fill ~88 ~5 ~169 ~88 ~6 ~174 minecraft:air
+fill ~88 ~7 ~160 ~89 ~7 ~160 minecraft:air

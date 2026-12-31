@@ -1,60 +1,60 @@
-setblock ~61 ~7 ~185 minecraft:stone
-setblock ~20 ~7 ~186 minecraft:tuff
-fill ~41 ~7 ~186 ~41 ~10 ~186 minecraft:stone
-fill ~40 ~7 ~187 ~41 ~7 ~187 minecraft:tuff
-fill ~72 ~7 ~187 ~73 ~7 ~187 minecraft:stone
-setblock ~34 ~7 ~188 minecraft:light[level=14]
-setblock ~41 ~7 ~188 minecraft:light[level=14]
-fill ~63 ~7 ~188 ~64 ~7 ~188 minecraft:tuff
-fill ~65 ~7 ~188 ~66 ~7 ~188 minecraft:stone
-fill ~68 ~7 ~188 ~71 ~7 ~188 minecraft:stone
-setblock ~72 ~7 ~188 minecraft:light[level=14]
-fill ~76 ~7 ~188 ~76 ~8 ~188 minecraft:mossy_cobblestone
-fill ~29 ~7 ~189 ~29 ~7 ~190 minecraft:green_wool
-fill ~30 ~7 ~189 ~37 ~7 ~189 minecraft:stripped_dark_oak_log[axis=x]
-setblock ~77 ~7 ~189 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~28 ~7 ~190 minecraft:green_wool
-setblock ~38 ~7 ~190 minecraft:green_wool
-fill ~77 ~7 ~190 ~77 ~7 ~192 minecraft:blue_concrete
-fill ~28 ~7 ~191 ~29 ~7 ~192 minecraft:white_wool
-fill ~38 ~7 ~191 ~38 ~7 ~192 minecraft:white_wool
-fill ~78 ~7 ~191 ~78 ~8 ~191 minecraft:stone
-fill ~27 ~7 ~192 ~27 ~7 ~193 minecraft:stone
-setblock ~78 ~7 ~192 minecraft:tuff
-fill ~79 ~7 ~192 ~79 ~8 ~192 minecraft:stone
-fill ~28 ~7 ~193 ~29 ~7 ~194 minecraft:green_wool
-fill ~38 ~7 ~193 ~38 ~7 ~194 minecraft:green_wool
-fill ~77 ~7 ~193 ~77 ~7 ~196 minecraft:smooth_quartz
-fill ~78 ~7 ~193 ~78 ~7 ~194 minecraft:stone
-setblock ~79 ~7 ~193 minecraft:tuff
-fill ~79 ~7 ~194 ~79 ~8 ~194 minecraft:stone
-setblock ~27 ~7 ~195 minecraft:stone
-fill ~28 ~7 ~195 ~29 ~7 ~196 minecraft:white_wool
-fill ~38 ~7 ~195 ~38 ~7 ~196 minecraft:white_wool
-setblock ~25 ~7 ~197 minecraft:stone
-fill ~28 ~7 ~197 ~29 ~7 ~198 minecraft:green_wool
-fill ~38 ~7 ~197 ~38 ~7 ~198 minecraft:green_wool
-fill ~26 ~7 ~198 ~26 ~7 ~199 minecraft:moss_block
-fill ~77 ~7 ~198 ~77 ~7 ~199 minecraft:blue_concrete
-fill ~79 ~7 ~198 ~79 ~8 ~198 minecraft:stone
-fill ~28 ~7 ~199 ~29 ~7 ~200 minecraft:white_wool
-fill ~38 ~7 ~199 ~38 ~7 ~200 minecraft:white_wool
-fill ~78 ~7 ~199 ~78 ~7 ~200 minecraft:stone
-setblock ~26 ~7 ~200 minecraft:stone
-fill ~79 ~7 ~200 ~79 ~9 ~202 minecraft:stone
-fill ~27 ~7 ~201 ~27 ~7 ~204 minecraft:stone
-fill ~28 ~7 ~201 ~29 ~7 ~202 minecraft:green_wool
-fill ~38 ~7 ~201 ~38 ~7 ~202 minecraft:green_wool
-fill ~73 ~7 ~201 ~74 ~7 ~201 minecraft:waxed_cut_copper_slab[type=top]
-fill ~77 ~7 ~201 ~77 ~8 ~204 minecraft:black_concrete
-setblock ~80 ~7 ~201 minecraft:mossy_cobblestone
-fill ~74 ~7 ~202 ~74 ~7 ~203 minecraft:waxed_cut_copper_slab[type=top]
-fill ~75 ~7 ~202 ~76 ~7 ~203 minecraft:waxed_copper_grate
-fill ~78 ~7 ~202 ~78 ~8 ~203 minecraft:stone
-fill ~28 ~7 ~203 ~29 ~7 ~204 minecraft:white_wool
-fill ~38 ~7 ~203 ~38 ~7 ~204 minecraft:white_wool
-setblock ~29 ~7 ~205 minecraft:green_wool
-fill ~30 ~7 ~205 ~37 ~7 ~205 minecraft:stripped_dark_oak_log[axis=x]
-setblock ~77 ~7 ~205 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~29 ~7 ~206 ~36 ~7 ~206 minecraft:stone
-fill ~37 ~7 ~206 ~38 ~7 ~206 minecraft:tuff
+fill ~38 ~5 ~212 ~38 ~5 ~216 minecraft:red_wool
+fill ~39 ~5 ~212 ~39 ~5 ~214 minecraft:stone_bricks
+fill ~40 ~5 ~212 ~41 ~5 ~212 minecraft:white_wool
+fill ~61 ~5 ~212 ~61 ~5 ~214 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~40 ~5 ~213 ~41 ~5 ~213 minecraft:purple_wool
+setblock ~60 ~5 ~213 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~62 ~5 ~213 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~40 ~5 ~214 ~41 ~5 ~214 minecraft:white_wool
+setblock ~79 ~5 ~214 minecraft:red_wool
+setblock ~39 ~5 ~215 minecraft:cracked_stone_bricks
+fill ~40 ~5 ~215 ~41 ~5 ~215 minecraft:purple_wool
+fill ~15 ~5 ~216 ~15 ~6 ~216 minecraft:calcite
+fill ~39 ~5 ~216 ~39 ~7 ~216 minecraft:stone_bricks
+fill ~40 ~5 ~216 ~41 ~5 ~216 minecraft:white_wool
+fill ~40 ~5 ~217 ~41 ~5 ~217 minecraft:purple_wool
+fill ~40 ~5 ~218 ~41 ~5 ~218 minecraft:white_wool
+fill ~69 ~5 ~218 ~71 ~7 ~218 minecraft:red_concrete
+setblock ~39 ~5 ~219 minecraft:cracked_stone_bricks
+fill ~68 ~5 ~219 ~68 ~7 ~219 minecraft:red_concrete
+fill ~72 ~5 ~219 ~72 ~7 ~219 minecraft:red_concrete
+setblock ~20 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
+setblock ~24 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
+setblock ~28 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
+setblock ~32 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
+setblock ~36 ~5 ~220 minecraft:dark_oak_stairs[facing=south,half=top]
+fill ~39 ~5 ~220 ~39 ~7 ~220 minecraft:stone_bricks
+setblock ~58 ~5 ~220 minecraft:gold_block
+fill ~59 ~5 ~220 ~61 ~5 ~220 minecraft:dark_oak_planks
+setblock ~62 ~5 ~220 minecraft:gold_block
+fill ~67 ~5 ~220 ~67 ~7 ~222 minecraft:red_concrete
+fill ~73 ~5 ~220 ~73 ~7 ~222 minecraft:red_concrete
+fill ~40 ~5 ~221 ~40 ~6 ~221 minecraft:gold_block
+setblock ~45 ~5 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~46 ~5 ~221 minecraft:mangrove_planks
+setblock ~56 ~5 ~221 minecraft:mangrove_planks
+setblock ~57 ~5 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~60 ~5 ~221 ~61 ~5 ~221 minecraft:stripped_dark_oak_log
+fill ~45 ~5 ~222 ~45 ~6 ~222 minecraft:red_wool
+fill ~57 ~5 ~222 ~57 ~6 ~222 minecraft:red_wool
+fill ~44 ~5 ~223 ~45 ~12 ~223 minecraft:yellow_terracotta
+setblock ~46 ~5 ~223 minecraft:gold_block
+fill ~47 ~5 ~223 ~47 ~6 ~223 minecraft:red_wool
+setblock ~49 ~5 ~223 minecraft:white_wool
+setblock ~50 ~5 ~223 minecraft:red_wool
+setblock ~52 ~5 ~223 minecraft:red_wool
+setblock ~53 ~5 ~223 minecraft:white_wool
+fill ~55 ~5 ~223 ~55 ~6 ~223 minecraft:red_wool
+setblock ~56 ~5 ~223 minecraft:gold_block
+fill ~57 ~5 ~223 ~58 ~12 ~223 minecraft:yellow_terracotta
+fill ~68 ~5 ~223 ~68 ~7 ~223 minecraft:red_concrete
+fill ~72 ~5 ~223 ~72 ~7 ~223 minecraft:red_concrete
+fill ~69 ~5 ~224 ~71 ~7 ~224 minecraft:red_concrete
+setblock ~86 ~6 ~167 minecraft:black_wool
+setblock ~86 ~6 ~168 minecraft:white_wool
+fill ~91 ~6 ~168 ~92 ~6 ~176 minecraft:dark_oak_slab[type=bottom]
+setblock ~86 ~6 ~169 minecraft:black_wool
+setblock ~86 ~6 ~170 minecraft:white_wool
+setblock ~86 ~6 ~171 minecraft:black_wool
+setblock ~86 ~6 ~172 minecraft:white_wool
+setblock ~86 ~6 ~173 minecraft:black_wool

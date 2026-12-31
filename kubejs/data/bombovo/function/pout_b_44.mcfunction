@@ -1,60 +1,60 @@
-fill ~67 ~5 ~176 ~83 ~6 ~176 minecraft:dark_oak_planks
-fill ~84 ~5 ~176 ~84 ~6 ~176 minecraft:mangrove_planks
-setblock ~41 ~5 ~177 minecraft:light[level=14]
-fill ~61 ~5 ~177 ~61 ~5 ~178 minecraft:tuff
-fill ~66 ~5 ~177 ~76 ~5 ~177 minecraft:tuff
-setblock ~77 ~5 ~177 minecraft:mossy_cobblestone
-fill ~80 ~5 ~177 ~82 ~5 ~177 minecraft:tuff
-fill ~14 ~5 ~178 ~14 ~5 ~182 minecraft:tuff
-setblock ~60 ~5 ~179 minecraft:moss_block
-fill ~60 ~5 ~180 ~60 ~6 ~181 minecraft:tuff
-fill ~15 ~5 ~181 ~15 ~5 ~183 minecraft:tuff
-fill ~18 ~5 ~181 ~18 ~10 ~181 minecraft:stripped_dark_oak_log[axis=y]
-fill ~19 ~5 ~181 ~20 ~5 ~181 minecraft:dark_oak_fence
-fill ~40 ~5 ~181 ~41 ~5 ~181 minecraft:dark_oak_fence
-fill ~42 ~5 ~181 ~42 ~10 ~181 minecraft:stripped_dark_oak_log[axis=y]
-setblock ~60 ~5 ~182 minecraft:stone
-fill ~14 ~5 ~183 ~14 ~7 ~183 minecraft:stone
-fill ~26 ~5 ~183 ~34 ~5 ~183 minecraft:prismarine_brick_slab[type=bottom]
-setblock ~38 ~5 ~183 minecraft:stone
-fill ~60 ~5 ~183 ~60 ~6 ~184 minecraft:tuff
-fill ~15 ~5 ~184 ~16 ~5 ~184 minecraft:stone
-setblock ~17 ~5 ~184 minecraft:tuff
-fill ~20 ~5 ~184 ~20 ~5 ~185 minecraft:tuff
-fill ~24 ~5 ~184 ~27 ~5 ~184 minecraft:stone
-fill ~28 ~5 ~184 ~33 ~5 ~185 minecraft:tuff
-fill ~37 ~5 ~184 ~39 ~5 ~185 minecraft:tuff
-setblock ~40 ~5 ~184 minecraft:stone
-fill ~59 ~5 ~184 ~59 ~5 ~185 minecraft:moss_block
-setblock ~16 ~5 ~185 minecraft:mossy_cobblestone
-setblock ~17 ~5 ~185 minecraft:stone
-setblock ~19 ~5 ~185 minecraft:tuff
-fill ~21 ~5 ~185 ~23 ~5 ~185 minecraft:tuff
-fill ~34 ~5 ~185 ~35 ~5 ~185 minecraft:tuff
-fill ~40 ~5 ~185 ~40 ~6 ~185 minecraft:tuff
-fill ~60 ~5 ~185 ~60 ~5 ~187 minecraft:moss_block
-setblock ~42 ~5 ~186 minecraft:stone
-fill ~61 ~5 ~186 ~61 ~5 ~187 minecraft:moss_block
-fill ~31 ~5 ~187 ~32 ~6 ~187 minecraft:tuff
-fill ~36 ~5 ~187 ~38 ~6 ~187 minecraft:tuff
-setblock ~42 ~5 ~187 minecraft:tuff
-fill ~62 ~5 ~187 ~65 ~5 ~187 minecraft:tuff
-fill ~69 ~5 ~187 ~70 ~5 ~187 minecraft:tuff
-setblock ~71 ~5 ~187 minecraft:stone
-fill ~30 ~5 ~188 ~30 ~5 ~189 minecraft:tuff
-setblock ~34 ~5 ~188 minecraft:mossy_cobblestone
-fill ~39 ~5 ~188 ~41 ~6 ~188 minecraft:tuff
-fill ~66 ~5 ~188 ~68 ~5 ~188 minecraft:tuff
-fill ~72 ~5 ~188 ~74 ~5 ~188 minecraft:stone
-fill ~29 ~5 ~190 ~38 ~5 ~190 minecraft:stripped_dark_oak_log[axis=x]
-setblock ~39 ~5 ~190 minecraft:gold_block
-setblock ~78 ~5 ~190 minecraft:tuff
-fill ~26 ~5 ~191 ~27 ~5 ~194 minecraft:tuff
-setblock ~39 ~5 ~191 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~78 ~5 ~191 ~78 ~6 ~194 minecraft:stone
-setblock ~39 ~5 ~192 minecraft:green_wool
-setblock ~29 ~5 ~193 minecraft:gold_block
-setblock ~39 ~5 ~193 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~29 ~5 ~194 ~29 ~6 ~200 minecraft:dark_oak_planks
-setblock ~39 ~5 ~194 minecraft:green_wool
-setblock ~25 ~5 ~195 minecraft:tuff
+setblock ~20 ~3 ~180 minecraft:dark_oak_stairs[facing=south,half=top]
+setblock ~40 ~3 ~180 minecraft:dark_oak_stairs[facing=south,half=top]
+setblock ~42 ~3 ~180 minecraft:dark_oak_stairs[facing=south,half=top]
+fill ~60 ~3 ~180 ~61 ~4 ~181 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~63 ~3 ~180 ~63 ~5 ~181 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~19 ~3 ~181 minecraft:dark_oak_stairs[facing=north,half=top]
+setblock ~41 ~3 ~181 minecraft:dark_oak_stairs[facing=north,half=top]
+fill ~62 ~3 ~181 ~62 ~5 ~182 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~35 ~3 ~182 ~38 ~3 ~182 minecraft:mossy_cobblestone
+setblock ~61 ~3 ~182 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~27 ~3 ~184 minecraft:prismarine_bricks
+setblock ~29 ~3 ~184 minecraft:prismarine_bricks
+setblock ~31 ~3 ~184 minecraft:prismarine_bricks
+setblock ~33 ~3 ~184 minecraft:prismarine_bricks
+setblock ~35 ~3 ~184 minecraft:andesite
+fill ~37 ~3 ~184 ~38 ~3 ~184 minecraft:mossy_cobblestone
+fill ~21 ~3 ~185 ~21 ~3 ~186 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~38 ~3 ~185 ~38 ~3 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~20 ~3 ~186 ~20 ~5 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~22 ~3 ~186 ~22 ~5 ~187 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~31 ~3 ~186 ~31 ~5 ~186 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~39 ~3 ~186 ~39 ~5 ~186 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~19 ~3 ~187 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~30 ~3 ~187 ~30 ~5 ~187 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~32 ~3 ~187 ~32 ~5 ~187 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~40 ~3 ~187 ~40 ~5 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~21 ~3 ~188 ~21 ~5 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~31 ~3 ~188 ~31 ~5 ~188 minecraft:oak_leaves[distance=1,persistent=true]
+fill ~39 ~3 ~188 ~39 ~5 ~188 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~77 ~3 ~189 ~77 ~5 ~189 minecraft:waxed_cut_copper
+fill ~77 ~3 ~190 ~77 ~5 ~194 minecraft:black_concrete
+fill ~27 ~3 ~192 ~27 ~5 ~192 minecraft:white_wool
+setblock ~27 ~3 ~193 minecraft:ochre_froglight
+fill ~77 ~3 ~195 ~77 ~5 ~195 minecraft:waxed_cut_copper
+fill ~27 ~3 ~200 ~27 ~5 ~200 minecraft:white_wool
+setblock ~27 ~3 ~201 minecraft:ochre_froglight
+fill ~74 ~3 ~202 ~74 ~3 ~203 minecraft:waxed_cut_copper_slab[type=top]
+fill ~75 ~3 ~202 ~76 ~3 ~203 minecraft:waxed_copper_grate
+fill ~17 ~3 ~205 ~18 ~5 ~205 minecraft:yellow_stained_glass_pane
+fill ~21 ~3 ~205 ~22 ~5 ~205 minecraft:yellow_stained_glass_pane
+fill ~60 ~3 ~205 ~62 ~4 ~207 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~77 ~3 ~205 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~78 ~3 ~205 ~78 ~15 ~205 minecraft:waxed_cut_copper
+fill ~16 ~3 ~206 ~16 ~6 ~206 minecraft:calcite
+fill ~17 ~3 ~206 ~18 ~5 ~206 minecraft:shroomlight
+fill ~20 ~3 ~206 ~20 ~6 ~206 minecraft:calcite
+fill ~21 ~3 ~206 ~22 ~5 ~206 minecraft:shroomlight
+fill ~24 ~3 ~206 ~26 ~6 ~206 minecraft:calcite
+fill ~28 ~3 ~206 ~30 ~6 ~206 minecraft:calcite
+fill ~32 ~3 ~206 ~34 ~6 ~206 minecraft:calcite
+fill ~36 ~3 ~206 ~38 ~6 ~206 minecraft:calcite
+fill ~15 ~3 ~207 ~15 ~6 ~207 minecraft:calcite
+fill ~17 ~3 ~207 ~19 ~5 ~207 minecraft:red_wool
+setblock ~20 ~3 ~207 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~21 ~3 ~207 ~27 ~5 ~207 minecraft:red_wool
+fill ~28 ~3 ~207 ~29 ~3 ~207 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~30 ~3 ~207 ~35 ~5 ~207 minecraft:red_wool
+setblock ~36 ~3 ~207 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~37 ~3 ~207 ~37 ~5 ~207 minecraft:red_wool
+fill ~14 ~3 ~208 ~14 ~5 ~209 minecraft:yellow_stained_glass_pane

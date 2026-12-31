@@ -1,60 +1,60 @@
-fill ~15 ~6 ~184 ~15 ~8 ~184 minecraft:stone
-setblock ~22 ~6 ~184 minecraft:light[level=14]
-setblock ~32 ~6 ~184 minecraft:light[level=14]
-fill ~36 ~6 ~184 ~36 ~6 ~185 minecraft:stone
-fill ~37 ~6 ~184 ~37 ~6 ~185 minecraft:mossy_cobblestone
-setblock ~18 ~6 ~185 minecraft:mossy_cobblestone
-fill ~19 ~6 ~185 ~20 ~6 ~185 minecraft:moss_block
-fill ~23 ~6 ~185 ~24 ~6 ~185 minecraft:andesite
-setblock ~31 ~6 ~185 minecraft:tuff
-fill ~33 ~6 ~185 ~34 ~6 ~185 minecraft:moss_block
-fill ~38 ~6 ~185 ~39 ~6 ~185 minecraft:tuff
-fill ~41 ~6 ~185 ~41 ~6 ~187 minecraft:tuff
-setblock ~59 ~6 ~185 minecraft:fern
-setblock ~61 ~6 ~185 minecraft:tuff
-setblock ~61 ~6 ~186 minecraft:oxeye_daisy
-fill ~62 ~6 ~186 ~62 ~6 ~187 minecraft:stone
-setblock ~60 ~6 ~187 minecraft:oxeye_daisy
-setblock ~61 ~6 ~187 minecraft:fern
-setblock ~63 ~6 ~187 minecraft:stone
-fill ~64 ~6 ~187 ~65 ~6 ~187 minecraft:tuff
-fill ~69 ~6 ~187 ~70 ~6 ~187 minecraft:stone
-setblock ~71 ~6 ~187 minecraft:andesite
-fill ~33 ~6 ~188 ~35 ~6 ~188 minecraft:tuff
-setblock ~66 ~6 ~188 minecraft:tuff
-fill ~67 ~6 ~188 ~67 ~7 ~188 minecraft:stone
-setblock ~68 ~6 ~188 minecraft:andesite
-fill ~72 ~6 ~188 ~73 ~6 ~188 minecraft:stone
-fill ~28 ~6 ~189 ~28 ~7 ~189 minecraft:green_wool
-setblock ~29 ~6 ~189 minecraft:white_wool
-setblock ~30 ~6 ~189 minecraft:green_wool
-setblock ~31 ~6 ~189 minecraft:white_wool
-setblock ~32 ~6 ~189 minecraft:green_wool
-setblock ~33 ~6 ~189 minecraft:white_wool
-setblock ~34 ~6 ~189 minecraft:green_wool
-setblock ~35 ~6 ~189 minecraft:white_wool
-setblock ~36 ~6 ~189 minecraft:green_wool
-setblock ~37 ~6 ~189 minecraft:white_wool
-fill ~38 ~6 ~189 ~38 ~7 ~189 minecraft:green_wool
-setblock ~77 ~6 ~189 minecraft:waxed_copper_block
-fill ~28 ~6 ~190 ~38 ~6 ~190 minecraft:dark_oak_planks
-fill ~39 ~6 ~190 ~39 ~7 ~190 minecraft:green_wool
-fill ~77 ~6 ~190 ~77 ~6 ~194 minecraft:waxed_cut_copper
-fill ~78 ~6 ~190 ~78 ~8 ~190 minecraft:stone
-setblock ~27 ~6 ~191 minecraft:stone
-fill ~28 ~6 ~191 ~29 ~6 ~193 minecraft:dark_oak_planks
-fill ~39 ~6 ~191 ~39 ~7 ~203 minecraft:dark_oak_planks
-fill ~26 ~6 ~192 ~27 ~6 ~193 minecraft:tuff
-fill ~27 ~6 ~194 ~27 ~7 ~194 minecraft:tuff
-fill ~28 ~6 ~194 ~28 ~6 ~204 minecraft:dark_oak_planks
-setblock ~27 ~6 ~195 minecraft:mossy_cobblestone
-setblock ~77 ~6 ~195 minecraft:waxed_copper_block
-fill ~78 ~6 ~195 ~78 ~7 ~195 minecraft:stone
-fill ~27 ~6 ~196 ~27 ~7 ~200 minecraft:stone
-setblock ~77 ~6 ~196 minecraft:blue_concrete
-setblock ~26 ~6 ~197 minecraft:moss_block
-fill ~26 ~6 ~198 ~26 ~6 ~199 minecraft:stone
-fill ~78 ~6 ~198 ~78 ~9 ~198 minecraft:stone
-fill ~78 ~6 ~199 ~78 ~6 ~200 minecraft:andesite
-fill ~79 ~6 ~199 ~79 ~8 ~199 minecraft:stone
-setblock ~26 ~6 ~200 minecraft:andesite
+setblock ~70 ~4 ~176 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~71 ~4 ~176 ~72 ~4 ~176 minecraft:mangrove_planks
+setblock ~73 ~4 ~176 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~74 ~4 ~176 ~75 ~4 ~176 minecraft:mangrove_planks
+setblock ~76 ~4 ~176 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~77 ~4 ~176 ~78 ~4 ~176 minecraft:mangrove_planks
+setblock ~79 ~4 ~176 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~80 ~4 ~176 ~81 ~4 ~176 minecraft:mangrove_planks
+setblock ~82 ~4 ~176 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~83 ~4 ~176 minecraft:mangrove_planks
+setblock ~84 ~4 ~176 minecraft:stripped_mangrove_log
+setblock ~18 ~4 ~177 minecraft:dark_oak_planks
+setblock ~19 ~4 ~177 minecraft:spruce_planks
+setblock ~20 ~4 ~177 minecraft:dark_oak_planks
+fill ~22 ~4 ~177 ~23 ~4 ~178 minecraft:barrier
+fill ~25 ~4 ~177 ~26 ~4 ~178 minecraft:barrier
+fill ~28 ~4 ~177 ~29 ~4 ~178 minecraft:barrier
+fill ~31 ~4 ~177 ~32 ~4 ~178 minecraft:barrier
+fill ~34 ~4 ~177 ~35 ~4 ~178 minecraft:barrier
+fill ~37 ~4 ~177 ~38 ~4 ~178 minecraft:barrier
+setblock ~40 ~4 ~177 minecraft:gold_block
+setblock ~41 ~4 ~177 minecraft:smooth_quartz
+setblock ~42 ~4 ~177 minecraft:gold_block
+fill ~67 ~4 ~177 ~71 ~4 ~177 minecraft:stripped_dark_oak_log[axis=x]
+fill ~73 ~4 ~177 ~77 ~4 ~177 minecraft:stripped_dark_oak_log[axis=x]
+fill ~79 ~4 ~177 ~83 ~4 ~177 minecraft:stripped_dark_oak_log[axis=x]
+setblock ~18 ~4 ~178 minecraft:spruce_planks
+setblock ~19 ~4 ~178 minecraft:dark_oak_planks
+setblock ~20 ~4 ~178 minecraft:spruce_planks
+setblock ~40 ~4 ~178 minecraft:smooth_quartz
+setblock ~41 ~4 ~178 minecraft:gold_block
+setblock ~42 ~4 ~178 minecraft:smooth_quartz
+fill ~62 ~4 ~178 ~63 ~4 ~178 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~18 ~4 ~179 minecraft:dark_oak_planks
+setblock ~19 ~4 ~179 minecraft:spruce_planks
+setblock ~20 ~4 ~179 minecraft:dark_oak_planks
+setblock ~40 ~4 ~179 minecraft:gold_block
+setblock ~41 ~4 ~179 minecraft:smooth_quartz
+setblock ~42 ~4 ~179 minecraft:gold_block
+setblock ~60 ~4 ~179 minecraft:cherry_leaves[distance=1,persistent=true]
+fill ~64 ~4 ~179 ~64 ~4 ~181 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~18 ~4 ~180 minecraft:spruce_planks
+setblock ~19 ~4 ~180 minecraft:dark_oak_planks
+setblock ~20 ~4 ~180 minecraft:spruce_planks
+fill ~22 ~4 ~180 ~23 ~4 ~181 minecraft:barrier
+fill ~25 ~4 ~180 ~26 ~4 ~181 minecraft:barrier
+fill ~28 ~4 ~180 ~29 ~4 ~181 minecraft:barrier
+fill ~31 ~4 ~180 ~32 ~4 ~181 minecraft:barrier
+fill ~34 ~4 ~180 ~35 ~4 ~181 minecraft:barrier
+fill ~37 ~4 ~180 ~38 ~4 ~181 minecraft:barrier
+setblock ~40 ~4 ~180 minecraft:smooth_quartz
+setblock ~41 ~4 ~180 minecraft:gold_block
+setblock ~42 ~4 ~180 minecraft:smooth_quartz
+fill ~62 ~4 ~180 ~62 ~5 ~180 minecraft:cherry_leaves[distance=1,persistent=true]
+setblock ~18 ~4 ~181 minecraft:dark_oak_planks
+setblock ~19 ~4 ~181 minecraft:spruce_planks
+setblock ~20 ~4 ~181 minecraft:dark_oak_planks
+setblock ~40 ~4 ~181 minecraft:gold_block
+setblock ~41 ~4 ~181 minecraft:smooth_quartz
+setblock ~42 ~4 ~181 minecraft:gold_block

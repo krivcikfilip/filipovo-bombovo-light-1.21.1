@@ -1,60 +1,60 @@
-fill ~50 ~-1 ~212 ~51 ~-1 ~212 minecraft:stone_bricks
-setblock ~52 ~-1 ~212 minecraft:cracked_stone_bricks
-fill ~53 ~-1 ~212 ~53 ~-1 ~214 minecraft:stone_bricks
-fill ~55 ~-1 ~212 ~56 ~-1 ~214 minecraft:grass_block
-setblock ~59 ~-1 ~212 minecraft:grass_block
-fill ~60 ~-1 ~212 ~61 ~-1 ~212 minecraft:moss_block
-setblock ~62 ~-1 ~212 minecraft:grass_block
-fill ~17 ~-1 ~213 ~19 ~-1 ~215 minecraft:red_wool
-fill ~20 ~-1 ~213 ~20 ~-1 ~216 minecraft:yellow_wool
-fill ~21 ~-1 ~213 ~40 ~-1 ~213 minecraft:red_wool
-fill ~42 ~-1 ~213 ~44 ~-1 ~213 minecraft:smooth_stone
-fill ~45 ~-1 ~213 ~45 ~-1 ~214 minecraft:stone_bricks
-setblock ~46 ~-1 ~213 minecraft:cracked_stone_bricks
-fill ~48 ~-1 ~213 ~48 ~-1 ~214 minecraft:stone_bricks
-setblock ~49 ~-1 ~213 minecraft:smooth_stone
-setblock ~50 ~-1 ~213 minecraft:waxed_cut_copper
-setblock ~51 ~-1 ~213 minecraft:waxed_chiseled_copper
-setblock ~52 ~-1 ~213 minecraft:waxed_cut_copper
-fill ~59 ~-1 ~213 ~60 ~-1 ~215 minecraft:moss_block
-fill ~61 ~-1 ~213 ~61 ~-1 ~223 minecraft:grass_block
-fill ~62 ~-1 ~213 ~63 ~-1 ~213 minecraft:moss_block
-fill ~21 ~-1 ~214 ~21 ~-1 ~215 minecraft:red_wool
-setblock ~22 ~-1 ~214 minecraft:yellow_wool
-fill ~23 ~-1 ~214 ~24 ~-1 ~215 minecraft:red_wool
-setblock ~25 ~-1 ~214 minecraft:yellow_wool
-fill ~26 ~-1 ~214 ~27 ~-1 ~215 minecraft:red_wool
-setblock ~28 ~-1 ~214 minecraft:yellow_wool
-fill ~29 ~-1 ~214 ~30 ~-1 ~215 minecraft:red_wool
-setblock ~31 ~-1 ~214 minecraft:yellow_wool
-fill ~32 ~-1 ~214 ~33 ~-1 ~215 minecraft:red_wool
-setblock ~34 ~-1 ~214 minecraft:yellow_wool
-fill ~35 ~-1 ~214 ~36 ~-1 ~215 minecraft:red_wool
-setblock ~37 ~-1 ~214 minecraft:yellow_wool
-fill ~38 ~-1 ~214 ~40 ~-1 ~215 minecraft:red_wool
-setblock ~41 ~-1 ~214 minecraft:andesite
-setblock ~42 ~-1 ~214 minecraft:polished_andesite
-setblock ~43 ~-1 ~214 minecraft:andesite
-setblock ~44 ~-1 ~214 minecraft:stone_bricks
-setblock ~46 ~-1 ~214 minecraft:andesite
-setblock ~47 ~-1 ~214 minecraft:smooth_stone
-setblock ~49 ~-1 ~214 minecraft:stone_bricks
-fill ~50 ~-1 ~214 ~51 ~-1 ~214 minecraft:andesite
-setblock ~52 ~-1 ~214 minecraft:stone_bricks
-fill ~62 ~-1 ~214 ~63 ~-1 ~219 minecraft:grass_block
-setblock ~22 ~-1 ~215 minecraft:red_wool
-setblock ~25 ~-1 ~215 minecraft:red_wool
-setblock ~28 ~-1 ~215 minecraft:red_wool
-setblock ~31 ~-1 ~215 minecraft:red_wool
-setblock ~34 ~-1 ~215 minecraft:red_wool
-setblock ~37 ~-1 ~215 minecraft:red_wool
-fill ~41 ~-1 ~215 ~42 ~-1 ~215 minecraft:stone_bricks
-setblock ~43 ~-1 ~215 minecraft:cracked_stone_bricks
-fill ~44 ~-1 ~215 ~44 ~-1 ~216 minecraft:smooth_stone
-fill ~45 ~-1 ~215 ~45 ~-1 ~216 minecraft:polished_andesite
-setblock ~46 ~-1 ~215 minecraft:cracked_stone_bricks
-setblock ~47 ~-1 ~215 minecraft:stone_bricks
-setblock ~48 ~-1 ~215 minecraft:polished_andesite
-fill ~49 ~-1 ~215 ~52 ~-1 ~215 minecraft:moss_block
-fill ~53 ~-1 ~215 ~54 ~-1 ~215 minecraft:grass_block
-fill ~55 ~-1 ~215 ~58 ~-1 ~215 minecraft:moss_block
+setblock ~66 ~-1 ~191 minecraft:stone
+setblock ~67 ~-1 ~191 minecraft:smooth_stone
+fill ~68 ~-1 ~191 ~69 ~-1 ~191 minecraft:stone
+setblock ~70 ~-1 ~191 minecraft:smooth_stone
+fill ~71 ~-1 ~191 ~72 ~-1 ~191 minecraft:andesite
+fill ~73 ~-1 ~191 ~73 ~-1 ~192 minecraft:smooth_stone
+fill ~74 ~-1 ~191 ~75 ~-1 ~192 minecraft:stone
+fill ~77 ~-1 ~191 ~82 ~-1 ~194 minecraft:spruce_planks
+fill ~29 ~-1 ~192 ~30 ~-1 ~203 minecraft:spruce_planks
+setblock ~31 ~-1 ~192 minecraft:gold_block
+fill ~32 ~-1 ~192 ~37 ~-1 ~192 minecraft:stripped_mangrove_log[axis=x]
+setblock ~38 ~-1 ~192 minecraft:gold_block
+setblock ~41 ~-1 ~192 minecraft:moss_block
+fill ~42 ~-1 ~192 ~43 ~-1 ~192 minecraft:grass_block
+setblock ~44 ~-1 ~192 minecraft:moss_block
+setblock ~45 ~-1 ~192 minecraft:grass_block
+setblock ~46 ~-1 ~192 minecraft:polished_andesite
+setblock ~47 ~-1 ~192 minecraft:waxed_cut_copper
+fill ~48 ~-1 ~192 ~48 ~-1 ~193 minecraft:stone_bricks
+setblock ~49 ~-1 ~192 minecraft:smooth_stone
+setblock ~50 ~-1 ~192 minecraft:stone_bricks
+fill ~51 ~-1 ~192 ~51 ~-1 ~193 minecraft:polished_diorite
+fill ~52 ~-1 ~192 ~52 ~-1 ~193 minecraft:polished_andesite
+fill ~53 ~-1 ~192 ~54 ~-1 ~192 minecraft:stone_bricks
+setblock ~55 ~-1 ~192 minecraft:waxed_cut_copper
+setblock ~56 ~-1 ~192 minecraft:polished_andesite
+setblock ~57 ~-1 ~192 minecraft:grass_block
+setblock ~60 ~-1 ~192 minecraft:grass_block
+fill ~64 ~-1 ~192 ~65 ~-1 ~192 minecraft:andesite
+setblock ~66 ~-1 ~192 minecraft:smooth_stone
+setblock ~67 ~-1 ~192 minecraft:andesite
+fill ~68 ~-1 ~192 ~72 ~-1 ~192 minecraft:polished_deepslate
+fill ~31 ~-1 ~193 ~31 ~-1 ~201 minecraft:stripped_mangrove_log[axis=z]
+fill ~32 ~-1 ~193 ~37 ~-1 ~201 minecraft:barrier
+fill ~38 ~-1 ~193 ~38 ~-1 ~201 minecraft:stripped_mangrove_log[axis=z]
+setblock ~39 ~-1 ~193 minecraft:polished_andesite
+setblock ~40 ~-1 ~193 minecraft:smooth_stone
+setblock ~41 ~-1 ~193 minecraft:polished_andesite
+setblock ~42 ~-1 ~193 minecraft:smooth_stone
+setblock ~43 ~-1 ~193 minecraft:polished_andesite
+fill ~44 ~-1 ~193 ~44 ~-1 ~194 minecraft:grass_block
+fill ~45 ~-1 ~193 ~45 ~-1 ~194 minecraft:polished_andesite
+setblock ~46 ~-1 ~193 minecraft:waxed_cut_copper
+setblock ~47 ~-1 ~193 minecraft:polished_diorite
+setblock ~49 ~-1 ~193 minecraft:polished_andesite
+setblock ~50 ~-1 ~193 minecraft:smooth_stone
+setblock ~53 ~-1 ~193 minecraft:smooth_stone
+setblock ~54 ~-1 ~193 minecraft:cracked_stone_bricks
+setblock ~55 ~-1 ~193 minecraft:polished_diorite
+setblock ~56 ~-1 ~193 minecraft:waxed_cut_copper
+fill ~57 ~-1 ~193 ~57 ~-1 ~194 minecraft:polished_andesite
+setblock ~59 ~-1 ~193 minecraft:polished_andesite
+setblock ~60 ~-1 ~193 minecraft:smooth_stone
+setblock ~61 ~-1 ~193 minecraft:polished_andesite
+setblock ~62 ~-1 ~193 minecraft:smooth_stone
+setblock ~63 ~-1 ~193 minecraft:polished_andesite
+setblock ~64 ~-1 ~193 minecraft:stone
+fill ~65 ~-1 ~193 ~66 ~-1 ~193 minecraft:andesite
+setblock ~67 ~-1 ~193 minecraft:polished_deepslate
+fill ~68 ~-1 ~193 ~68 ~-1 ~194 minecraft:black_concrete

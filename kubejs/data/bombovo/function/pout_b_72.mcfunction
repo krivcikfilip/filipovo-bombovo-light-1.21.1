@@ -1,60 +1,60 @@
-fill ~58 ~15 ~225 ~59 ~15 ~225 minecraft:stone
-setblock ~62 ~15 ~225 minecraft:stone
-setblock ~63 ~15 ~225 minecraft:tuff
-fill ~41 ~15 ~226 ~41 ~17 ~226 minecraft:tuff
-fill ~55 ~15 ~226 ~55 ~15 ~227 minecraft:andesite
-fill ~56 ~15 ~226 ~57 ~15 ~226 minecraft:stone
-setblock ~59 ~15 ~226 minecraft:stone
-fill ~60 ~15 ~226 ~60 ~17 ~227 minecraft:tuff
-fill ~91 ~16 ~175 ~91 ~16 ~176 minecraft:tuff
-fill ~92 ~16 ~175 ~92 ~16 ~176 minecraft:stone
-setblock ~63 ~16 ~176 minecraft:oxeye_daisy
-setblock ~64 ~16 ~176 minecraft:fern
-fill ~69 ~16 ~176 ~70 ~17 ~177 minecraft:tuff
-setblock ~71 ~16 ~176 minecraft:moss_block
-fill ~86 ~16 ~176 ~90 ~16 ~176 minecraft:tuff
-fill ~61 ~16 ~177 ~61 ~17 ~177 minecraft:tuff
-setblock ~63 ~16 ~177 minecraft:tuff
-fill ~65 ~16 ~177 ~68 ~16 ~177 minecraft:tuff
-fill ~71 ~16 ~177 ~75 ~17 ~177 minecraft:tuff
-fill ~81 ~16 ~177 ~83 ~16 ~177 minecraft:tuff
-fill ~62 ~16 ~178 ~62 ~16 ~179 minecraft:tuff
-fill ~63 ~16 ~180 ~63 ~17 ~180 minecraft:tuff
-setblock ~62 ~16 ~182 minecraft:oxeye_daisy
-setblock ~62 ~16 ~183 minecraft:andesite
-setblock ~41 ~16 ~185 minecraft:oak_leaves[distance=1,persistent=true]
-fill ~62 ~16 ~185 ~62 ~17 ~187 minecraft:tuff
-setblock ~23 ~16 ~186 minecraft:tuff
-setblock ~28 ~16 ~186 minecraft:cherry_leaves[distance=1,persistent=true]
-fill ~35 ~16 ~186 ~36 ~16 ~186 minecraft:cherry_leaves[distance=1,persistent=true]
-fill ~39 ~16 ~186 ~39 ~16 ~187 minecraft:oak_leaves[distance=1,persistent=true]
-setblock ~41 ~16 ~187 minecraft:oak_leaves[distance=1,persistent=true]
-fill ~66 ~16 ~187 ~71 ~16 ~187 minecraft:tuff
-fill ~63 ~16 ~188 ~64 ~16 ~188 minecraft:tuff
-setblock ~65 ~16 ~188 minecraft:moss_block
-setblock ~76 ~16 ~188 minecraft:tuff
-fill ~77 ~16 ~189 ~77 ~16 ~205 minecraft:waxed_cut_copper_slab[type=bottom]
-fill ~24 ~16 ~191 ~25 ~16 ~191 minecraft:tuff
-fill ~25 ~16 ~192 ~25 ~16 ~200 minecraft:tuff
-fill ~78 ~16 ~192 ~78 ~17 ~193 minecraft:stone
-fill ~79 ~16 ~194 ~79 ~17 ~194 minecraft:stone
-fill ~26 ~16 ~195 ~26 ~16 ~196 minecraft:moss_block
-fill ~79 ~16 ~195 ~79 ~16 ~196 minecraft:andesite
-setblock ~26 ~16 ~197 minecraft:tuff
-setblock ~27 ~16 ~197 minecraft:short_grass
-fill ~80 ~16 ~197 ~80 ~16 ~200 minecraft:tuff
-setblock ~26 ~16 ~201 minecraft:moss_block
-fill ~78 ~16 ~201 ~79 ~16 ~201 minecraft:tuff
-fill ~79 ~16 ~202 ~79 ~17 ~202 minecraft:tuff
-setblock ~79 ~16 ~203 minecraft:andesite
-setblock ~67 ~16 ~206 minecraft:moss_block
-setblock ~68 ~16 ~206 minecraft:tuff
-fill ~73 ~16 ~206 ~73 ~16 ~207 minecraft:azure_bluet
-setblock ~75 ~16 ~206 minecraft:moss_block
-fill ~66 ~16 ~207 ~66 ~17 ~207 minecraft:stone
-setblock ~67 ~16 ~207 minecraft:tuff
-fill ~68 ~16 ~207 ~70 ~16 ~207 minecraft:moss_block
-setblock ~71 ~16 ~207 minecraft:short_grass
-setblock ~74 ~16 ~207 minecraft:moss_block
-fill ~76 ~16 ~207 ~76 ~17 ~207 minecraft:tuff
-fill ~33 ~16 ~208 ~34 ~16 ~208 minecraft:tuff
+setblock ~28 ~22 ~214 minecraft:waxed_copper_block
+fill ~30 ~-5 ~228 ~30 ~-1 ~228 minecraft:ladder[facing=south,waterlogged=false]
+fill ~41 ~-5 ~229 ~41 ~-1 ~229 minecraft:ladder[facing=south,waterlogged=false]
+fill ~53 ~-5 ~229 ~53 ~-1 ~229 minecraft:ladder[facing=south,waterlogged=false]
+fill ~61 ~-5 ~229 ~61 ~-1 ~229 minecraft:ladder[facing=south,waterlogged=false]
+setblock ~21 ~-4 ~174 minecraft:sea_lantern
+setblock ~25 ~-4 ~174 minecraft:sea_lantern
+setblock ~29 ~-4 ~174 minecraft:sea_lantern
+setblock ~33 ~-4 ~174 minecraft:sea_lantern
+setblock ~37 ~-4 ~174 minecraft:sea_lantern
+setblock ~21 ~-4 ~177 minecraft:sea_lantern
+setblock ~25 ~-4 ~177 minecraft:sea_lantern
+setblock ~29 ~-4 ~177 minecraft:sea_lantern
+setblock ~33 ~-4 ~177 minecraft:sea_lantern
+setblock ~37 ~-4 ~177 minecraft:sea_lantern
+setblock ~21 ~-4 ~180 minecraft:sea_lantern
+setblock ~25 ~-4 ~180 minecraft:sea_lantern
+setblock ~29 ~-4 ~180 minecraft:sea_lantern
+setblock ~33 ~-4 ~180 minecraft:sea_lantern
+setblock ~37 ~-4 ~180 minecraft:sea_lantern
+fill ~83 ~-4 ~197 ~83 ~-1 ~197 minecraft:ladder[facing=east,waterlogged=false]
+setblock ~69 ~-4 ~206 minecraft:lantern[hanging=false]
+setblock ~75 ~-4 ~206 minecraft:lantern[hanging=false]
+setblock ~80 ~-4 ~208 minecraft:lantern[hanging=false]
+setblock ~75 ~-4 ~212 minecraft:lantern[hanging=false]
+setblock ~75 ~-4 ~214 minecraft:lantern[hanging=false]
+setblock ~82 ~-3 ~200 minecraft:lantern[hanging=true]
+setblock ~68 ~-3 ~206 minecraft:lantern[hanging=true]
+setblock ~76 ~-3 ~206 minecraft:lantern[hanging=true]
+setblock ~64 ~-3 ~218 minecraft:lantern[hanging=true]
+setblock ~76 ~-3 ~222 minecraft:lantern[hanging=true]
+setblock ~23 ~-3 ~227 minecraft:lantern[hanging=true]
+setblock ~31 ~-3 ~227 minecraft:lantern[hanging=true]
+setblock ~39 ~-3 ~227 minecraft:lantern[hanging=true]
+setblock ~63 ~-3 ~227 minecraft:lantern[hanging=true]
+setblock ~71 ~-3 ~227 minecraft:lantern[hanging=true]
+setblock ~46 ~-3 ~228 minecraft:lantern[hanging=true]
+setblock ~54 ~-3 ~228 minecraft:lantern[hanging=true]
+setblock ~62 ~-3 ~228 minecraft:lantern[hanging=true]
+setblock ~50 ~-2 ~196 minecraft:sea_lantern
+setblock ~52 ~-2 ~196 minecraft:sea_lantern
+setblock ~51 ~-2 ~197 minecraft:sea_lantern
+setblock ~50 ~-2 ~198 minecraft:sea_lantern
+setblock ~52 ~-2 ~198 minecraft:sea_lantern
+setblock ~39 ~-1 ~219 minecraft:moss_carpet
+setblock ~82 ~ ~163 minecraft:dark_oak_trapdoor[facing=west,half=bottom,open=true]
+setblock ~86 ~ ~163 minecraft:dark_oak_trapdoor[facing=west,half=bottom,open=true]
+setblock ~89 ~ ~163 minecraft:dark_oak_trapdoor[facing=east,half=bottom,open=true]
+setblock ~57 ~ ~168 minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true]
+setblock ~90 ~ ~169 minecraft:lantern[hanging=false]
+setblock ~57 ~ ~172 minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true]
+setblock ~25 ~ ~173 minecraft:lantern[hanging=false]
+setblock ~30 ~ ~173 minecraft:lantern[hanging=false]
+setblock ~35 ~ ~173 minecraft:lantern[hanging=false]
+setblock ~90 ~ ~175 minecraft:lantern[hanging=false]
+setblock ~56 ~ ~178 minecraft:flowering_azalea
+setblock ~47 ~ ~179 minecraft:flowering_azalea
+setblock ~59 ~ ~179 minecraft:moss_carpet
+setblock ~46 ~ ~180 minecraft:flowering_azalea
+setblock ~15 ~ ~181 minecraft:moss_carpet

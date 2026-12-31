@@ -1,60 +1,60 @@
-fill ~-73 ~3 ~165 ~-72 ~3 ~165 minecraft:stone_brick_stairs[facing=south]
-setblock ~-71 ~3 ~165 minecraft:waxed_copper_block
-setblock ~-61 ~3 ~165 minecraft:waxed_copper_block
-fill ~-90 ~3 ~166 ~-88 ~3 ~168 minecraft:yellow_concrete
-fill ~-87 ~3 ~166 ~-85 ~3 ~168 minecraft:white_concrete
-fill ~-84 ~3 ~166 ~-82 ~3 ~168 minecraft:blue_concrete
-fill ~-81 ~3 ~166 ~-79 ~3 ~168 minecraft:lime_concrete
-fill ~-78 ~3 ~166 ~-76 ~3 ~168 minecraft:red_concrete
-fill ~-74 ~3 ~166 ~-74 ~3 ~175 minecraft:spruce_planks
-setblock ~-73 ~3 ~166 minecraft:ochre_froglight
-fill ~-72 ~3 ~166 ~-72 ~3 ~175 minecraft:spruce_planks
-fill ~-71 ~3 ~166 ~-71 ~3 ~169 minecraft:waxed_cut_copper
-fill ~-61 ~3 ~166 ~-61 ~3 ~169 minecraft:waxed_cut_copper
-setblock ~-91 ~3 ~167 minecraft:waxed_copper_block
-setblock ~-75 ~3 ~167 minecraft:waxed_copper_block
-fill ~-73 ~3 ~167 ~-73 ~3 ~168 minecraft:spruce_planks
-setblock ~-69 ~3 ~167 minecraft:black_concrete
-setblock ~-68 ~3 ~167 minecraft:yellow_concrete
-setblock ~-67 ~3 ~167 minecraft:black_concrete
-setblock ~-66 ~3 ~167 minecraft:yellow_concrete
-setblock ~-65 ~3 ~167 minecraft:black_concrete
-setblock ~-64 ~3 ~167 minecraft:yellow_concrete
-setblock ~-63 ~3 ~167 minecraft:black_concrete
-setblock ~-53 ~3 ~167 minecraft:stone_bricks
-fill ~-51 ~3 ~167 ~-51 ~6 ~167 minecraft:air
-setblock ~-49 ~3 ~167 minecraft:stone_bricks
-fill ~-91 ~3 ~168 ~-91 ~3 ~170 minecraft:waxed_cut_copper
-fill ~-75 ~3 ~168 ~-75 ~3 ~170 minecraft:waxed_cut_copper
-setblock ~-69 ~3 ~168 minecraft:yellow_concrete
-setblock ~-68 ~3 ~168 minecraft:light_gray_concrete
-setblock ~-67 ~3 ~168 minecraft:white_concrete
-setblock ~-66 ~3 ~168 minecraft:light_gray_concrete
-setblock ~-65 ~3 ~168 minecraft:white_concrete
-setblock ~-64 ~3 ~168 minecraft:light_gray_concrete
-setblock ~-63 ~3 ~168 minecraft:yellow_concrete
-fill ~-90 ~3 ~169 ~-88 ~3 ~171 minecraft:lime_concrete
-fill ~-87 ~3 ~169 ~-85 ~3 ~171 minecraft:red_concrete
-fill ~-84 ~3 ~169 ~-82 ~3 ~171 minecraft:yellow_concrete
-fill ~-81 ~3 ~169 ~-79 ~3 ~171 minecraft:white_concrete
-fill ~-78 ~3 ~169 ~-76 ~3 ~171 minecraft:blue_concrete
-setblock ~-73 ~3 ~169 minecraft:ochre_froglight
-setblock ~-69 ~3 ~169 minecraft:black_concrete
-setblock ~-68 ~3 ~169 minecraft:white_concrete
-setblock ~-67 ~3 ~169 minecraft:light_gray_concrete
-setblock ~-66 ~3 ~169 minecraft:white_concrete
-setblock ~-65 ~3 ~169 minecraft:light_gray_concrete
-setblock ~-64 ~3 ~169 minecraft:white_concrete
-setblock ~-63 ~3 ~169 minecraft:black_concrete
-setblock ~-52 ~3 ~169 minecraft:stone_bricks
-setblock ~-51 ~3 ~169 minecraft:andesite
-setblock ~-50 ~3 ~169 minecraft:mossy_stone_bricks
-fill ~-73 ~3 ~170 ~-73 ~3 ~171 minecraft:spruce_planks
-setblock ~-71 ~3 ~170 minecraft:waxed_copper_block
-setblock ~-69 ~3 ~170 minecraft:yellow_concrete
-setblock ~-68 ~3 ~170 minecraft:light_gray_concrete
-setblock ~-67 ~3 ~170 minecraft:white_concrete
-setblock ~-66 ~3 ~170 minecraft:ochre_froglight
-setblock ~-65 ~3 ~170 minecraft:white_concrete
-setblock ~-64 ~3 ~170 minecraft:light_gray_concrete
-setblock ~-63 ~3 ~170 minecraft:yellow_concrete
+setblock ~-57 ~ ~-82 minecraft:polished_andesite
+setblock ~-28 ~ ~-82 minecraft:cornflower
+fill ~-27 ~ ~-82 ~-26 ~ ~-82 minecraft:allium
+setblock ~-22 ~ ~-82 minecraft:water_cauldron[level=3]
+fill ~-28 ~ ~-81 ~-28 ~ ~-80 minecraft:allium
+setblock ~-27 ~ ~-81 minecraft:cornflower
+setblock ~-26 ~ ~-81 minecraft:allium
+fill ~-69 ~ ~-80 ~-57 ~ ~-79 minecraft:air
+setblock ~-27 ~ ~-80 minecraft:allium
+setblock ~-26 ~ ~-80 minecraft:cornflower
+setblock ~-25 ~ ~-79 minecraft:polished_andesite
+setblock ~-22 ~ ~-79 minecraft:chiseled_stone_bricks
+fill ~-28 ~ ~-78 ~-25 ~ ~-77 minecraft:air
+fill ~-22 ~ ~-78 ~-19 ~ ~-77 minecraft:air
+setblock ~-68 ~ ~-77 minecraft:pink_tulip
+setblock ~-67 ~ ~-77 minecraft:white_tulip
+setblock ~-66 ~ ~-77 minecraft:pink_tulip
+setblock ~-65 ~ ~-77 minecraft:white_tulip
+fill ~-64 ~ ~-77 ~-62 ~ ~-77 minecraft:spruce_stairs[facing=south,half=bottom,shape=straight]
+setblock ~-61 ~ ~-77 minecraft:polished_andesite
+setblock ~-25 ~ ~-76 minecraft:chiseled_stone_bricks
+setblock ~-22 ~ ~-76 minecraft:polished_andesite
+fill ~-28 ~ ~-75 ~-28 ~ ~-72 minecraft:white_tulip
+fill ~-27 ~ ~-75 ~-27 ~ ~-72 minecraft:pink_tulip
+fill ~-26 ~ ~-75 ~-26 ~ ~-73 minecraft:white_tulip
+setblock ~-21 ~ ~-75 minecraft:lily_of_the_valley
+setblock ~-20 ~ ~-75 minecraft:fern
+setblock ~-19 ~ ~-75 minecraft:allium
+setblock ~-21 ~ ~-74 minecraft:allium
+setblock ~-20 ~ ~-74 minecraft:lily_of_the_valley
+setblock ~-19 ~ ~-74 minecraft:fern
+setblock ~-21 ~ ~-73 minecraft:fern
+setblock ~-20 ~ ~-73 minecraft:allium
+setblock ~-19 ~ ~-73 minecraft:lily_of_the_valley
+setblock ~-21 ~ ~-72 minecraft:lily_of_the_valley
+setblock ~-20 ~ ~-72 minecraft:fern
+setblock ~-19 ~ ~-72 minecraft:allium
+setblock ~-27 ~ ~-71 minecraft:air
+setblock ~-23 ~ ~-71 minecraft:air
+setblock ~-26 ~ ~-70 minecraft:air
+setblock ~-27 ~ ~-69 minecraft:air
+setblock ~-26 ~ ~-68 minecraft:air
+setblock ~-27 ~ ~-67 minecraft:air
+setblock ~-26 ~ ~-66 minecraft:air
+setblock ~-27 ~ ~-65 minecraft:air
+setblock ~-26 ~ ~-64 minecraft:air
+setblock ~-27 ~ ~-63 minecraft:air
+setblock ~-26 ~ ~-62 minecraft:air
+setblock ~-27 ~ ~-61 minecraft:air
+setblock ~-26 ~ ~-60 minecraft:air
+setblock ~-27 ~ ~-59 minecraft:air
+setblock ~-26 ~ ~-58 minecraft:air
+setblock ~-27 ~ ~-57 minecraft:air
+setblock ~-26 ~ ~-56 minecraft:air
+setblock ~-27 ~ ~-55 minecraft:air
+setblock ~-26 ~ ~-54 minecraft:air
+setblock ~-27 ~ ~-53 minecraft:air
+setblock ~-26 ~ ~-52 minecraft:air
+setblock ~29 ~ ~-27 minecraft:orange_tulip
+setblock ~30 ~ ~-27 minecraft:dandelion

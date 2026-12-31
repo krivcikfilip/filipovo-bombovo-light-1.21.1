@@ -1,60 +1,60 @@
-setblock ~37 ~11 ~214 minecraft:mossy_cobblestone
-fill ~37 ~11 ~217 ~37 ~11 ~218 minecraft:cobblestone
-fill ~65 ~11 ~217 ~65 ~11 ~220 minecraft:andesite
-setblock ~37 ~11 ~219 minecraft:andesite
-setblock ~46 ~11 ~221 minecraft:mangrove_planks
-setblock ~47 ~11 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~55 ~11 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~56 ~11 ~221 minecraft:mangrove_planks
-fill ~64 ~11 ~221 ~64 ~11 ~222 minecraft:andesite
-setblock ~38 ~11 ~222 minecraft:short_grass
-setblock ~45 ~11 ~222 minecraft:yellow_wool
-fill ~46 ~11 ~222 ~47 ~12 ~222 minecraft:red_wool
-fill ~55 ~11 ~222 ~56 ~12 ~222 minecraft:red_wool
-setblock ~57 ~11 ~222 minecraft:yellow_wool
-fill ~41 ~11 ~223 ~44 ~11 ~223 minecraft:andesite
-fill ~45 ~11 ~223 ~45 ~11 ~225 minecraft:cobblestone
-fill ~46 ~11 ~223 ~50 ~11 ~223 minecraft:stone
-setblock ~51 ~11 ~223 minecraft:andesite
-setblock ~52 ~11 ~223 minecraft:cobblestone
-fill ~53 ~11 ~223 ~53 ~12 ~223 minecraft:stone
-fill ~54 ~11 ~223 ~57 ~11 ~223 minecraft:cobblestone
-fill ~58 ~11 ~223 ~62 ~11 ~223 minecraft:andesite
-fill ~42 ~11 ~224 ~42 ~11 ~226 minecraft:andesite
-fill ~44 ~11 ~224 ~44 ~11 ~227 minecraft:andesite
-fill ~46 ~11 ~224 ~46 ~11 ~226 minecraft:cobblestone
-fill ~48 ~11 ~224 ~51 ~14 ~225 minecraft:stone
-fill ~52 ~11 ~224 ~54 ~11 ~225 minecraft:andesite
-fill ~55 ~11 ~224 ~58 ~11 ~224 minecraft:cobblestone
-fill ~62 ~11 ~224 ~63 ~12 ~224 minecraft:andesite
-fill ~40 ~11 ~225 ~41 ~11 ~225 minecraft:andesite
-fill ~47 ~11 ~225 ~47 ~11 ~227 minecraft:cobblestone
-fill ~55 ~11 ~225 ~55 ~11 ~227 minecraft:andesite
-fill ~56 ~11 ~225 ~58 ~11 ~225 minecraft:cobblestone
-fill ~45 ~11 ~226 ~45 ~11 ~227 minecraft:andesite
-fill ~48 ~11 ~226 ~48 ~11 ~227 minecraft:cobblestone
-fill ~49 ~11 ~226 ~50 ~14 ~226 minecraft:stone
-setblock ~52 ~11 ~226 minecraft:cobblestone
-fill ~53 ~11 ~226 ~54 ~11 ~226 minecraft:andesite
-setblock ~56 ~11 ~226 minecraft:cobblestone
-setblock ~42 ~11 ~227 minecraft:cobblestone
-setblock ~46 ~11 ~227 minecraft:andesite
-setblock ~49 ~11 ~227 minecraft:cobblestone
-setblock ~53 ~11 ~227 minecraft:cobblestone
-setblock ~54 ~11 ~227 minecraft:andesite
-setblock ~56 ~11 ~227 minecraft:andesite
-fill ~47 ~12 ~155 ~47 ~12 ~156 minecraft:waxed_copper_block
-fill ~48 ~12 ~155 ~54 ~12 ~156 minecraft:dark_oak_slab[type=bottom]
-fill ~55 ~12 ~155 ~55 ~12 ~156 minecraft:waxed_copper_block
-fill ~43 ~12 ~170 ~44 ~12 ~170 minecraft:dark_prismarine_slab[type=bottom]
-fill ~43 ~12 ~171 ~43 ~12 ~186 minecraft:dark_prismarine_slab[type=bottom]
-setblock ~44 ~12 ~171 minecraft:prismarine_brick_slab[type=bottom]
-setblock ~44 ~12 ~172 minecraft:dark_prismarine_slab[type=bottom]
-setblock ~44 ~12 ~173 minecraft:prismarine_brick_slab[type=bottom]
-setblock ~18 ~12 ~174 minecraft:prismarine_brick_slab[type=bottom]
-setblock ~42 ~12 ~174 minecraft:prismarine_brick_slab[type=bottom]
-setblock ~44 ~12 ~174 minecraft:dark_prismarine_slab[type=bottom]
-setblock ~44 ~12 ~175 minecraft:prismarine_brick_slab[type=bottom]
-fill ~65 ~12 ~175 ~67 ~12 ~177 minecraft:stone
-fill ~68 ~12 ~175 ~68 ~12 ~176 minecraft:mossy_cobblestone
-setblock ~69 ~12 ~175 minecraft:stone
+fill ~56 ~10 ~222 ~57 ~10 ~222 minecraft:yellow_wool
+fill ~46 ~10 ~223 ~46 ~12 ~223 minecraft:yellow_terracotta
+setblock ~47 ~10 ~223 minecraft:gold_block
+setblock ~48 ~10 ~223 minecraft:white_wool
+setblock ~54 ~10 ~223 minecraft:white_wool
+setblock ~55 ~10 ~223 minecraft:gold_block
+fill ~56 ~10 ~223 ~56 ~12 ~223 minecraft:yellow_terracotta
+setblock ~69 ~10 ~224 minecraft:smooth_quartz
+setblock ~70 ~10 ~224 minecraft:yellow_stained_glass
+setblock ~71 ~10 ~224 minecraft:smooth_quartz
+fill ~47 ~11 ~155 ~47 ~11 ~156 minecraft:red_concrete
+fill ~48 ~11 ~155 ~48 ~11 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~49 ~11 ~155 ~49 ~11 ~156 minecraft:red_concrete
+fill ~50 ~11 ~155 ~50 ~11 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~51 ~11 ~155 ~51 ~11 ~156 minecraft:red_concrete
+fill ~52 ~11 ~155 ~52 ~11 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~53 ~11 ~155 ~53 ~11 ~156 minecraft:red_concrete
+fill ~54 ~11 ~155 ~54 ~11 ~156 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~55 ~11 ~155 ~55 ~11 ~156 minecraft:red_concrete
+setblock ~43 ~11 ~171 minecraft:dark_prismarine
+setblock ~43 ~11 ~172 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~43 ~11 ~173 ~43 ~11 ~174 minecraft:prismarine_bricks
+setblock ~18 ~11 ~174 minecraft:ochre_froglight
+fill ~19 ~11 ~174 ~22 ~11 ~174 supplementaries:rope[down=false,east=true,knot=false,north=false,south=false,up=false,waterlogged=false,west=true]
+setblock ~23 ~11 ~174 supplementaries:rope[down=true,east=false,knot=true,north=false,south=false,up=false,waterlogged=false,west=true]
+setblock ~37 ~11 ~174 supplementaries:rope[down=true,east=true,knot=true,north=false,south=false,up=false,waterlogged=false,west=false]
+fill ~38 ~11 ~174 ~41 ~11 ~174 supplementaries:rope[down=false,east=true,knot=false,north=false,south=false,up=false,waterlogged=false,west=true]
+setblock ~42 ~11 ~174 minecraft:ochre_froglight
+setblock ~43 ~11 ~175 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~43 ~11 ~176 ~43 ~11 ~177 minecraft:prismarine_bricks
+setblock ~43 ~11 ~178 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~43 ~11 ~179 ~43 ~11 ~180 minecraft:prismarine_bricks
+setblock ~18 ~11 ~181 minecraft:ochre_froglight
+fill ~19 ~11 ~181 ~22 ~11 ~181 supplementaries:rope[down=false,east=true,knot=false,north=false,south=false,up=false,waterlogged=false,west=true]
+setblock ~23 ~11 ~181 supplementaries:rope[down=true,east=false,knot=true,north=false,south=false,up=false,waterlogged=false,west=true]
+setblock ~37 ~11 ~181 supplementaries:rope[down=true,east=true,knot=true,north=false,south=false,up=false,waterlogged=false,west=false]
+fill ~38 ~11 ~181 ~41 ~11 ~181 supplementaries:rope[down=false,east=true,knot=false,north=false,south=false,up=false,waterlogged=false,west=true]
+setblock ~42 ~11 ~181 minecraft:ochre_froglight
+setblock ~43 ~11 ~181 minecraft:waxed_copper_bulb[lit=true,powered=false]
+fill ~43 ~11 ~182 ~43 ~11 ~183 minecraft:prismarine_bricks
+setblock ~43 ~11 ~184 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~43 ~11 ~185 minecraft:dark_prismarine
+setblock ~77 ~11 ~189 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~190 minecraft:waxed_copper_block
+fill ~78 ~11 ~190 ~78 ~12 ~192 minecraft:orange_concrete
+setblock ~77 ~11 ~191 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~192 minecraft:waxed_cut_copper
+setblock ~77 ~11 ~193 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~194 minecraft:waxed_cut_copper
+fill ~78 ~11 ~194 ~78 ~12 ~196 minecraft:orange_concrete
+setblock ~77 ~11 ~195 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~196 minecraft:waxed_cut_copper
+setblock ~77 ~11 ~197 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~198 minecraft:waxed_cut_copper
+fill ~78 ~11 ~198 ~78 ~12 ~200 minecraft:orange_concrete
+setblock ~77 ~11 ~199 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~200 minecraft:waxed_cut_copper
+setblock ~77 ~11 ~201 minecraft:waxed_copper_bulb[lit=true,powered=false]
+setblock ~77 ~11 ~202 minecraft:waxed_cut_copper
+fill ~78 ~11 ~202 ~78 ~12 ~204 minecraft:orange_concrete

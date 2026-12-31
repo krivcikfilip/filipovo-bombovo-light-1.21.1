@@ -37,3 +37,15 @@ setblock ~-34 ~6 ~103 minecraft:air
 setblock ~-39 ~7 ~102 minecraft:air
 setblock ~-35 ~7 ~102 minecraft:air
 fill ~-38 ~8 ~101 ~-38 ~8 ~102 minecraft:air
+execute if block ~-46 ~3 ~95 #minecraft:leaves run setblock ~-46 ~3 ~95 minecraft:air
+execute if block ~-46 ~3 ~96 #minecraft:leaves run setblock ~-46 ~3 ~96 minecraft:air
+execute if block ~-46 ~3 ~97 #minecraft:leaves run setblock ~-46 ~3 ~97 minecraft:air
+execute if block ~-46 ~4 ~95 #minecraft:leaves run setblock ~-46 ~4 ~95 minecraft:air
+execute if block ~-46 ~4 ~96 #minecraft:leaves run setblock ~-46 ~4 ~96 minecraft:air
+execute if block ~-46 ~4 ~97 #minecraft:leaves run setblock ~-46 ~4 ~97 minecraft:air
+execute if block ~-46 ~5 ~95 #minecraft:leaves run setblock ~-46 ~5 ~95 minecraft:air
+execute if block ~-46 ~5 ~96 #minecraft:leaves run setblock ~-46 ~5 ~96 minecraft:air
+execute if block ~-46 ~5 ~97 #minecraft:leaves run setblock ~-46 ~5 ~97 minecraft:air
+execute if block ~-45 ~3 ~98 #minecraft:leaves run setblock ~-45 ~3 ~98 minecraft:air
+execute if block ~-44 ~3 ~101 #minecraft:leaves run setblock ~-44 ~3 ~101 minecraft:air
+execute if block ~-43 ~3 ~101 #minecraft:leaves run setblock ~-43 ~3 ~101 minecraft:air

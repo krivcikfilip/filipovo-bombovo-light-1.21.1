@@ -1,60 +1,60 @@
-fill ~79 ~17 ~195 ~79 ~17 ~197 minecraft:stone
-fill ~25 ~17 ~199 ~25 ~17 ~201 minecraft:tuff
-setblock ~26 ~17 ~201 minecraft:azure_bluet
-setblock ~79 ~17 ~201 minecraft:tuff
-fill ~26 ~17 ~202 ~26 ~17 ~204 minecraft:tuff
-fill ~79 ~17 ~203 ~79 ~17 ~204 minecraft:tuff
-fill ~27 ~17 ~205 ~27 ~18 ~205 minecraft:tuff
-setblock ~78 ~17 ~205 minecraft:tuff
-fill ~28 ~17 ~206 ~28 ~18 ~207 minecraft:tuff
-setblock ~75 ~17 ~206 minecraft:oxeye_daisy
-setblock ~77 ~17 ~206 minecraft:tuff
-setblock ~67 ~17 ~207 minecraft:moss_block
-setblock ~75 ~17 ~207 minecraft:tuff
-fill ~29 ~17 ~208 ~30 ~18 ~208 minecraft:tuff
-setblock ~74 ~17 ~208 minecraft:tuff
-setblock ~65 ~17 ~210 minecraft:andesite
-fill ~65 ~17 ~211 ~65 ~17 ~212 minecraft:tuff
-setblock ~37 ~17 ~215 minecraft:moss_block
-setblock ~38 ~17 ~217 minecraft:stone
-fill ~38 ~17 ~218 ~38 ~17 ~219 minecraft:tuff
-fill ~39 ~17 ~219 ~39 ~17 ~220 minecraft:tuff
-setblock ~44 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~45 ~17 ~221 minecraft:gold_block
-setblock ~46 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~47 ~17 ~221 minecraft:gold_block
-setblock ~48 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~49 ~17 ~221 minecraft:gold_block
-setblock ~50 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~51 ~17 ~221 minecraft:gold_block
-setblock ~52 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~53 ~17 ~221 minecraft:gold_block
-setblock ~54 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~55 ~17 ~221 minecraft:gold_block
-setblock ~56 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~57 ~17 ~221 minecraft:gold_block
-setblock ~58 ~17 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-fill ~65 ~17 ~221 ~65 ~18 ~222 minecraft:tuff
-fill ~37 ~17 ~222 ~38 ~17 ~222 minecraft:stone
-fill ~38 ~17 ~223 ~39 ~17 ~223 minecraft:stone
-setblock ~45 ~17 ~223 minecraft:tuff
-fill ~46 ~17 ~223 ~50 ~17 ~223 minecraft:stone
-fill ~62 ~17 ~223 ~62 ~18 ~225 minecraft:tuff
-fill ~64 ~17 ~223 ~64 ~18 ~223 minecraft:tuff
-setblock ~38 ~17 ~224 minecraft:stone
-fill ~47 ~17 ~224 ~51 ~17 ~224 minecraft:stone
-fill ~52 ~17 ~224 ~54 ~17 ~225 minecraft:tuff
-fill ~43 ~17 ~225 ~44 ~17 ~225 minecraft:tuff
-fill ~48 ~17 ~225 ~51 ~17 ~225 minecraft:stone
-fill ~63 ~17 ~225 ~63 ~18 ~225 minecraft:tuff
-fill ~51 ~17 ~226 ~51 ~17 ~227 minecraft:tuff
-fill ~52 ~17 ~226 ~52 ~18 ~226 minecraft:stone
-setblock ~53 ~17 ~226 minecraft:tuff
-setblock ~52 ~17 ~227 minecraft:tuff
-setblock ~59 ~17 ~227 minecraft:tuff
-setblock ~75 ~18 ~175 minecraft:tuff
-fill ~82 ~18 ~175 ~82 ~18 ~176 minecraft:stone
-fill ~83 ~18 ~175 ~83 ~18 ~176 minecraft:andesite
-fill ~84 ~18 ~175 ~85 ~18 ~175 minecraft:moss_block
-setblock ~88 ~18 ~175 minecraft:fern
-fill ~89 ~18 ~175 ~90 ~18 ~175 minecraft:moss_block
+setblock ~29 ~1 ~202 minecraft:potted_flowering_azalea_bush
+setblock ~82 ~1 ~202 minecraft:lantern[hanging=false]
+setblock ~29 ~1 ~203 minecraft:lantern[hanging=false]
+setblock ~64 ~1 ~204 minecraft:lantern[hanging=false]
+setblock ~66 ~1 ~206 minecraft:lantern[hanging=false]
+setblock ~70 ~1 ~206 minecraft:lantern[hanging=false]
+setblock ~74 ~1 ~206 minecraft:lantern[hanging=false]
+setblock ~78 ~1 ~206 minecraft:lantern[hanging=false]
+setblock ~82 ~1 ~206 minecraft:lantern[hanging=false]
+setblock ~31 ~1 ~208 minecraft:lantern[hanging=false]
+setblock ~20 ~1 ~212 minecraft:lantern[hanging=false]
+setblock ~40 ~1 ~212 minecraft:lantern[hanging=false]
+setblock ~63 ~1 ~213 minecraft:lantern[hanging=false]
+setblock ~69 ~1 ~215 minecraft:lantern[hanging=false]
+setblock ~20 ~1 ~216 minecraft:lantern[hanging=false]
+setblock ~43 ~1 ~216 minecraft:lantern[hanging=false]
+setblock ~59 ~1 ~216 minecraft:lantern[hanging=false]
+setblock ~30 ~1 ~217 minecraft:red_carpet
+setblock ~34 ~1 ~217 minecraft:red_carpet
+setblock ~63 ~1 ~217 minecraft:lantern[hanging=false]
+fill ~23 ~1 ~218 ~25 ~1 ~218 minecraft:yellow_carpet
+setblock ~43 ~1 ~220 minecraft:lantern[hanging=false]
+setblock ~66 ~1 ~220 minecraft:lantern[hanging=false]
+setblock ~76 ~1 ~220 minecraft:lantern[hanging=false]
+setblock ~25 ~1 ~222 minecraft:dark_oak_door[facing=north,half=upper,hinge=right,open=false,powered=false]
+setblock ~26 ~1 ~222 minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+setblock ~23 ~1 ~223 minecraft:lantern[hanging=false]
+setblock ~28 ~1 ~223 minecraft:potted_flowering_azalea_bush
+setblock ~64 ~1 ~224 minecraft:lantern[hanging=false]
+setblock ~63 ~1 ~225 minecraft:lantern[hanging=false]
+setblock ~13 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~17 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~21 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~25 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~29 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~33 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~37 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~69 ~1 ~227 minecraft:lantern[hanging=false]
+setblock ~44 ~1 ~228 minecraft:lantern[hanging=false]
+setblock ~48 ~1 ~228 minecraft:lantern[hanging=false]
+setblock ~52 ~1 ~228 minecraft:lantern[hanging=false]
+setblock ~56 ~1 ~228 minecraft:lantern[hanging=false]
+setblock ~60 ~1 ~228 minecraft:lantern[hanging=false]
+setblock ~63 ~2 ~167 minecraft:lantern[hanging=false]
+setblock ~63 ~2 ~174 minecraft:lantern[hanging=false]
+setblock ~66 ~2 ~175 minecraft:lantern[hanging=false]
+setblock ~72 ~2 ~175 minecraft:lantern[hanging=false]
+setblock ~78 ~2 ~175 minecraft:lantern[hanging=false]
+setblock ~84 ~2 ~175 minecraft:lantern[hanging=false]
+setblock ~66 ~2 ~178 minecraft:lantern[hanging=false]
+setblock ~72 ~2 ~178 minecraft:lantern[hanging=false]
+setblock ~78 ~2 ~178 minecraft:lantern[hanging=false]
+setblock ~27 ~2 ~184 minecraft:sea_lantern
+setblock ~29 ~2 ~184 minecraft:sea_lantern
+setblock ~31 ~2 ~184 minecraft:sea_lantern
+setblock ~33 ~2 ~184 minecraft:sea_lantern
+setblock ~39 ~2 ~184 minecraft:flowering_azalea
+setblock ~38 ~2 ~185 minecraft:flowering_azalea
+setblock ~47 ~3 ~154 minecraft:lantern[hanging=true]
+setblock ~55 ~3 ~154 minecraft:lantern[hanging=true]

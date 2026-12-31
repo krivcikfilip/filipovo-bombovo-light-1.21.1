@@ -1,60 +1,60 @@
-fill ~-49 ~10 ~166 ~-49 ~11 ~168 minecraft:stone_bricks
-fill ~-52 ~10 ~169 ~-50 ~11 ~169 minecraft:stone_bricks
-fill ~-53 ~12 ~166 ~-53 ~13 ~166 minecraft:stone_bricks
-fill ~-49 ~12 ~166 ~-49 ~13 ~166 minecraft:stone_bricks
-setblock ~-53 ~12 ~167 minecraft:yellow_stained_glass
-setblock ~-51 ~12 ~167 minecraft:ochre_froglight
-setblock ~-49 ~12 ~167 minecraft:yellow_stained_glass
-setblock ~-53 ~12 ~168 minecraft:cracked_stone_bricks
-fill ~-49 ~12 ~168 ~-49 ~13 ~168 minecraft:stone_bricks
-fill ~-52 ~12 ~169 ~-51 ~13 ~169 minecraft:stone_bricks
-setblock ~-50 ~12 ~169 minecraft:andesite
-fill ~-53 ~13 ~167 ~-53 ~13 ~168 minecraft:stone_bricks
-fill ~-51 ~13 ~167 ~-51 ~16 ~167 minecraft:air
-setblock ~-49 ~13 ~167 minecraft:stone_bricks
-setblock ~-50 ~13 ~169 minecraft:stone_bricks
-setblock ~-53 ~13 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
-setblock ~-49 ~13 ~170 minecraft:dark_oak_stairs[facing=north,half=top]
-fill ~-52 ~14 ~165 ~-50 ~14 ~165 minecraft:waxed_cut_copper
-fill ~-53 ~14 ~166 ~-53 ~14 ~168 minecraft:waxed_cut_copper
-fill ~-49 ~14 ~166 ~-49 ~14 ~168 minecraft:waxed_cut_copper
-fill ~-52 ~14 ~169 ~-50 ~14 ~169 minecraft:waxed_cut_copper
-setblock ~-53 ~14 ~170 minecraft:white_concrete
-fill ~-52 ~14 ~170 ~-52 ~14 ~172 minecraft:orange_concrete
-setblock ~-51 ~14 ~170 minecraft:white_concrete
-fill ~-50 ~14 ~170 ~-50 ~14 ~172 minecraft:orange_concrete
-setblock ~-49 ~14 ~170 minecraft:white_concrete
-setblock ~-53 ~14 ~171 minecraft:orange_concrete
-setblock ~-51 ~14 ~171 minecraft:orange_concrete
-setblock ~-49 ~14 ~171 minecraft:orange_concrete
-setblock ~-53 ~14 ~172 minecraft:white_concrete
-setblock ~-51 ~14 ~172 minecraft:white_concrete
-setblock ~-49 ~14 ~172 minecraft:white_concrete
-fill ~-52 ~15 ~165 ~-52 ~18 ~165 minecraft:stone_bricks
-setblock ~-51 ~15 ~165 minecraft:andesite
-fill ~-50 ~15 ~165 ~-50 ~18 ~165 minecraft:stone_bricks
-fill ~-53 ~15 ~166 ~-53 ~18 ~166 minecraft:stone_bricks
-fill ~-49 ~15 ~166 ~-49 ~15 ~168 minecraft:stone_bricks
-setblock ~-53 ~15 ~167 minecraft:andesite
-fill ~-53 ~15 ~168 ~-53 ~18 ~168 minecraft:stone_bricks
-fill ~-52 ~15 ~169 ~-50 ~18 ~169 minecraft:stone_bricks
-fill ~-51 ~16 ~165 ~-51 ~18 ~165 minecraft:stone_bricks
-setblock ~-49 ~16 ~166 minecraft:andesite
-setblock ~-53 ~16 ~167 minecraft:stone_bricks
-fill ~-49 ~16 ~167 ~-49 ~16 ~168 minecraft:stone_bricks
-setblock ~-49 ~17 ~166 minecraft:stone_bricks
-setblock ~-53 ~17 ~167 minecraft:yellow_stained_glass
-setblock ~-51 ~17 ~167 minecraft:ochre_froglight
-setblock ~-49 ~17 ~167 minecraft:yellow_stained_glass
-fill ~-49 ~17 ~168 ~-49 ~18 ~168 minecraft:stone_bricks
-setblock ~-53 ~18 ~164 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-49 ~18 ~164 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-49 ~18 ~166 minecraft:cracked_stone_bricks
-setblock ~-53 ~18 ~167 minecraft:stone_bricks
-fill ~-51 ~18 ~167 ~-51 ~21 ~167 minecraft:air
-setblock ~-49 ~18 ~167 minecraft:stone_bricks
-setblock ~-53 ~19 ~162 minecraft:white_concrete
-fill ~-52 ~19 ~162 ~-52 ~19 ~164 minecraft:magenta_concrete
-setblock ~-51 ~19 ~162 minecraft:white_concrete
-fill ~-50 ~19 ~162 ~-50 ~19 ~164 minecraft:magenta_concrete
-setblock ~-49 ~19 ~162 minecraft:white_concrete
+fill ~109 ~1 ~-4 ~109 ~2 ~4 minecraft:dirt
+fill ~117 ~1 ~-4 ~117 ~2 ~4 minecraft:dirt
+setblock ~94 ~1 ~-3 minecraft:mossy_stone_bricks
+fill ~96 ~1 ~-3 ~104 ~1 ~-3 minecraft:dirt
+fill ~108 ~1 ~-3 ~108 ~2 ~5 minecraft:dirt
+fill ~118 ~1 ~-3 ~118 ~2 ~3 minecraft:dirt
+fill ~93 ~1 ~-2 ~93 ~2 ~2 minecraft:air
+fill ~94 ~1 ~-2 ~94 ~1 ~-1 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~106 ~1 ~-2 ~107 ~2 ~3 minecraft:dirt
+fill ~119 ~1 ~-1 ~119 ~2 ~1 minecraft:dirt
+setblock ~94 ~1 ~ minecraft:mossy_stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~94 ~1 ~1 ~94 ~1 ~2 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
+fill ~96 ~1 ~3 ~105 ~1 ~3 minecraft:dirt
+fill ~107 ~1 ~4 ~107 ~2 ~4 minecraft:dirt
+fill ~-84 ~1 ~16 ~-84 ~2 ~16 minecraft:dark_oak_fence
+fill ~24 ~1 ~22 ~24 ~2 ~22 minecraft:dark_oak_fence
+fill ~37 ~1 ~22 ~37 ~2 ~22 minecraft:dark_oak_fence
+fill ~24 ~1 ~26 ~24 ~2 ~26 minecraft:dark_oak_fence
+fill ~37 ~1 ~26 ~37 ~2 ~26 minecraft:dark_oak_fence
+fill ~-84 ~1 ~28 ~-84 ~2 ~28 minecraft:dark_oak_fence
+fill ~24 ~1 ~97 ~24 ~5 ~97 minecraft:stripped_dark_oak_log[axis=y]
+fill ~34 ~1 ~97 ~34 ~5 ~97 minecraft:stripped_dark_oak_log[axis=y]
+fill ~44 ~1 ~97 ~44 ~5 ~97 minecraft:stripped_dark_oak_log[axis=y]
+fill ~24 ~1 ~105 ~24 ~5 ~105 minecraft:stripped_dark_oak_log[axis=y]
+fill ~34 ~1 ~105 ~34 ~5 ~105 minecraft:stripped_dark_oak_log[axis=y]
+fill ~44 ~1 ~105 ~44 ~5 ~105 minecraft:stripped_dark_oak_log[axis=y]
+fill ~50 ~1 ~110 ~50 ~5 ~110 minecraft:stripped_dark_oak_log[axis=y]
+fill ~56 ~1 ~110 ~56 ~5 ~110 minecraft:stripped_dark_oak_log[axis=y]
+fill ~50 ~1 ~119 ~50 ~5 ~119 minecraft:stripped_dark_oak_log[axis=y]
+fill ~57 ~1 ~119 ~57 ~5 ~119 minecraft:stripped_dark_oak_log[axis=y]
+fill ~50 ~1 ~128 ~50 ~5 ~128 minecraft:stripped_dark_oak_log[axis=y]
+fill ~57 ~1 ~128 ~57 ~5 ~128 minecraft:stripped_dark_oak_log[axis=y]
+setblock ~-91 ~1 ~134 minecraft:white_concrete
+setblock ~-81 ~1 ~134 minecraft:white_concrete
+fill ~50 ~1 ~137 ~50 ~5 ~137 minecraft:stripped_dark_oak_log[axis=y]
+fill ~57 ~1 ~137 ~57 ~5 ~137 minecraft:stripped_dark_oak_log[axis=y]
+fill ~-91 ~1 ~139 ~-91 ~1 ~140 minecraft:white_concrete
+fill ~-90 ~1 ~139 ~-90 ~4 ~140 minecraft:red_concrete
+fill ~-88 ~1 ~139 ~-88 ~4 ~140 minecraft:red_concrete
+fill ~-87 ~1 ~139 ~-87 ~1 ~140 minecraft:white_concrete
+fill ~-85 ~1 ~139 ~-85 ~1 ~140 minecraft:white_concrete
+fill ~-84 ~1 ~139 ~-84 ~4 ~140 minecraft:red_concrete
+fill ~-82 ~1 ~139 ~-82 ~4 ~140 minecraft:red_concrete
+fill ~-81 ~1 ~139 ~-81 ~1 ~140 minecraft:white_concrete
+setblock ~-91 ~1 ~146 minecraft:white_concrete
+setblock ~-82 ~1 ~146 minecraft:white_concrete
+fill ~50 ~1 ~146 ~50 ~5 ~146 minecraft:stripped_dark_oak_log[axis=y]
+fill ~57 ~1 ~146 ~57 ~5 ~146 minecraft:stripped_dark_oak_log[axis=y]
+setblock ~-91 ~1 ~156 minecraft:white_concrete
+setblock ~-82 ~1 ~156 minecraft:white_concrete
+fill ~-63 ~1 ~157 ~-63 ~2 ~157 minecraft:dark_oak_fence
+fill ~-55 ~1 ~157 ~-55 ~2 ~157 minecraft:dark_oak_fence
+setblock ~-71 ~1 ~160 minecraft:dark_oak_planks
+setblock ~-61 ~1 ~160 minecraft:dark_oak_planks
+fill ~-59 ~1 ~160 ~-59 ~2 ~160 minecraft:dark_oak_fence
+fill ~-73 ~1 ~163 ~-72 ~1 ~163 minecraft:stone_brick_stairs[facing=south]
+fill ~-73 ~1 ~164 ~-72 ~1 ~165 minecraft:stone_bricks
+fill ~-52 ~1 ~165 ~-52 ~3 ~165 minecraft:stone_bricks
+setblock ~-51 ~1 ~165 minecraft:cracked_stone_bricks
+fill ~-50 ~1 ~165 ~-50 ~3 ~165 minecraft:stone_bricks

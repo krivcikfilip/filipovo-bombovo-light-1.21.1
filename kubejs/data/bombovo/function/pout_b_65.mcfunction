@@ -1,60 +1,60 @@
-setblock ~27 ~12 ~188 minecraft:short_grass
-setblock ~29 ~12 ~188 minecraft:oxeye_daisy
-setblock ~30 ~12 ~188 minecraft:short_grass
-setblock ~35 ~12 ~188 minecraft:light[level=14]
-setblock ~40 ~12 ~188 minecraft:short_grass
-setblock ~41 ~12 ~188 minecraft:oxeye_daisy
-setblock ~23 ~12 ~189 minecraft:stone
-setblock ~24 ~12 ~189 minecraft:short_grass
-setblock ~25 ~12 ~189 minecraft:poppy
-setblock ~28 ~12 ~189 minecraft:fern
+setblock ~48 ~11 ~223 minecraft:gold_block
+setblock ~49 ~11 ~223 minecraft:red_wool
+setblock ~53 ~11 ~223 minecraft:red_wool
+setblock ~54 ~11 ~223 minecraft:gold_block
+fill ~55 ~11 ~223 ~55 ~12 ~223 minecraft:yellow_terracotta
+fill ~68 ~11 ~223 ~68 ~13 ~223 minecraft:red_concrete
+fill ~72 ~11 ~223 ~72 ~13 ~223 minecraft:red_concrete
+fill ~69 ~11 ~224 ~71 ~13 ~224 minecraft:red_concrete
+fill ~47 ~12 ~155 ~47 ~12 ~156 minecraft:waxed_copper_block
+fill ~48 ~12 ~155 ~54 ~12 ~156 minecraft:dark_oak_slab[type=bottom]
+fill ~55 ~12 ~155 ~55 ~12 ~156 minecraft:waxed_copper_block
+fill ~43 ~12 ~170 ~44 ~12 ~170 minecraft:dark_prismarine_slab[type=bottom]
+fill ~43 ~12 ~171 ~43 ~12 ~186 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~171 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~172 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~173 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~18 ~12 ~174 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~42 ~12 ~174 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~174 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~175 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~176 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~177 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~178 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~179 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~180 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~18 ~12 ~181 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~42 ~12 ~181 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~181 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~182 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~183 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~184 minecraft:dark_prismarine_slab[type=bottom]
+setblock ~44 ~12 ~185 minecraft:prismarine_brick_slab[type=bottom]
+setblock ~44 ~12 ~186 minecraft:dark_prismarine_slab[type=bottom]
 fill ~77 ~12 ~189 ~77 ~13 ~190 minecraft:waxed_cut_copper
-setblock ~23 ~12 ~190 minecraft:mossy_cobblestone
-setblock ~25 ~12 ~190 minecraft:pink_tulip
-fill ~78 ~12 ~190 ~78 ~13 ~193 minecraft:stone
-fill ~24 ~12 ~191 ~25 ~12 ~191 minecraft:mossy_cobblestone
 fill ~77 ~12 ~191 ~77 ~13 ~203 minecraft:dark_oak_planks
-setblock ~25 ~12 ~192 minecraft:mossy_cobblestone
-fill ~79 ~12 ~192 ~80 ~12 ~192 minecraft:andesite
-setblock ~80 ~12 ~193 minecraft:andesite
-setblock ~78 ~12 ~194 minecraft:andesite
-fill ~78 ~12 ~195 ~79 ~13 ~197 minecraft:stone
-fill ~25 ~12 ~197 ~25 ~12 ~199 minecraft:andesite
-fill ~79 ~12 ~198 ~80 ~12 ~198 minecraft:mossy_cobblestone
-setblock ~80 ~12 ~199 minecraft:mossy_cobblestone
-fill ~78 ~12 ~200 ~79 ~12 ~200 minecraft:stone
-fill ~25 ~12 ~201 ~25 ~12 ~203 minecraft:cobblestone
-setblock ~78 ~12 ~201 minecraft:mossy_cobblestone
-fill ~79 ~12 ~201 ~79 ~14 ~202 minecraft:stone
-fill ~78 ~12 ~202 ~78 ~12 ~204 minecraft:stone
-fill ~79 ~12 ~203 ~80 ~12 ~203 minecraft:cobblestone
-fill ~26 ~12 ~204 ~27 ~12 ~204 minecraft:cobblestone
 fill ~77 ~12 ~204 ~77 ~13 ~205 minecraft:waxed_cut_copper
-setblock ~27 ~12 ~205 minecraft:cobblestone
-setblock ~29 ~12 ~206 minecraft:cobblestone
-setblock ~78 ~12 ~206 minecraft:cobblestone
-fill ~31 ~12 ~207 ~32 ~12 ~207 minecraft:stone
-setblock ~34 ~12 ~207 minecraft:moss_block
-fill ~65 ~12 ~207 ~65 ~12 ~208 minecraft:stone
-setblock ~68 ~12 ~207 minecraft:mossy_cobblestone
-fill ~74 ~12 ~207 ~74 ~15 ~207 minecraft:stone
-fill ~69 ~12 ~208 ~70 ~12 ~208 minecraft:mossy_cobblestone
-setblock ~75 ~12 ~208 minecraft:andesite
-setblock ~64 ~12 ~211 minecraft:oxeye_daisy
-setblock ~64 ~12 ~212 minecraft:azure_bluet
-fill ~64 ~12 ~213 ~64 ~12 ~214 minecraft:stone
-setblock ~64 ~12 ~215 minecraft:mossy_cobblestone
-fill ~64 ~12 ~216 ~64 ~14 ~218 minecraft:stone
-fill ~65 ~12 ~219 ~65 ~12 ~220 minecraft:andesite
-setblock ~38 ~12 ~221 minecraft:stone
-setblock ~47 ~12 ~221 minecraft:mangrove_planks
-setblock ~48 ~12 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~54 ~12 ~221 minecraft:waxed_copper_bulb[lit=true,powered=false]
-setblock ~55 ~12 ~221 minecraft:mangrove_planks
-fill ~64 ~12 ~221 ~64 ~12 ~223 minecraft:moss_block
-setblock ~38 ~12 ~222 minecraft:moss_block
-fill ~45 ~12 ~222 ~45 ~13 ~222 minecraft:red_wool
-fill ~48 ~12 ~222 ~48 ~13 ~222 minecraft:yellow_wool
-setblock ~49 ~12 ~222 minecraft:polished_blackstone_bricks
-setblock ~53 ~12 ~222 minecraft:polished_blackstone_bricks
-fill ~54 ~12 ~222 ~54 ~13 ~222 minecraft:yellow_wool
+fill ~20 ~12 ~207 ~20 ~12 ~209 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~27 ~12 ~207 ~27 ~12 ~209 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+fill ~34 ~12 ~207 ~34 ~12 ~209 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+setblock ~39 ~12 ~208 minecraft:waxed_oxidized_cut_copper_slab[type=bottom]
+setblock ~39 ~12 ~209 minecraft:stripped_dark_oak_log[axis=z]
+fill ~19 ~12 ~210 ~20 ~13 ~210 minecraft:waxed_oxidized_cut_copper
+setblock ~21 ~12 ~210 minecraft:waxed_oxidized_copper
+fill ~22 ~12 ~210 ~27 ~12 ~210 minecraft:waxed_oxidized_cut_copper
+setblock ~28 ~12 ~210 minecraft:waxed_oxidized_copper
+fill ~29 ~12 ~210 ~34 ~12 ~210 minecraft:waxed_oxidized_cut_copper
+setblock ~35 ~12 ~210 minecraft:waxed_oxidized_copper
+fill ~36 ~12 ~210 ~38 ~12 ~213 minecraft:waxed_oxidized_cut_copper
+setblock ~39 ~12 ~210 minecraft:calcite
+setblock ~19 ~12 ~211 minecraft:waxed_oxidized_cut_copper
+setblock ~20 ~12 ~211 minecraft:waxed_oxidized_copper
+fill ~21 ~12 ~211 ~26 ~12 ~211 minecraft:waxed_oxidized_cut_copper
+setblock ~27 ~12 ~211 minecraft:waxed_oxidized_copper
+fill ~28 ~12 ~211 ~33 ~12 ~211 minecraft:waxed_oxidized_cut_copper
+setblock ~34 ~12 ~211 minecraft:waxed_oxidized_copper
+fill ~35 ~12 ~211 ~35 ~12 ~216 minecraft:waxed_oxidized_cut_copper
+setblock ~19 ~12 ~212 minecraft:waxed_oxidized_copper
+fill ~20 ~12 ~212 ~25 ~12 ~212 minecraft:waxed_oxidized_cut_copper
+setblock ~26 ~12 ~212 minecraft:waxed_oxidized_copper
+fill ~27 ~12 ~212 ~32 ~12 ~212 minecraft:waxed_oxidized_cut_copper

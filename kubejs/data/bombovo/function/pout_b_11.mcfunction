@@ -1,60 +1,60 @@
-setblock ~16 ~-1 ~180 minecraft:moss_block
-fill ~45 ~-1 ~180 ~45 ~-1 ~182 minecraft:moss_block
-fill ~46 ~-1 ~180 ~47 ~-1 ~186 minecraft:grass_block
-setblock ~49 ~-1 ~180 minecraft:cracked_stone_bricks
-fill ~50 ~-1 ~180 ~50 ~-1 ~181 minecraft:stone_bricks
-fill ~51 ~-1 ~180 ~52 ~-1 ~180 minecraft:cracked_stone_bricks
-fill ~53 ~-1 ~180 ~53 ~-1 ~182 minecraft:stone_bricks
-fill ~58 ~-1 ~180 ~58 ~-1 ~188 minecraft:grass_block
-fill ~16 ~-1 ~181 ~16 ~-1 ~183 minecraft:grass_block
-setblock ~49 ~-1 ~181 minecraft:smooth_stone
-fill ~51 ~-1 ~181 ~51 ~-1 ~182 minecraft:stone_bricks
-setblock ~52 ~-1 ~181 minecraft:smooth_stone
-fill ~17 ~-1 ~182 ~17 ~-1 ~184 minecraft:grass_block
-fill ~18 ~-1 ~182 ~19 ~-1 ~182 minecraft:moss_block
-setblock ~20 ~-1 ~182 minecraft:polished_andesite
-setblock ~40 ~-1 ~182 minecraft:polished_andesite
-fill ~41 ~-1 ~182 ~41 ~-1 ~183 minecraft:moss_block
-fill ~42 ~-1 ~182 ~43 ~-1 ~183 minecraft:grass_block
-setblock ~44 ~-1 ~182 minecraft:moss_block
-fill ~49 ~-1 ~182 ~49 ~-1 ~183 minecraft:cracked_stone_bricks
-setblock ~50 ~-1 ~182 minecraft:polished_andesite
-setblock ~52 ~-1 ~182 minecraft:stone_bricks
-fill ~59 ~-1 ~182 ~59 ~-1 ~183 minecraft:grass_block
-fill ~18 ~-1 ~183 ~18 ~-1 ~184 minecraft:grass_block
-setblock ~19 ~-1 ~183 minecraft:moss_block
-fill ~20 ~-1 ~183 ~35 ~-1 ~183 minecraft:mossy_stone_bricks
-fill ~38 ~-1 ~183 ~40 ~-1 ~183 minecraft:mossy_stone_bricks
-fill ~44 ~-1 ~183 ~45 ~-1 ~191 minecraft:grass_block
-setblock ~50 ~-1 ~183 minecraft:waxed_cut_copper
-setblock ~51 ~-1 ~183 minecraft:waxed_chiseled_copper
-setblock ~52 ~-1 ~183 minecraft:waxed_cut_copper
-setblock ~53 ~-1 ~183 minecraft:polished_andesite
-setblock ~54 ~-1 ~183 minecraft:stone_bricks
-setblock ~19 ~-1 ~184 minecraft:grass_block
-fill ~20 ~-1 ~184 ~22 ~-1 ~184 minecraft:moss_block
-fill ~23 ~-1 ~184 ~25 ~-1 ~184 minecraft:grass_block
-setblock ~26 ~-1 ~184 minecraft:moss_block
-fill ~27 ~-1 ~184 ~29 ~-1 ~184 minecraft:grass_block
-setblock ~30 ~-1 ~184 minecraft:moss_block
-fill ~31 ~-1 ~184 ~37 ~-1 ~184 minecraft:grass_block
-setblock ~38 ~-1 ~184 minecraft:moss_block
-fill ~39 ~-1 ~184 ~41 ~-1 ~184 minecraft:grass_block
-setblock ~42 ~-1 ~184 minecraft:moss_block
-fill ~43 ~-1 ~184 ~43 ~-1 ~185 minecraft:grass_block
-fill ~49 ~-1 ~184 ~50 ~-1 ~184 minecraft:andesite
-fill ~51 ~-1 ~184 ~51 ~-1 ~185 minecraft:polished_andesite
-fill ~52 ~-1 ~184 ~53 ~-1 ~184 minecraft:andesite
-fill ~54 ~-1 ~184 ~54 ~-1 ~191 minecraft:polished_andesite
-fill ~59 ~-1 ~184 ~59 ~-1 ~190 minecraft:moss_block
-setblock ~60 ~-1 ~184 minecraft:grass_block
-setblock ~49 ~-1 ~185 minecraft:stone_bricks
-setblock ~50 ~-1 ~185 minecraft:andesite
-setblock ~52 ~-1 ~185 minecraft:andesite
-setblock ~53 ~-1 ~185 minecraft:polished_andesite
-fill ~60 ~-1 ~185 ~60 ~-1 ~191 minecraft:moss_block
-fill ~43 ~-1 ~186 ~43 ~-1 ~188 minecraft:moss_block
-fill ~49 ~-1 ~186 ~49 ~-1 ~187 minecraft:polished_andesite
-setblock ~50 ~-1 ~186 minecraft:smooth_stone
-setblock ~51 ~-1 ~186 minecraft:stone_bricks
-setblock ~52 ~-1 ~186 minecraft:polished_andesite
+setblock ~89 ~-1 ~159 minecraft:andesite
+setblock ~90 ~-1 ~159 minecraft:stone_bricks
+fill ~48 ~-1 ~160 ~48 ~-1 ~161 minecraft:polished_andesite
+setblock ~49 ~-1 ~160 minecraft:cracked_stone_bricks
+setblock ~50 ~-1 ~160 minecraft:stone_bricks
+fill ~51 ~-1 ~160 ~51 ~-1 ~161 minecraft:polished_andesite
+setblock ~52 ~-1 ~160 minecraft:cracked_stone_bricks
+fill ~53 ~-1 ~160 ~54 ~-1 ~160 minecraft:stone_bricks
+setblock ~55 ~-1 ~160 minecraft:polished_andesite
+fill ~56 ~-1 ~160 ~57 ~-1 ~160 minecraft:stone_bricks
+setblock ~58 ~-1 ~160 minecraft:smooth_stone
+setblock ~59 ~-1 ~160 minecraft:andesite
+setblock ~60 ~-1 ~160 minecraft:waxed_chiseled_copper
+setblock ~61 ~-1 ~160 minecraft:smooth_stone
+setblock ~62 ~-1 ~160 minecraft:andesite
+setblock ~63 ~-1 ~160 minecraft:stone_bricks
+setblock ~64 ~-1 ~160 minecraft:cracked_stone_bricks
+fill ~65 ~-1 ~160 ~65 ~-1 ~161 minecraft:smooth_stone
+setblock ~66 ~-1 ~160 minecraft:waxed_chiseled_copper
+setblock ~67 ~-1 ~160 minecraft:polished_andesite
+setblock ~68 ~-1 ~160 minecraft:cracked_stone_bricks
+fill ~69 ~-1 ~160 ~70 ~-1 ~160 minecraft:stone_bricks
+setblock ~71 ~-1 ~160 minecraft:polished_andesite
+setblock ~72 ~-1 ~160 minecraft:waxed_chiseled_copper
+setblock ~73 ~-1 ~160 minecraft:stone_bricks
+fill ~74 ~-1 ~160 ~74 ~-1 ~162 minecraft:polished_andesite
+fill ~75 ~-1 ~160 ~77 ~-1 ~161 minecraft:stone_bricks
+setblock ~78 ~-1 ~160 minecraft:waxed_chiseled_copper
+setblock ~79 ~-1 ~160 minecraft:stone_bricks
+setblock ~80 ~-1 ~160 minecraft:cracked_stone_bricks
+setblock ~81 ~-1 ~160 minecraft:smooth_stone
+setblock ~82 ~-1 ~160 minecraft:andesite
+setblock ~83 ~-1 ~160 minecraft:cracked_stone_bricks
+setblock ~84 ~-1 ~160 minecraft:waxed_chiseled_copper
+setblock ~85 ~-1 ~160 minecraft:andesite
+setblock ~86 ~-1 ~160 minecraft:polished_andesite
+setblock ~87 ~-1 ~160 minecraft:cracked_stone_bricks
+fill ~88 ~-1 ~160 ~88 ~-1 ~161 minecraft:smooth_stone
+fill ~89 ~-1 ~160 ~89 ~-1 ~161 minecraft:stone_bricks
+setblock ~90 ~-1 ~160 minecraft:polished_andesite
+setblock ~49 ~-1 ~161 minecraft:smooth_stone
+setblock ~50 ~-1 ~161 minecraft:polished_andesite
+setblock ~52 ~-1 ~161 minecraft:stone_bricks
+setblock ~53 ~-1 ~161 minecraft:andesite
+fill ~54 ~-1 ~161 ~55 ~-1 ~161 minecraft:stone_bricks
+fill ~56 ~-1 ~161 ~57 ~-1 ~161 minecraft:cracked_stone_bricks
+fill ~58 ~-1 ~161 ~62 ~-1 ~161 minecraft:stone_bricks
+setblock ~63 ~-1 ~161 minecraft:andesite
+fill ~64 ~-1 ~161 ~64 ~-1 ~162 minecraft:polished_andesite
+setblock ~66 ~-1 ~161 minecraft:cracked_stone_bricks
+fill ~67 ~-1 ~161 ~68 ~-1 ~161 minecraft:stone_bricks
+fill ~69 ~-1 ~161 ~70 ~-1 ~161 minecraft:smooth_stone
+setblock ~71 ~-1 ~161 minecraft:andesite
+fill ~72 ~-1 ~161 ~73 ~-1 ~161 minecraft:cracked_stone_bricks
+setblock ~78 ~-1 ~161 minecraft:cracked_stone_bricks
+setblock ~79 ~-1 ~161 minecraft:smooth_stone
+fill ~80 ~-1 ~161 ~81 ~-1 ~161 minecraft:stone_bricks
+fill ~82 ~-1 ~161 ~82 ~-1 ~162 minecraft:polished_andesite
+fill ~83 ~-1 ~161 ~85 ~-1 ~161 minecraft:stone_bricks
+setblock ~86 ~-1 ~161 minecraft:smooth_stone

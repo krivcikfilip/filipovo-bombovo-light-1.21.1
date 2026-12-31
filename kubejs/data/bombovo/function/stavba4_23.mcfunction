@@ -1,60 +1,60 @@
-setblock ~-52 ~2 ~169 minecraft:andesite
-setblock ~-51 ~2 ~169 minecraft:stone_bricks
-setblock ~-91 ~2 ~170 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-75 ~2 ~170 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-91 ~2 ~172 minecraft:dark_oak_stairs[facing=north,half=top]
-setblock ~-75 ~2 ~172 minecraft:dark_oak_stairs[facing=north,half=top]
-setblock ~-91 ~2 ~173 minecraft:dark_oak_slab[type=top]
-setblock ~-75 ~2 ~173 minecraft:dark_oak_slab[type=top]
-setblock ~-91 ~2 ~174 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-75 ~2 ~174 minecraft:dark_oak_stairs[facing=south,half=top]
-setblock ~-90 ~2 ~175 minecraft:dark_oak_stairs[facing=west,half=top]
-setblock ~-89 ~2 ~175 minecraft:dark_oak_slab[type=top]
-setblock ~-88 ~2 ~175 minecraft:dark_oak_stairs[facing=east,half=top]
-setblock ~-86 ~2 ~175 minecraft:dark_oak_stairs[facing=west,half=top]
-setblock ~-85 ~2 ~175 minecraft:dark_oak_slab[type=top]
-setblock ~-84 ~2 ~175 minecraft:dark_oak_stairs[facing=east,half=top]
-setblock ~-82 ~2 ~175 minecraft:dark_oak_stairs[facing=west,half=top]
-setblock ~-81 ~2 ~175 minecraft:dark_oak_slab[type=top]
-setblock ~-80 ~2 ~175 minecraft:dark_oak_stairs[facing=east,half=top]
-setblock ~-78 ~2 ~175 minecraft:dark_oak_stairs[facing=west,half=top]
-setblock ~-77 ~2 ~175 minecraft:dark_oak_slab[type=top]
-setblock ~-76 ~2 ~175 minecraft:dark_oak_stairs[facing=east,half=top]
-setblock ~-58 ~2 ~175 minecraft:blue_concrete
-setblock ~-44 ~2 ~175 minecraft:red_concrete
-setblock ~-91 ~3 ~134 minecraft:ochre_froglight
-setblock ~-81 ~3 ~134 minecraft:ochre_froglight
-setblock ~-91 ~3 ~146 minecraft:ochre_froglight
-setblock ~-82 ~3 ~146 minecraft:ochre_froglight
-fill ~-91 ~3 ~148 ~-91 ~4 ~154 minecraft:dark_oak_planks
-setblock ~-91 ~3 ~156 minecraft:ochre_froglight
-setblock ~-82 ~3 ~156 minecraft:ochre_froglight
-setblock ~-91 ~3 ~159 minecraft:waxed_copper_block
-fill ~-90 ~3 ~159 ~-88 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-87 ~3 ~159 minecraft:waxed_copper_block
-fill ~-86 ~3 ~159 ~-84 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-83 ~3 ~159 minecraft:waxed_copper_block
-fill ~-82 ~3 ~159 ~-80 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-79 ~3 ~159 minecraft:waxed_copper_block
-fill ~-78 ~3 ~159 ~-76 ~3 ~159 minecraft:waxed_cut_copper
-setblock ~-75 ~3 ~159 minecraft:waxed_copper_block
-fill ~-91 ~3 ~160 ~-91 ~3 ~162 minecraft:waxed_cut_copper
-fill ~-90 ~3 ~160 ~-88 ~3 ~162 minecraft:red_concrete
-fill ~-87 ~3 ~160 ~-85 ~3 ~162 minecraft:yellow_concrete
-fill ~-84 ~3 ~160 ~-82 ~3 ~162 minecraft:white_concrete
-fill ~-81 ~3 ~160 ~-79 ~3 ~162 minecraft:blue_concrete
-fill ~-78 ~3 ~160 ~-76 ~3 ~162 minecraft:lime_concrete
-fill ~-75 ~3 ~160 ~-75 ~3 ~162 minecraft:waxed_cut_copper
-setblock ~-71 ~3 ~160 minecraft:dark_oak_planks
-setblock ~-61 ~3 ~160 minecraft:dark_oak_planks
-fill ~-71 ~3 ~161 ~-71 ~3 ~164 minecraft:waxed_cut_copper
-fill ~-61 ~3 ~161 ~-61 ~3 ~164 minecraft:waxed_cut_copper
-setblock ~-91 ~3 ~163 minecraft:waxed_copper_block
-fill ~-90 ~3 ~163 ~-88 ~3 ~165 minecraft:blue_concrete
-fill ~-87 ~3 ~163 ~-85 ~3 ~165 minecraft:lime_concrete
-fill ~-84 ~3 ~163 ~-82 ~3 ~165 minecraft:red_concrete
-fill ~-81 ~3 ~163 ~-79 ~3 ~165 minecraft:yellow_concrete
-fill ~-78 ~3 ~163 ~-76 ~3 ~165 minecraft:white_concrete
-setblock ~-75 ~3 ~163 minecraft:waxed_copper_block
-fill ~-91 ~3 ~164 ~-91 ~3 ~166 minecraft:waxed_cut_copper
-fill ~-75 ~3 ~164 ~-75 ~3 ~166 minecraft:waxed_cut_copper
+setblock ~-45 ~-1 ~173 minecraft:ochre_froglight
+setblock ~-90 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-89 ~-1 ~174 minecraft:white_wool
+setblock ~-88 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-87 ~-1 ~174 minecraft:white_wool
+setblock ~-86 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-85 ~-1 ~174 minecraft:white_wool
+setblock ~-84 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-83 ~-1 ~174 minecraft:white_wool
+setblock ~-82 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-81 ~-1 ~174 minecraft:white_wool
+setblock ~-80 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-79 ~-1 ~174 minecraft:white_wool
+setblock ~-78 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-77 ~-1 ~174 minecraft:white_wool
+setblock ~-76 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-70 ~-1 ~174 minecraft:red_wool
+setblock ~-69 ~-1 ~174 minecraft:lime_wool
+setblock ~-68 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-67 ~-1 ~174 minecraft:lime_wool
+setblock ~-66 ~-1 ~174 minecraft:red_wool
+setblock ~-65 ~-1 ~174 minecraft:lime_wool
+setblock ~-64 ~-1 ~174 minecraft:light_blue_wool
+setblock ~-63 ~-1 ~174 minecraft:yellow_wool
+setblock ~-62 ~-1 ~174 minecraft:red_wool
+fill ~-57 ~-1 ~174 ~-57 ~-1 ~175 minecraft:grass_block
+fill ~-53 ~-1 ~174 ~-49 ~-1 ~175 minecraft:grass_block
+fill ~-45 ~-1 ~174 ~-45 ~-1 ~175 minecraft:grass_block
+fill ~-90 ~-1 ~175 ~-76 ~-1 ~175 minecraft:polished_andesite
+fill ~-70 ~-1 ~175 ~-62 ~-1 ~175 minecraft:polished_andesite
+setblock ~-68 ~ ~-83 minecraft:rose_bush[half=lower]
+setblock ~-67 ~ ~-83 minecraft:peony[half=lower]
+setblock ~-66 ~ ~-83 minecraft:rose_bush[half=lower]
+setblock ~-65 ~ ~-83 minecraft:peony[half=lower]
+setblock ~-64 ~ ~-83 minecraft:rose_bush[half=lower]
+setblock ~-62 ~ ~-83 minecraft:rose_bush[half=lower]
+setblock ~-61 ~ ~-83 minecraft:lilac[half=lower]
+setblock ~-60 ~ ~-83 minecraft:rose_bush[half=lower]
+setblock ~-59 ~ ~-83 minecraft:lilac[half=lower]
+setblock ~-58 ~ ~-83 minecraft:rose_bush[half=lower]
+fill ~-28 ~ ~-83 ~-27 ~ ~-83 minecraft:allium
+setblock ~-26 ~ ~-83 minecraft:cornflower
+setblock ~-25 ~ ~-83 minecraft:composter[level=4]
+fill ~-24 ~ ~-83 ~-23 ~ ~-72 minecraft:air
+setblock ~-22 ~ ~-83 minecraft:barrel[facing=up]
+fill ~-21 ~ ~-83 ~-21 ~ ~-80 minecraft:oxeye_daisy
+fill ~-20 ~ ~-83 ~-20 ~ ~-80 minecraft:azure_bluet
+fill ~-19 ~ ~-83 ~-19 ~ ~-80 minecraft:oxeye_daisy
+setblock ~-69 ~ ~-82 minecraft:polished_andesite
+setblock ~-68 ~ ~-82 minecraft:peony[half=lower]
+setblock ~-67 ~ ~-82 minecraft:rose_bush[half=lower]
+setblock ~-66 ~ ~-82 minecraft:peony[half=lower]
+setblock ~-65 ~ ~-82 minecraft:rose_bush[half=lower]
+setblock ~-64 ~ ~-82 minecraft:peony[half=lower]
+setblock ~-63 ~ ~-82 minecraft:spruce_stairs[facing=north,half=bottom,shape=straight]
+setblock ~-62 ~ ~-82 minecraft:lilac[half=lower]
+setblock ~-61 ~ ~-82 minecraft:rose_bush[half=lower]
+setblock ~-60 ~ ~-82 minecraft:lilac[half=lower]
+setblock ~-59 ~ ~-82 minecraft:rose_bush[half=lower]
+setblock ~-58 ~ ~-82 minecraft:lilac[half=lower]

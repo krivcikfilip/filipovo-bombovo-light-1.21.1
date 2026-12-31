@@ -1,60 +1,60 @@
-fill ~41 ~18 ~223 ~42 ~18 ~224 minecraft:andesite
-fill ~43 ~18 ~223 ~46 ~18 ~225 minecraft:stone
-fill ~47 ~18 ~223 ~47 ~18 ~224 minecraft:andesite
-fill ~48 ~18 ~223 ~53 ~18 ~224 minecraft:stone
-fill ~54 ~18 ~223 ~55 ~18 ~223 minecraft:andesite
-fill ~56 ~18 ~223 ~59 ~18 ~225 minecraft:stone
-fill ~60 ~18 ~223 ~61 ~18 ~224 minecraft:andesite
-setblock ~38 ~18 ~224 minecraft:andesite
-fill ~54 ~18 ~224 ~54 ~18 ~227 minecraft:stone
-setblock ~55 ~18 ~224 minecraft:andesite
-setblock ~64 ~18 ~224 minecraft:tuff
-fill ~41 ~18 ~225 ~42 ~18 ~225 minecraft:stone
-setblock ~47 ~18 ~225 minecraft:stone
-setblock ~48 ~18 ~225 minecraft:andesite
-fill ~49 ~18 ~225 ~53 ~18 ~225 minecraft:stone
-fill ~55 ~18 ~225 ~55 ~18 ~226 minecraft:stone
-fill ~60 ~18 ~225 ~60 ~18 ~226 minecraft:stone
-setblock ~61 ~18 ~225 minecraft:andesite
-setblock ~41 ~18 ~226 minecraft:stone
-setblock ~51 ~18 ~226 minecraft:stone
-fill ~53 ~18 ~226 ~53 ~18 ~227 minecraft:stone
-fill ~56 ~18 ~226 ~58 ~18 ~226 minecraft:stone
-setblock ~59 ~18 ~226 minecraft:andesite
-fill ~48 ~18 ~227 ~49 ~18 ~227 minecraft:moss_block
-setblock ~50 ~18 ~227 minecraft:andesite
-fill ~72 ~19 ~175 ~77 ~19 ~175 minecraft:stone
-fill ~79 ~19 ~175 ~81 ~19 ~175 minecraft:stone
-setblock ~82 ~19 ~175 minecraft:andesite
-fill ~83 ~19 ~175 ~83 ~19 ~176 minecraft:moss_block
-setblock ~84 ~19 ~175 minecraft:fern
-setblock ~85 ~19 ~175 minecraft:azure_bluet
-setblock ~89 ~19 ~175 minecraft:oxeye_daisy
-fill ~65 ~19 ~176 ~65 ~21 ~176 minecraft:stone
-fill ~66 ~19 ~176 ~66 ~19 ~177 minecraft:tuff
-fill ~67 ~19 ~176 ~67 ~22 ~176 minecraft:stone
-fill ~71 ~19 ~176 ~72 ~21 ~176 minecraft:stone
-fill ~75 ~19 ~176 ~78 ~19 ~176 minecraft:stone
-fill ~79 ~19 ~176 ~79 ~19 ~177 minecraft:andesite
-fill ~80 ~19 ~176 ~82 ~19 ~176 minecraft:stone
-setblock ~84 ~19 ~176 minecraft:moss_block
-setblock ~86 ~19 ~176 minecraft:short_grass
-setblock ~87 ~19 ~176 minecraft:fern
-fill ~88 ~19 ~176 ~90 ~19 ~176 minecraft:moss_block
-setblock ~63 ~19 ~177 minecraft:tuff
-setblock ~67 ~19 ~177 minecraft:tuff
-setblock ~80 ~19 ~177 minecraft:andesite
-fill ~61 ~19 ~185 ~61 ~19 ~187 minecraft:stone
-setblock ~66 ~19 ~187 minecraft:andesite
-fill ~67 ~19 ~187 ~68 ~19 ~187 minecraft:stone
-fill ~72 ~19 ~187 ~72 ~19 ~188 minecraft:moss_block
-setblock ~74 ~19 ~187 minecraft:short_grass
-fill ~62 ~19 ~188 ~62 ~20 ~189 minecraft:stone
-setblock ~63 ~19 ~188 minecraft:andesite
-fill ~71 ~19 ~188 ~71 ~19 ~189 minecraft:stone
-setblock ~73 ~19 ~188 minecraft:fern
-setblock ~74 ~19 ~188 minecraft:oxeye_daisy
-fill ~63 ~19 ~189 ~64 ~19 ~189 minecraft:stone
-setblock ~67 ~19 ~189 minecraft:oxeye_daisy
-setblock ~69 ~19 ~189 minecraft:moss_block
-setblock ~70 ~19 ~189 minecraft:stone
+setblock ~22 ~6 ~214 minecraft:lantern[hanging=true]
+setblock ~30 ~6 ~214 minecraft:lantern[hanging=true]
+setblock ~49 ~7 ~164 minecraft:lantern[hanging=true]
+setblock ~51 ~7 ~164 minecraft:lantern[hanging=true]
+setblock ~53 ~7 ~164 minecraft:lantern[hanging=true]
+setblock ~20 ~7 ~174 minecraft:lantern[hanging=false]
+setblock ~40 ~7 ~174 minecraft:lantern[hanging=false]
+setblock ~49 ~7 ~176 minecraft:lantern[hanging=true]
+setblock ~51 ~7 ~176 minecraft:lantern[hanging=true]
+setblock ~53 ~7 ~176 minecraft:lantern[hanging=true]
+setblock ~20 ~7 ~181 minecraft:lantern[hanging=false]
+setblock ~40 ~7 ~181 minecraft:lantern[hanging=false]
+setblock ~34 ~7 ~194 minecraft:lantern[hanging=true]
+setblock ~34 ~7 ~200 minecraft:lantern[hanging=true]
+setblock ~73 ~7 ~200 minecraft:lightning_rod[facing=west]
+setblock ~77 ~7 ~200 minecraft:sea_lantern
+setblock ~34 ~8 ~194 minecraft:chain[axis=y]
+setblock ~34 ~8 ~200 minecraft:chain[axis=y]
+setblock ~23 ~9 ~174 minecraft:lantern[hanging=true]
+setblock ~27 ~9 ~174 minecraft:lantern[hanging=true]
+setblock ~33 ~9 ~174 minecraft:lantern[hanging=true]
+setblock ~37 ~9 ~174 minecraft:lantern[hanging=true]
+setblock ~23 ~9 ~181 minecraft:lantern[hanging=true]
+setblock ~27 ~9 ~181 minecraft:lantern[hanging=true]
+setblock ~33 ~9 ~181 minecraft:lantern[hanging=true]
+setblock ~37 ~9 ~181 minecraft:lantern[hanging=true]
+setblock ~77 ~9 ~198 minecraft:sea_lantern
+setblock ~75 ~9 ~203 minecraft:lightning_rod[facing=up]
+setblock ~77 ~9 ~204 minecraft:sea_lantern
+setblock ~77 ~10 ~191 minecraft:sea_lantern
+setblock ~77 ~10 ~201 minecraft:sea_lantern
+setblock ~69 ~10 ~219 minecraft:lantern[hanging=false]
+setblock ~39 ~12 ~207 minecraft:lantern[hanging=false]
+setblock ~39 ~12 ~221 minecraft:lantern[hanging=false]
+setblock ~47 ~13 ~155 minecraft:lightning_rod[facing=up]
+setblock ~55 ~13 ~155 minecraft:lightning_rod[facing=up]
+setblock ~70 ~13 ~217 minecraft:lantern[hanging=true]
+setblock ~67 ~13 ~218 minecraft:lantern[hanging=true]
+setblock ~73 ~13 ~218 minecraft:lantern[hanging=true]
+setblock ~66 ~13 ~221 minecraft:lantern[hanging=true]
+setblock ~74 ~13 ~221 minecraft:lantern[hanging=true]
+setblock ~67 ~13 ~224 minecraft:lantern[hanging=true]
+setblock ~73 ~13 ~224 minecraft:lantern[hanging=true]
+setblock ~70 ~13 ~225 minecraft:lantern[hanging=true]
+fill ~19 ~14 ~210 ~20 ~14 ~210 minecraft:lantern[hanging=false]
+setblock ~25 ~14 ~210 minecraft:lantern[hanging=false]
+setblock ~30 ~14 ~210 minecraft:lantern[hanging=false]
+setblock ~35 ~14 ~210 minecraft:lantern[hanging=false]
+setblock ~19 ~14 ~214 minecraft:lantern[hanging=false]
+fill ~19 ~14 ~218 ~20 ~14 ~218 minecraft:lantern[hanging=false]
+setblock ~25 ~14 ~218 minecraft:lantern[hanging=false]
+setblock ~30 ~14 ~218 minecraft:lantern[hanging=false]
+setblock ~35 ~14 ~218 minecraft:lantern[hanging=false]
+setblock ~72 ~15 ~221 minecraft:dark_oak_trapdoor[facing=west,half=top,open=false]
+setblock ~39 ~16 ~214 minecraft:lantern[hanging=false]
+setblock ~70 ~22 ~221 minecraft:lightning_rod[facing=up]
+setblock ~28 ~23 ~214 minecraft:lightning_rod[facing=up]
+fill ~71 ~-6 ~214 ~73 ~-6 ~214 minecraft:spruce_slab[type=top,waterlogged=true]
+fill ~27 ~-6 ~229 ~29 ~-6 ~229 minecraft:spruce_slab[type=top,waterlogged=true]
+setblock ~24 ~-3 ~173 minecraft:stone_brick_stairs[facing=west,half=bottom,waterlogged=true]
