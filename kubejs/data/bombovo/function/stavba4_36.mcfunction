@@ -1,3 +1,5 @@
+fill ~-91 ~ ~173 ~-91 ~2 ~173 minecraft:stripped_dark_oak_log
+fill ~-75 ~ ~173 ~-75 ~2 ~173 minecraft:stripped_dark_oak_log
 setblock ~-56 ~ ~173 minecraft:poppy
 setblock ~-46 ~ ~173 minecraft:cornflower
 fill ~-91 ~ ~174 ~-91 ~ ~176 minecraft:dark_oak_fence
@@ -56,5 +58,3 @@ fill ~-91 ~ ~181 ~-91 ~2 ~181 minecraft:stripped_dark_oak_log
 fill ~-90 ~ ~181 ~-88 ~ ~181 minecraft:dark_oak_fence
 fill ~-87 ~ ~181 ~-87 ~2 ~181 minecraft:stripped_dark_oak_log
 fill ~-86 ~ ~181 ~-84 ~ ~181 minecraft:dark_oak_fence
-fill ~-83 ~ ~181 ~-83 ~2 ~181 minecraft:stripped_dark_oak_log
-fill ~-82 ~ ~181 ~-80 ~ ~181 minecraft:dark_oak_fence

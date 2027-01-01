@@ -1,3 +1,5 @@
+setblock ~-75 ~6 ~165 chipped:rectangle_blue_wool
+fill ~-51 ~6 ~165 ~-51 ~8 ~165 minecraft:stone_bricks
 setblock ~-50 ~6 ~165 minecraft:cracked_stone_bricks
 setblock ~-71 ~6 ~166 minecraft:ochre_froglight
 fill ~-69 ~6 ~166 ~-69 ~7 ~166 minecraft:polished_blackstone_bricks
@@ -56,5 +58,3 @@ fill ~-93 ~7 ~151 ~-93 ~8 ~151 minecraft:air
 fill ~-94 ~7 ~152 ~-94 ~8 ~152 minecraft:air
 setblock ~-98 ~7 ~160 minecraft:air
 fill ~-94 ~7 ~161 ~-94 ~7 ~164 minecraft:air
-fill ~-93 ~7 ~162 ~-93 ~8 ~162 minecraft:air
-setblock ~-91 ~7 ~165 chipped:rectangle_white_wool

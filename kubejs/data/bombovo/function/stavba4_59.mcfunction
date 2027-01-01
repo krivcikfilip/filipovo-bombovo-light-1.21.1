@@ -1,3 +1,5 @@
+setblock ~-50 ~32 ~164 minecraft:red_wool
+setblock ~-49 ~32 ~164 minecraft:white_wool
 setblock ~-48 ~32 ~164 minecraft:red_wool
 setblock ~-54 ~32 ~165 minecraft:white_wool
 setblock ~-48 ~32 ~165 minecraft:white_wool
@@ -56,5 +58,3 @@ setblock ~43 ~ ~26 minecraft:white_carpet
 setblock ~44 ~ ~26 minecraft:pink_carpet
 setblock ~45 ~ ~26 plushie_buddies:plushie_fox[facing=east,offset=0]
 setblock ~43 ~ ~27 bombovo:plys_m_vydra[facing=north]
-setblock ~44 ~ ~27 bombovo:plys_m_kacenka[facing=north]
-setblock ~45 ~ ~27 bombovo:plys_m_tulen[facing=north]

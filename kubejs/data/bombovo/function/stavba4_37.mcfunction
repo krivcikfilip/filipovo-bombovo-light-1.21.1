@@ -1,3 +1,5 @@
+fill ~-83 ~ ~181 ~-83 ~2 ~181 minecraft:stripped_dark_oak_log
+fill ~-82 ~ ~181 ~-80 ~ ~181 minecraft:dark_oak_fence
 fill ~-79 ~ ~181 ~-79 ~2 ~181 minecraft:stripped_dark_oak_log
 fill ~-78 ~ ~181 ~-76 ~ ~181 minecraft:dark_oak_fence
 fill ~-75 ~ ~181 ~-75 ~2 ~181 minecraft:stripped_dark_oak_log
@@ -56,5 +58,3 @@ fill ~109 ~1 ~-4 ~109 ~2 ~4 minecraft:dirt
 fill ~117 ~1 ~-4 ~117 ~2 ~4 minecraft:dirt
 setblock ~94 ~1 ~-3 minecraft:mossy_stone_bricks
 fill ~96 ~1 ~-3 ~104 ~1 ~-3 minecraft:dirt
-fill ~108 ~1 ~-3 ~108 ~2 ~5 minecraft:dirt
-fill ~118 ~1 ~-3 ~118 ~2 ~3 minecraft:dirt

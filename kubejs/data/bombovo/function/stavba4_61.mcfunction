@@ -1,3 +1,5 @@
+setblock ~4 ~5 ~76 minecraft:lantern[hanging=false]
+setblock ~10 ~5 ~95 minecraft:lantern[hanging=false]
 setblock ~43 ~5 ~109 minecraft:lantern[hanging=false]
 setblock ~97 ~6 ~3 minecraft:lantern[hanging=false]
 setblock ~110 ~7 ~-4 minecraft:lantern[hanging=false]

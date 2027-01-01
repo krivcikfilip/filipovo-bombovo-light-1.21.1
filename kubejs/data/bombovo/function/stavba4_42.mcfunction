@@ -1,3 +1,5 @@
+fill ~112 ~3 ~-5 ~112 ~3 ~-4 minecraft:stone_bricks
+setblock ~113 ~3 ~-5 minecraft:polished_andesite
 setblock ~114 ~3 ~-5 minecraft:stone_bricks
 setblock ~115 ~3 ~-5 minecraft:cobblestone
 setblock ~116 ~3 ~-5 minecraft:andesite
@@ -56,5 +58,3 @@ setblock ~108 ~3 ~ minecraft:stone_bricks
 setblock ~109 ~3 ~ minecraft:cobblestone
 fill ~110 ~3 ~ ~110 ~3 ~2 minecraft:stone_bricks
 setblock ~111 ~3 ~ minecraft:polished_andesite
-setblock ~113 ~3 ~ minecraft:gravel
-setblock ~115 ~3 ~ minecraft:polished_andesite

@@ -1,3 +1,5 @@
+fill ~-51 ~18 ~167 ~-51 ~21 ~167 minecraft:air
+setblock ~-49 ~18 ~167 minecraft:stone_bricks
 setblock ~-79 ~18 ~182 minecraft:air
 fill ~107 ~19 ~-3 ~107 ~19 ~-1 minecraft:air
 fill ~105 ~19 ~-2 ~106 ~19 ~-2 minecraft:air
@@ -56,5 +58,3 @@ setblock ~-49 ~24 ~172 chipped:cubed_white_wool
 fill ~-52 ~25 ~165 ~-50 ~25 ~165 minecraft:stone_bricks
 fill ~-53 ~25 ~166 ~-53 ~26 ~168 minecraft:stone_bricks
 fill ~-49 ~25 ~166 ~-49 ~26 ~168 minecraft:stone_bricks
-fill ~-52 ~25 ~169 ~-50 ~27 ~169 minecraft:stone_bricks
-fill ~-52 ~26 ~165 ~-51 ~27 ~165 minecraft:stone_bricks

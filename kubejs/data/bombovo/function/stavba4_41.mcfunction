@@ -1,3 +1,5 @@
+setblock ~-61 ~2 ~166 minecraft:ochre_froglight
+fill ~-52 ~2 ~166 ~-50 ~27 ~166 minecraft:air
 fill ~-49 ~2 ~166 ~-49 ~3 ~166 minecraft:stone_bricks
 setblock ~-91 ~2 ~167 minecraft:dark_oak_slab[type=top]
 setblock ~-75 ~2 ~167 minecraft:dark_oak_slab[type=top]
@@ -56,5 +58,3 @@ fill ~115 ~3 ~-6 ~117 ~3 ~-6 minecraft:grass_block
 fill ~108 ~3 ~-5 ~109 ~3 ~-5 minecraft:grass_block
 fill ~110 ~3 ~-5 ~110 ~3 ~-3 minecraft:stone_bricks
 setblock ~111 ~3 ~-5 minecraft:cobblestone
-fill ~112 ~3 ~-5 ~112 ~3 ~-4 minecraft:stone_bricks
-setblock ~113 ~3 ~-5 minecraft:polished_andesite

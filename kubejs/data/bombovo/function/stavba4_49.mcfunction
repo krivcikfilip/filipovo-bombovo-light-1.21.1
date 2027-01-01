@@ -1,3 +1,5 @@
+setblock ~-94 ~5 ~151 minecraft:dark_oak_slab[type=bottom]
+fill ~-93 ~5 ~151 ~-93 ~6 ~153 minecraft:air
 fill ~-94 ~5 ~152 ~-94 ~5 ~158 minecraft:waxed_cut_copper_slab[type=bottom]
 fill ~-96 ~5 ~153 ~-96 ~6 ~153 minecraft:air
 setblock ~-46 ~5 ~157 minecraft:ochre_froglight
@@ -56,5 +58,3 @@ fill ~-95 ~6 ~162 ~-95 ~7 ~164 minecraft:air
 fill ~-96 ~6 ~163 ~-96 ~7 ~164 minecraft:air
 setblock ~-91 ~6 ~165 chipped:rectangle_red_wool
 setblock ~-83 ~6 ~165 minecraft:ochre_froglight
-setblock ~-75 ~6 ~165 chipped:rectangle_blue_wool
-fill ~-51 ~6 ~165 ~-51 ~8 ~165 minecraft:stone_bricks

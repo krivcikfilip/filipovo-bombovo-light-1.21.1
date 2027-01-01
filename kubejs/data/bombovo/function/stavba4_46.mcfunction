@@ -1,3 +1,5 @@
+setblock ~-68 ~3 ~178 minecraft:polished_andesite
+setblock ~-67 ~3 ~178 minecraft:smooth_quartz
 setblock ~-66 ~3 ~178 minecraft:polished_andesite
 setblock ~-65 ~3 ~178 minecraft:smooth_quartz
 setblock ~-64 ~3 ~178 minecraft:polished_andesite
@@ -56,5 +58,3 @@ fill ~119 ~4 ~ ~119 ~4 ~4 minecraft:air
 setblock ~95 ~4 ~1 minecraft:air
 setblock ~97 ~4 ~1 minecraft:air
 fill ~101 ~4 ~1 ~101 ~9 ~1 minecraft:air
-fill ~103 ~4 ~1 ~103 ~16 ~1 minecraft:air
-fill ~112 ~4 ~1 ~113 ~4 ~2 minecraft:air

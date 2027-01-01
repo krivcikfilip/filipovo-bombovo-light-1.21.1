@@ -1,3 +1,5 @@
+fill ~-81 ~12 ~188 ~-81 ~14 ~189 minecraft:air
+fill ~-79 ~12 ~188 ~-79 ~14 ~189 minecraft:air
 fill ~-80 ~12 ~189 ~-80 ~14 ~189 minecraft:air
 fill ~103 ~13 ~-7 ~105 ~15 ~-7 minecraft:air
 fill ~102 ~13 ~-6 ~103 ~15 ~-6 minecraft:air
@@ -56,5 +58,3 @@ setblock ~-53 ~14 ~172 chipped:cubed_white_wool
 setblock ~-51 ~14 ~172 chipped:cubed_white_wool
 setblock ~-49 ~14 ~172 chipped:cubed_white_wool
 fill ~-80 ~14 ~181 ~-80 ~18 ~181 minecraft:air
-fill ~-81 ~14 ~182 ~-81 ~18 ~182 minecraft:air
-fill ~-79 ~14 ~182 ~-76 ~16 ~182 minecraft:air

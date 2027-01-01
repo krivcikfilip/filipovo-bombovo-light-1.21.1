@@ -1,3 +1,5 @@
+setblock ~-84 ~3 ~136 minecraft:ochre_froglight
+setblock ~-94 ~3 ~150 minecraft:ochre_froglight
 setblock ~-85 ~3 ~150 minecraft:ochre_froglight
 fill ~-94 ~3 ~152 ~-94 ~4 ~158 minecraft:dark_oak_planks
 setblock ~-94 ~3 ~160 minecraft:ochre_froglight
@@ -56,5 +58,3 @@ setblock ~-91 ~3 ~173 minecraft:waxed_copper_block
 setblock ~-75 ~3 ~173 minecraft:waxed_copper_block
 fill ~-73 ~3 ~173 ~-73 ~3 ~174 minecraft:spruce_planks
 setblock ~-69 ~3 ~173 minecraft:polished_deepslate
-setblock ~-68 ~3 ~173 minecraft:waxed_cut_copper
-setblock ~-67 ~3 ~173 minecraft:polished_deepslate

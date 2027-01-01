@@ -1,3 +1,5 @@
+fill ~108 ~1 ~-3 ~108 ~2 ~5 minecraft:dirt
+fill ~118 ~1 ~-3 ~118 ~2 ~3 minecraft:dirt
 fill ~93 ~1 ~-2 ~93 ~2 ~2 minecraft:air
 fill ~94 ~1 ~-2 ~94 ~1 ~-1 minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight]
 fill ~106 ~1 ~-2 ~107 ~2 ~3 minecraft:dirt
@@ -56,5 +58,3 @@ setblock ~-85 ~1 ~160 chipped:rectangle_white_wool
 fill ~-52 ~1 ~165 ~-52 ~3 ~165 minecraft:stone_bricks
 setblock ~-51 ~1 ~165 minecraft:cracked_stone_bricks
 fill ~-50 ~1 ~165 ~-50 ~3 ~165 minecraft:stone_bricks
-setblock ~-71 ~1 ~166 minecraft:dark_oak_planks
-setblock ~-61 ~1 ~166 minecraft:dark_oak_planks

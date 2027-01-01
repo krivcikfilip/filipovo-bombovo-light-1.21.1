@@ -1,3 +1,5 @@
+fill ~-61 ~4 ~167 ~-61 ~4 ~180 minecraft:dark_oak_fence
+fill ~-52 ~4 ~169 ~-50 ~4 ~169 minecraft:waxed_cut_copper
 setblock ~-53 ~4 ~170 chipped:cubed_white_wool
 fill ~-52 ~4 ~170 ~-52 ~4 ~172 chipped:cubed_light_blue_wool
 setblock ~-51 ~4 ~170 chipped:cubed_white_wool
@@ -56,5 +58,3 @@ fill ~-96 ~5 ~142 ~-96 ~6 ~143 minecraft:air
 setblock ~-94 ~5 ~143 minecraft:air
 fill ~-95 ~5 ~150 ~-93 ~6 ~150 minecraft:air
 fill ~-96 ~5 ~151 ~-95 ~6 ~152 minecraft:air
-setblock ~-94 ~5 ~151 minecraft:dark_oak_slab[type=bottom]
-fill ~-93 ~5 ~151 ~-93 ~6 ~153 minecraft:air

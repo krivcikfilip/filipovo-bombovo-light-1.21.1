@@ -1,3 +1,5 @@
+setblock ~-68 ~3 ~173 minecraft:waxed_cut_copper
+setblock ~-67 ~3 ~173 minecraft:polished_deepslate
 setblock ~-66 ~3 ~173 minecraft:waxed_cut_copper
 setblock ~-65 ~3 ~173 minecraft:polished_deepslate
 setblock ~-64 ~3 ~173 minecraft:waxed_cut_copper
@@ -56,5 +58,3 @@ fill ~-78 ~3 ~178 ~-76 ~3 ~180 chipped:yellow_glazed_terracotta_smooth_tiles
 fill ~-75 ~3 ~178 ~-75 ~3 ~180 minecraft:waxed_cut_copper
 setblock ~-73 ~3 ~178 minecraft:ochre_froglight
 setblock ~-69 ~3 ~178 minecraft:waxed_cut_copper
-setblock ~-68 ~3 ~178 minecraft:polished_andesite
-setblock ~-67 ~3 ~178 minecraft:smooth_quartz

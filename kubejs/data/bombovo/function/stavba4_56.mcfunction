@@ -1,3 +1,5 @@
+fill ~-81 ~14 ~182 ~-81 ~18 ~182 minecraft:air
+fill ~-79 ~14 ~182 ~-76 ~16 ~182 minecraft:air
 fill ~-80 ~14 ~183 ~-80 ~18 ~183 minecraft:air
 fill ~-78 ~14 ~183 ~-78 ~17 ~183 minecraft:air
 fill ~-76 ~14 ~183 ~-75 ~16 ~183 minecraft:air
@@ -56,5 +58,3 @@ setblock ~-53 ~18 ~164 minecraft:dark_oak_stairs[facing=south,half=top]
 setblock ~-49 ~18 ~164 minecraft:dark_oak_stairs[facing=south,half=top]
 setblock ~-49 ~18 ~166 minecraft:cracked_stone_bricks
 setblock ~-53 ~18 ~167 minecraft:stone_bricks
-fill ~-51 ~18 ~167 ~-51 ~21 ~167 minecraft:air
-setblock ~-49 ~18 ~167 minecraft:stone_bricks

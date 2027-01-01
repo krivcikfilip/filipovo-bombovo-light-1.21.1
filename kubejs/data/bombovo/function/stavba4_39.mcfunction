@@ -1,3 +1,5 @@
+setblock ~-71 ~1 ~166 minecraft:dark_oak_planks
+setblock ~-61 ~1 ~166 minecraft:dark_oak_planks
 fill ~-59 ~1 ~166 ~-59 ~2 ~166 minecraft:dark_oak_fence
 fill ~-53 ~1 ~166 ~-53 ~3 ~166 minecraft:stone_bricks
 setblock ~-53 ~1 ~167 minecraft:cracked_stone_bricks
@@ -56,5 +58,3 @@ fill ~95 ~2 ~ ~95 ~2 ~2 minecraft:stone_brick_stairs[facing=east,half=bottom,sha
 setblock ~96 ~2 ~ minecraft:andesite
 setblock ~97 ~2 ~ minecraft:cracked_stone_bricks
 fill ~98 ~2 ~ ~98 ~2 ~1 minecraft:polished_andesite
-setblock ~99 ~2 ~ minecraft:cobblestone
-setblock ~100 ~2 ~ minecraft:stone_bricks

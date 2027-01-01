@@ -1,3 +1,5 @@
+setblock ~113 ~3 ~ minecraft:gravel
+setblock ~115 ~3 ~ minecraft:polished_andesite
 setblock ~116 ~3 ~ minecraft:cracked_stone_bricks
 fill ~117 ~3 ~ ~118 ~3 ~ minecraft:polished_andesite
 fill ~119 ~3 ~ ~119 ~3 ~1 minecraft:stone_bricks
@@ -56,5 +58,3 @@ setblock ~114 ~3 ~6 minecraft:stone_bricks
 fill ~115 ~3 ~6 ~116 ~3 ~6 minecraft:grass_block
 fill ~113 ~3 ~7 ~115 ~3 ~7 minecraft:grass_block
 setblock ~-94 ~3 ~136 minecraft:ochre_froglight
-setblock ~-84 ~3 ~136 minecraft:ochre_froglight
-setblock ~-94 ~3 ~150 minecraft:ochre_froglight

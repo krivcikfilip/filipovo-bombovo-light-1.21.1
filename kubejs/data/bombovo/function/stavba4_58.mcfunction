@@ -1,3 +1,5 @@
+fill ~-52 ~25 ~169 ~-50 ~27 ~169 minecraft:stone_bricks
+fill ~-52 ~26 ~165 ~-51 ~27 ~165 minecraft:stone_bricks
 setblock ~-50 ~26 ~165 minecraft:cracked_stone_bricks
 setblock ~-50 ~27 ~165 minecraft:stone_bricks
 setblock ~-53 ~27 ~166 minecraft:stone_bricks
@@ -56,5 +58,3 @@ setblock ~-54 ~32 ~164 minecraft:red_wool
 setblock ~-53 ~32 ~164 minecraft:white_wool
 setblock ~-52 ~32 ~164 minecraft:red_wool
 setblock ~-51 ~32 ~164 minecraft:white_wool
-setblock ~-50 ~32 ~164 minecraft:red_wool
-setblock ~-49 ~32 ~164 minecraft:white_wool

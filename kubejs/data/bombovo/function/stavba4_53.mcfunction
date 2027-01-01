@@ -1,3 +1,5 @@
+fill ~-49 ~9 ~166 ~-49 ~9 ~168 minecraft:waxed_cut_copper
+fill ~-52 ~9 ~169 ~-50 ~9 ~169 minecraft:waxed_cut_copper
 fill ~-63 ~9 ~177 ~-63 ~11 ~177 minecraft:air
 fill ~-61 ~9 ~177 ~-61 ~11 ~177 minecraft:air
 fill ~-62 ~9 ~178 ~-62 ~11 ~178 minecraft:air
@@ -56,5 +58,3 @@ fill ~-79 ~10 ~182 ~-78 ~12 ~182 minecraft:air
 fill ~-78 ~10 ~183 ~-78 ~12 ~184 minecraft:air
 fill ~-81 ~10 ~184 ~-81 ~12 ~185 minecraft:air
 fill ~-79 ~10 ~184 ~-79 ~12 ~185 minecraft:air
-setblock ~-76 ~10 ~184 minecraft:air
-fill ~-80 ~10 ~185 ~-80 ~14 ~185 minecraft:air

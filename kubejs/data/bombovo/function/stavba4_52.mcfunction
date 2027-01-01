@@ -1,3 +1,5 @@
+setblock ~-69 ~8 ~166 minecraft:ochre_froglight
+setblock ~-68 ~8 ~166 minecraft:dark_oak_planks
 setblock ~-67 ~8 ~166 minecraft:ochre_froglight
 setblock ~-66 ~8 ~166 minecraft:dark_oak_planks
 setblock ~-65 ~8 ~166 minecraft:ochre_froglight
@@ -56,5 +58,3 @@ setblock ~-75 ~9 ~165 minecraft:dark_oak_slab[type=bottom]
 fill ~-52 ~9 ~165 ~-50 ~9 ~165 minecraft:waxed_cut_copper
 fill ~-71 ~9 ~166 ~-61 ~9 ~166 minecraft:waxed_cut_copper_stairs[facing=south]
 fill ~-53 ~9 ~166 ~-53 ~9 ~168 minecraft:waxed_cut_copper
-fill ~-49 ~9 ~166 ~-49 ~9 ~168 minecraft:waxed_cut_copper
-fill ~-52 ~9 ~169 ~-50 ~9 ~169 minecraft:waxed_cut_copper

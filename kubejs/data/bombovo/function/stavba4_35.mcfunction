@@ -1,3 +1,5 @@
+fill ~-94 ~ ~159 ~-94 ~4 ~159 minecraft:stripped_dark_oak_log
+setblock ~-92 ~ ~159 minecraft:air
 setblock ~-94 ~ ~160 chipped:rectangle_yellow_wool
 setblock ~-85 ~ ~160 chipped:rectangle_red_wool
 setblock ~-57 ~ ~160 minecraft:oxeye_daisy
@@ -56,5 +58,3 @@ setblock ~-57 ~ ~171 minecraft:allium
 fill ~-71 ~ ~172 ~-71 ~ ~175 minecraft:dark_oak_fence
 fill ~-61 ~ ~172 ~-61 ~ ~175 minecraft:dark_oak_fence
 setblock ~-59 ~ ~172 minecraft:allium
-fill ~-91 ~ ~173 ~-91 ~2 ~173 minecraft:stripped_dark_oak_log
-fill ~-75 ~ ~173 ~-75 ~2 ~173 minecraft:stripped_dark_oak_log

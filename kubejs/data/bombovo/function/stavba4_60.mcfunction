@@ -1,3 +1,5 @@
+setblock ~44 ~ ~27 bombovo:plys_m_kacenka[facing=north]
+setblock ~45 ~ ~27 bombovo:plys_m_tulen[facing=north]
 setblock ~-89 ~ ~137 minecraft:azalea
 setblock ~-93 ~ ~160 minecraft:azalea
 setblock ~-92 ~ ~160 minecraft:flowering_azalea
@@ -56,5 +58,3 @@ setblock ~117 ~5 ~ minecraft:lantern[hanging=false]
 setblock ~-76 ~5 ~7 minecraft:lantern[hanging=false]
 setblock ~21 ~5 ~7 minecraft:lantern[hanging=false]
 setblock ~-7 ~5 ~21 minecraft:lantern[hanging=false]
-setblock ~4 ~5 ~76 minecraft:lantern[hanging=false]
-setblock ~10 ~5 ~95 minecraft:lantern[hanging=false]

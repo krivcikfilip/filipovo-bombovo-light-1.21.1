@@ -1,3 +1,5 @@
+fill ~103 ~4 ~1 ~103 ~16 ~1 minecraft:air
+fill ~112 ~4 ~1 ~113 ~4 ~2 minecraft:air
 setblock ~117 ~4 ~1 minecraft:hay_block[axis=x]
 fill ~114 ~4 ~2 ~114 ~5 ~2 minecraft:air
 fill ~116 ~4 ~2 ~116 ~4 ~3 minecraft:air
@@ -56,5 +58,3 @@ setblock ~-61 ~4 ~166 minecraft:ochre_froglight
 fill ~-53 ~4 ~166 ~-53 ~4 ~168 minecraft:waxed_cut_copper
 fill ~-49 ~4 ~166 ~-49 ~4 ~168 minecraft:waxed_cut_copper
 fill ~-71 ~4 ~167 ~-71 ~4 ~180 minecraft:dark_oak_fence
-fill ~-61 ~4 ~167 ~-61 ~4 ~180 minecraft:dark_oak_fence
-fill ~-52 ~4 ~169 ~-50 ~4 ~169 minecraft:waxed_cut_copper
